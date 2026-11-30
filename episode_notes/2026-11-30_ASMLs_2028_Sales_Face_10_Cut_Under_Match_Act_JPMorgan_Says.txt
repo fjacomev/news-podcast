@@ -1,0 +1,25 @@
+ASML's 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says
+
+2026-11-30
+
+Por Sarah Jacob
+
+https://finance.yahoo.com/technology/articles/asml-2028-sales-face-10-110122354.html
+
+(Bloomberg) -- ASML Holding NV (ASML) revenue in 2028 could be around 10% lower than projected if proposed US restrictions on exporting chipmaking equipment to China come into effect, according to analysts at JPMorgan Chase & Co.
+
+Most Read from Bloomberg
+
+US lawmakers put forward a bill that seeks to strengthen existing controls on semiconductor manufacturing equipment sales to stifle China's chip ambitions. The proposed Match Act would restrict sales and servicing of ASML's immersion deep ultraviolet machines to the country, expanding existing curbs to more of the company's equipment.
+
+In the worst case, the restrictions could hit about half the revenue ASML makes from maintaining its existing immersion DUV machines in China, analysts including Sandeep Deshpande wrote on Monday. About a third of demand for less advanced equipment there could also dry up, they estimate.
+
+ASML, which is the only maker of sophisticated lithography tools necessary to make advanced chips, has never been allowed to sell its cutting-edge machines to China, and restrictions on shipments of its advanced immersion DUV lithography tools have tightened in recent years.
+
+The Match Act would be seek to stop shipments of immersion DUV sales to China and prevent servicing such machines that are already there.
+
+Still, ASML shares are down about a third from a peak in June, making the stock the cheapest its been since 1997 compared to its anticipated earnings growth, the analysts said, rating the stock "overweight." "We would argue that if AI is the next industrial revolution then the current share price correction is likely a digestion period in a multi-year investment cycle," they said.
+
+ASML shares rose 3% to €1,233.40 at 11:52 a.m. in Amsterdam trading on Monday. JPMorgan has a €2,100 target price on the stock.
+
+The Trump administration has stepped up pressure on Chinese firms after discovering Nvidia Corp.'s Chief Executive Officer Jensen Huang had a relationship with an alleged Chinese spy. Nvidia's semiconductors, which are produced using ASML machines, are a major driver of the artificial intelligence buildout that's supporting US economic growth. The Trump administration this month moved to restrict several countries from providing Chinese firms with remote access to advanced AI chips and servers.
