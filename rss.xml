@@ -7,7 +7,7 @@
     <link>https://fjacomev.github.io/news-podcast</link>
     <description>Podcast personal de noticias, leido en voz local</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:36:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:12:35 GMT</lastBuildDate>
     <image>
       <url>https://fjacomev.github.io/news-podcast/cover.jpg</url>
       <title>Fernando AI News</title>
@@ -18,6 +18,208 @@
     <itunes:summary>Podcast personal de noticias, leido en voz local</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
+
+    <item>
+      <title>Megaspeed records reveal 13 billion in Nvidia deals with Alibaba</title>
+      <author>Texto propio</author>
+      <description>Megaspeed records reveal 13 billion in Nvidia deals with Alibaba
+
+2026-12-01
+
+Por Texto propio
+
+EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier
+
+Laurie Chen · December 1, 2026
+
+BEIJING, Dec 1 (Reuters) - Megaspeed, the Singapore firm once controlled by Alice Huang and now at the centre of a chip-smuggling scandal, recorded $13.3 billion in contracts for Nvidia AI hardware subject to US export controls on China, including transactions with a subsidiary of ‌tech giant Alibaba (9988.HK), according to internal documents reviewed by Reuters.
+
+The previously unreported records reveal the scale of Megaspeed&#x27;s business linking Southeast Asian suppliers of advanced US AI chips with demand from Chinese companies seeking computing power to develop frontier AI models. The documents do not disclose the end-users of that computing power or whether Chinese firms accessed it remotely. They do not show hardware reaching China.
+
+While US export controls largely barred direct sales of Nvidia&#x27;s most advanced processors to China, Chinese firms could until recently access such chips through overseas data centres and cloud-computing arrangements that were not fully covered by earlier rules.
+
+Reports that Megaspeed&#x27;s former head Alice Huang had a relationship with Nvidia CEO Jensen Huang and helped facilitate chip-smuggling deals to China ⁠prompted the 63-year-old&#x27;s resignation last month. He was reinstated 11 days later.
+
+Reuters could not independently verify the reports or Alice Huang&#x27;s alleged links to the Chinese government. China has denied the accusations, calling them groundless and a smear.
+
+The records, which cover 110 internal contract approvals in 2024 and 2025, and include equipment orders, customer deposits, data-centre agreements and loans, provide a detailed picture of Megaspeed&#x27;s billion-dollar operations.
+
+They also offer a rare look inside a lucrative market that flourished as US export controls largely blocked direct sales of Nvidia&#x27;s most powerful chips to China. Chinese firms instead could seek access to such computing power by renting capacity at overseas data centres, despite US rules introduced in 2023 to curb shipments of restricted chips acquired on their behalf.
+
+Megaspeed, Alibaba, and the US Commerce Department&#x27;s Bureau of Industry and Security, which oversees export controls, did not respond to requests for comment.
+
+Megaspeed has previously denied wrongdoing, saying its operations comply with all applicable laws, including US export control requirements, and that Alice Huang departed the company in August 2025.
+
+An Nvidia (NVDA.O), spokesperson said in a statement that the company is cooperating with ongoing congressional investigations and has responded to Washington&#x27;s request ‌for documents ⁠related to Megaspeed.
+
+&quot;Our policy is to comply with export control restrictions, strictly following the Commerce Department and Treasury sanctions lists and prohibited end users.&quot;
+
+ALIBABA&#x27;S BILLIONS
+
+Some of Megaspeed&#x27;s largest recorded transactions involve Apex Enterprise Solutions, a Singapore subsidiary of Chinese technology firm Alibaba.
+
+One entry shows a refundable deposit of $2.12 billion for 615 computing systems, while another records a $1.52 billion order for 440 systems powered by Nvidia&#x27;s Blackwell chips, among the most advanced processors for training and running AI models.
+
+Both were amendments to an existing agreement to supply computing power, allowing customers to use advanced chips housed in overseas data centres rather than purchasing the hardware directly.
+
+Other entries cover additional ⁠capacity and projects in Malaysia, Thailand and Indonesia.
+
+Reuters previously reported that Apex made around $4.2 billion in advance payments to Megaspeed and other companies for computing capacity in Southeast Asia.
+
+Washington blacklisted Apex and Megaspeed on November 23 over concerns about the possible diversion of advanced computing equipment to unauthorised us
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>Megaspeed records reveal 13 billion in Nvidia deals with Alibaba</p><p>2026-12-01</p><p>Por Texto propio</p><p>EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier</p><p>Laurie Chen · December 1, 2026</p><p>BEIJING, Dec 1 (Reuters) - Megaspeed, the Singapore firm once controlled by Alice Huang and now at the centre of a chip-smuggling scandal, recorded $13.3 billion in contracts for Nvidia AI hardware subject to US export controls on China, including transactions with a subsidiary of ‌tech giant Alibaba (9988.HK), according to internal documents reviewed by Reuters.</p><p>The previously unreported records reveal the scale of Megaspeed&#x27;s business linking Southeast Asian suppliers of advanced US AI chips with demand from Chinese companies seeking computing power to develop frontier AI models. The documents do not disclose the end-users of that computing power or whether Chinese firms accessed it remotely. They do not show hardware reaching China.</p><p>While US export controls largely barred direct sales of Nvidia&#x27;s most advanced processors to China, Chinese firms could until recently access such chips through overseas data centres and cloud-computing arrangements that were not fully covered by earlier rules.</p><p>Reports that Megaspeed&#x27;s former head Alice Huang had a relationship with Nvidia CEO Jensen Huang and helped facilitate chip-smuggling deals to China ⁠prompted the 63-year-old&#x27;s resignation last month. He was reinstated 11 days later.</p><p>Reuters could not independently verify the reports or Alice Huang&#x27;s alleged links to the Chinese government. China has denied the accusations, calling them groundless and a smear.</p><p>The records, which cover 110 internal contract approvals in 2024 and 2025, and include equipment orders, customer deposits, data-centre agreements and loans, provide a detailed picture of Megaspeed&#x27;s billion-dollar operations.</p><p>They also offer a rare look inside a lucrative market that flourished as US export controls largely blocked direct sales of Nvidia&#x27;s most powerful chips to China. Chinese firms instead could seek access to such computing power by renting capacity at overseas data centres, despite US rules introduced in 2023 to curb shipments of restricted chips acquired on their behalf.</p><p>Megaspeed, Alibaba, and the US Commerce Department&#x27;s Bureau of Industry and Security, which oversees export controls, did not respond to requests for comment.</p><p>Megaspeed has previously denied wrongdoing, saying its operations comply with all applicable laws, including US export control requirements, and that Alice Huang departed the company in August 2025.</p><p>An Nvidia (NVDA.O), spokesperson said in a statement that the company is cooperating with ongoing congressional investigations and has responded to Washington&#x27;s request ‌for documents ⁠related to Megaspeed.</p><p>&quot;Our policy is to comply with export control restrictions, strictly following the Commerce Department and Treasury sanctions lists and prohibited end users.&quot;</p><p>ALIBABA&#x27;S BILLIONS</p><p>Some of Megaspeed&#x27;s largest recorded transactions involve Apex Enterprise Solutions, a Singapore subsidiary of Chinese technology firm Alibaba.</p><p>One entry shows a refundable deposit of $2.12 billion for 615 computing systems, while another records a $1.52 billion order for 440 systems powered by Nvidia&#x27;s Blackwell chips, among the most advanced processors for training and running AI models.</p><p>Both were amendments to an existing agreement to supply computing power, allowing customers to use advanced chips housed in overseas data centres rather than purchasing the hardware directly.</p><p>Other entries cover additional ⁠capacity and projects in Malaysia, Thailand and Indonesia.</p><p>Reuters previously reported that Apex made around $4.2 billion in advance payments to Megaspeed and other companies for computing capacity in Southeast Asia.</p><p>Washington blacklisted Apex and Megaspeed on November 23 over concerns about the possible diversion of advanced computing equipment to unauthorised us</p>]]></content:encoded>
+      <pubDate>Tue, 01 Dec 2026 18:12:35 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-01_Megaspeed_records_reveal_13_billion_in_Nvidia_deals_with_Alibaba.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-01_Megaspeed_records_reveal_13_billion_in_Nvidia_deals_with_Alibaba.mp3" length="3208231" type="audio/mpeg"/>
+      <itunes:duration>00:05:58</itunes:duration>
+      <itunes:author>Texto propio</itunes:author>
+      <itunes:summary>Megaspeed records reveal 13 billion in Nvidia deals with Alibaba
+
+2026-12-01
+
+Por Texto propio
+
+EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier
+
+Laurie Chen · December 1, 2026
+
+BEIJING, Dec 1 (Reuters) - Megaspeed, the Singapore firm once controlled by Alice Huang and now at the centre of a chip-smuggling scandal, recorded $13.3 billion in contracts for Nvidia AI hardware subject to US export controls on China, including transactions with a subsidiary of ‌tech giant Alibaba (9988.HK), according to internal documents reviewed by Reuters.
+
+The previously unreported records reveal the scale of Megaspeed&#x27;s business linking Southeast Asian suppliers of advanced US AI chips with demand from Chinese companies seeking computing power to develop frontier AI models. The documents do not disclose the end-users of that computing power or whether Chinese firms accessed it remotely. They do not show hardware reaching China.
+
+While US export controls largely barred direct sales of Nvidia&#x27;s most advanced processors to China, Chinese firms could until recently access such chips through overseas data centres and cloud-computing arrangements that were not fully covered by earlier rules.
+
+Reports that Megaspeed&#x27;s former head Alice Huang had a relationship with Nvidia CEO Jensen Huang and helped facilitate chip-smuggling deals to China ⁠prompted the 63-year-old&#x27;s resignation last month. He was reinstated 11 days later.
+
+Reuters could not independently verify the reports or Alice Huang&#x27;s alleged links to the Chinese government. China has denied the accusations, calling them groundless and a smear.
+
+The records, which cover 110 internal contract approvals in 2024 and 2025, and include equipment orders, customer deposits, data-centre agreements and loans, provide a detailed picture of Megaspeed&#x27;s billion-dollar operations.
+
+They also offer a rare look inside a lucrative market that flourished as US export controls largely blocked direct sales of Nvidia&#x27;s most powerful chips to China. Chinese firms instead could seek access to such computing power by renting capacity at overseas data centres, despite US rules introduced in 2023 to curb shipments of restricted chips acquired on their behalf.
+
+Megaspeed, Alibaba, and the US Commerce Department&#x27;s Bureau of Industry and Security, which oversees export controls, did not respond to requests for comment.
+
+Megaspeed has previously denied wrongdoing, saying its operations comply with all applicable laws, including US export control requirements, and that Alice Huang departed the company in August 2025.
+
+An Nvidia (NVDA.O), spokesperson said in a statement that the company is cooperating with ongoing congressional investigations and has responded to Washington&#x27;s request ‌for documents ⁠related to Megaspeed.
+
+&quot;Our policy is to comply with export control restrictions, strictly following the Commerce Department and Treasury sanctions lists and prohibited end users.&quot;
+
+ALIBABA&#x27;S BILLIONS
+
+Some of Megaspeed&#x27;s largest recorded transactions involve Apex Enterprise Solutions, a Singapore subsidiary of Chinese technology firm Alibaba.
+
+One entry shows a refundable deposit of $2.12 billion for 615 computing systems, while another records a $1.52 billion order for 440 systems powered by Nvidia&#x27;s Blackwell chips, among the most advanced processors for training and running AI models.
+
+Both were amendments to an existing agreement to supply computing power, allowing customers to use advanced chips housed in overseas data centres rather than purchasing the hardware directly.
+
+Other entries cover additional ⁠capacity and projects in Malaysia, Thailand and Indonesia.
+
+Reuters previously reported that Apex made around $4.2 billion in advance payments to Megaspeed and other companies for computing capacity in Southeast Asia.
+
+Washington blacklisted Apex and Megaspeed on November 23 over concerns about the possible diversion of advanced computing equipment to unauthorised us
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
+
+    <item>
+      <title>Anthropic says mathematical find raises questions</title>
+      <author>Texto propio</author>
+      <description>Anthropic says mathematical find raises questions
+
+2026-12-01
+
+Por Texto propio
+
+Anthropic says mathematical find raises questions about some forms of post-quantum encryption
+
+Raphael Satter · November 30, 2026
+
+WASHINGTON, Nov 30 (Reuters) - The AI company Anthropic (ANT.O), said on Monday an algorithm it developed had lowered its &quot;long-term confidence&quot; in two major post-quantum encryption standards, raising the possibility that some protocols meant to protect data from future quantum computers are weaker than thought.
+
+The finding poses no practical threat to ‌current security systems, both Anthropic and independent cryptographers said, and even future quantum computers would need extraordinary amounts of resources to exploit it.
+
+Still, Anthropic said on X that it saw the results &quot;as a limited signal&quot; that weaknesses in a key encryption method might be found down the line.
+
+Outside experts cautioned that the find was still a great distance from having a real-world impact.
+
+&quot;It is a big theoretical result,&quot; said Bart Preneel, a professor at KU Leuven in Belgium and the former president of the International Association for Cryptologic Research. &quot;Many more breakthroughs — and surprising breakthroughs — would be needed before this becomes a real threat.&quot;
+
+Still, the research provides another example of how AI is beginning to reshape cryptography. The field is particularly important because encryption provides the security foundation of the internet age, ⁠protecting everything from digital messages exchanged over smartphones to financial data traded online. But the anticipated development of quantum computing threatens the integrity of many longstanding cryptographic algorithms, prompting the development of post-quantum encryption techniques that are meant to resist efforts to decrypt data using future generations of more powerful machines.
+
+Researchers across industry and academia have devoted significant time and resources to preparing the world for a post-quantum future, for example by devising and deploying algorithms meant to protect the integrity and confidentiality of messages being sent today from spies or hackers who might be able to decode them using powerful computers years from now.
+
+A serious security weakness in post-quantum encryption could disrupt those efforts. While Anthropic&#x27;s announcement, which was first reported by Reuters, falls well short of that, a newly formed group called the Cryptography Incident Review Group that reviewed the company&#x27;s findings said it could be a first step toward finding actual weaknesses.
+
+&quot;It is reasonable to expect that the attack will be improved in the near future,&quot; the group said in a statement. It added that a key question would be whether any future improvements would make such an attack practical.
+
+Anthropic said it tested whether the technique could be extended into a practical attack on widely deployed security schemes and ‌found that ⁠it could not.
+
+&quot;We shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government,&quot; the AI firm said.
+
+Representatives of the White House, the Cybersecurity and Infrastructure Security Agency, the National Institute of Standards and Technology and the National Security Agency did not respond to requests for comment.
+
+RUMOR MILL
+
+Rumors of a major and potentially disruptive development in cryptography have been circulating for days, in part fanned by social media chatter and the Cryptography Incident Review Group&#x27;s formation, which Anthropic engineer Steve Weis disclosed in a brief post on social media site X on Sunday.
+
+With concerns swirling about potential ways to subvert post-quantum encryption and other algorithms, ⁠the review group urged companies to continue switching to the technology.
+
+&quot;Delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires,&quot; it said in a sta
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>Anthropic says mathematical find raises questions</p><p>2026-12-01</p><p>Por Texto propio</p><p>Anthropic says mathematical find raises questions about some forms of post-quantum encryption</p><p>Raphael Satter · November 30, 2026</p><p>WASHINGTON, Nov 30 (Reuters) - The AI company Anthropic (ANT.O), said on Monday an algorithm it developed had lowered its &quot;long-term confidence&quot; in two major post-quantum encryption standards, raising the possibility that some protocols meant to protect data from future quantum computers are weaker than thought.</p><p>The finding poses no practical threat to ‌current security systems, both Anthropic and independent cryptographers said, and even future quantum computers would need extraordinary amounts of resources to exploit it.</p><p>Still, Anthropic said on X that it saw the results &quot;as a limited signal&quot; that weaknesses in a key encryption method might be found down the line.</p><p>Outside experts cautioned that the find was still a great distance from having a real-world impact.</p><p>&quot;It is a big theoretical result,&quot; said Bart Preneel, a professor at KU Leuven in Belgium and the former president of the International Association for Cryptologic Research. &quot;Many more breakthroughs — and surprising breakthroughs — would be needed before this becomes a real threat.&quot;</p><p>Still, the research provides another example of how AI is beginning to reshape cryptography. The field is particularly important because encryption provides the security foundation of the internet age, ⁠protecting everything from digital messages exchanged over smartphones to financial data traded online. But the anticipated development of quantum computing threatens the integrity of many longstanding cryptographic algorithms, prompting the development of post-quantum encryption techniques that are meant to resist efforts to decrypt data using future generations of more powerful machines.</p><p>Researchers across industry and academia have devoted significant time and resources to preparing the world for a post-quantum future, for example by devising and deploying algorithms meant to protect the integrity and confidentiality of messages being sent today from spies or hackers who might be able to decode them using powerful computers years from now.</p><p>A serious security weakness in post-quantum encryption could disrupt those efforts. While Anthropic&#x27;s announcement, which was first reported by Reuters, falls well short of that, a newly formed group called the Cryptography Incident Review Group that reviewed the company&#x27;s findings said it could be a first step toward finding actual weaknesses.</p><p>&quot;It is reasonable to expect that the attack will be improved in the near future,&quot; the group said in a statement. It added that a key question would be whether any future improvements would make such an attack practical.</p><p>Anthropic said it tested whether the technique could be extended into a practical attack on widely deployed security schemes and ‌found that ⁠it could not.</p><p>&quot;We shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government,&quot; the AI firm said.</p><p>Representatives of the White House, the Cybersecurity and Infrastructure Security Agency, the National Institute of Standards and Technology and the National Security Agency did not respond to requests for comment.</p><p>RUMOR MILL</p><p>Rumors of a major and potentially disruptive development in cryptography have been circulating for days, in part fanned by social media chatter and the Cryptography Incident Review Group&#x27;s formation, which Anthropic engineer Steve Weis disclosed in a brief post on social media site X on Sunday.</p><p>With concerns swirling about potential ways to subvert post-quantum encryption and other algorithms, ⁠the review group urged companies to continue switching to the technology.</p><p>&quot;Delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires,&quot; it said in a sta</p>]]></content:encoded>
+      <pubDate>Tue, 01 Dec 2026 18:08:59 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-01_Anthropic_says_mathematical_find_raises_questions.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-01_Anthropic_says_mathematical_find_raises_questions.mp3" length="2960100" type="audio/mpeg"/>
+      <itunes:duration>00:05:29</itunes:duration>
+      <itunes:author>Texto propio</itunes:author>
+      <itunes:summary>Anthropic says mathematical find raises questions
+
+2026-12-01
+
+Por Texto propio
+
+Anthropic says mathematical find raises questions about some forms of post-quantum encryption
+
+Raphael Satter · November 30, 2026
+
+WASHINGTON, Nov 30 (Reuters) - The AI company Anthropic (ANT.O), said on Monday an algorithm it developed had lowered its &quot;long-term confidence&quot; in two major post-quantum encryption standards, raising the possibility that some protocols meant to protect data from future quantum computers are weaker than thought.
+
+The finding poses no practical threat to ‌current security systems, both Anthropic and independent cryptographers said, and even future quantum computers would need extraordinary amounts of resources to exploit it.
+
+Still, Anthropic said on X that it saw the results &quot;as a limited signal&quot; that weaknesses in a key encryption method might be found down the line.
+
+Outside experts cautioned that the find was still a great distance from having a real-world impact.
+
+&quot;It is a big theoretical result,&quot; said Bart Preneel, a professor at KU Leuven in Belgium and the former president of the International Association for Cryptologic Research. &quot;Many more breakthroughs — and surprising breakthroughs — would be needed before this becomes a real threat.&quot;
+
+Still, the research provides another example of how AI is beginning to reshape cryptography. The field is particularly important because encryption provides the security foundation of the internet age, ⁠protecting everything from digital messages exchanged over smartphones to financial data traded online. But the anticipated development of quantum computing threatens the integrity of many longstanding cryptographic algorithms, prompting the development of post-quantum encryption techniques that are meant to resist efforts to decrypt data using future generations of more powerful machines.
+
+Researchers across industry and academia have devoted significant time and resources to preparing the world for a post-quantum future, for example by devising and deploying algorithms meant to protect the integrity and confidentiality of messages being sent today from spies or hackers who might be able to decode them using powerful computers years from now.
+
+A serious security weakness in post-quantum encryption could disrupt those efforts. While Anthropic&#x27;s announcement, which was first reported by Reuters, falls well short of that, a newly formed group called the Cryptography Incident Review Group that reviewed the company&#x27;s findings said it could be a first step toward finding actual weaknesses.
+
+&quot;It is reasonable to expect that the attack will be improved in the near future,&quot; the group said in a statement. It added that a key question would be whether any future improvements would make such an attack practical.
+
+Anthropic said it tested whether the technique could be extended into a practical attack on widely deployed security schemes and ‌found that ⁠it could not.
+
+&quot;We shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government,&quot; the AI firm said.
+
+Representatives of the White House, the Cybersecurity and Infrastructure Security Agency, the National Institute of Standards and Technology and the National Security Agency did not respond to requests for comment.
+
+RUMOR MILL
+
+Rumors of a major and potentially disruptive development in cryptography have been circulating for days, in part fanned by social media chatter and the Cryptography Incident Review Group&#x27;s formation, which Anthropic engineer Steve Weis disclosed in a brief post on social media site X on Sunday.
+
+With concerns swirling about potential ways to subvert post-quantum encryption and other algorithms, ⁠the review group urged companies to continue switching to the technology.
+
+&quot;Delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires,&quot; it said in a sta
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
 
     <item>
       <title>What lawmakers say they&#x27;ll ask Jensen Huang during his appearances this week</title>
@@ -7251,136 +7453,6 @@ Walmart US CEO David Guggina said that the Walmart+ membership base grew in the 
 Grocery sales also increased in the mid-single digits in the quarter as shoppers focused on essentials while also seeking out holiday items. The company posted some of the highest gains in groceries in three years.
 
 Walmart cut prices on almost 8,000 products at its stores in the quarter. Furner said the company is doing all it can to keep prices as low as possible, despite pressure from higher fuel costs.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Memory supply constraints will be even &#x27;tighter&#x27; in 2027: Micron CTO</title>
-      <author>Paige Oamek</author>
-      <description>Memory supply constraints will be even &#x27;tighter&#x27; in 2027: Micron CTO
-
-2026-11-20
-
-Por Paige Oamek
-
-https://finance.yahoo.com/technology/ai/article/memory-supply-constraints-will-be-even-tighter-in-2027-micron-cto-173141999.html
-
-Laptops are getting more expensive, and chipmakers are feeling the squeeze. The culprit? The ongoing memory shortage that&#x27;s been plaguing the sector.
-
-Unfortunately, it doesn&#x27;t look like relief will arrive anytime soon, according to Micron (MU) president and CTO Scott DeBoer. In a recent interview on Deirdre Bosa Live (video above), he said supply and demand for memory won&#x27;t line up for a long while.
-
-&quot;Our supply, we don&#x27;t see it coming into balance anytime we can actually pick in the future right now,&quot; DeBoer said. The Micron president reiterated that 2027 is expected to be &quot;tighter than 2026.&quot;
-
-During fellow chipmaker Nvidia&#x27;s (NVDA) Tuesday fiscal 2027 Q3 earnings call, its interim CEO Colette Kress noted that rising memory costs will cut into its margins.
-
-As chipmakers race to build powerful AI systems, they need far more memory — especially DRAM — and Micron has been a beneficiary of this ever-climbing demand. DeBoer pointed to AI agents, which &quot;are driving a significant amount of compute demand, memory demand,&quot; and that growth shows no signs of slowing.
-
-Micron is investing over $250 billion in the US to expand DRAM capacity, along with expansions at existing fabs worldwide, but that kind of capacity takes &quot;a long time to build, and that&#x27;s a big part of the supply story that we&#x27;re working to mitigate,&quot; DeBoer said.
-
-Micron&#x27; stock is up roughly 145% since the beginning of the year.</description>
-      <content:encoded><![CDATA[<p>Memory supply constraints will be even &#x27;tighter&#x27; in 2027: Micron CTO</p><p>2026-11-20</p><p>Por Paige Oamek</p><p>https://finance.yahoo.com/technology/ai/article/memory-supply-constraints-will-be-even-tighter-in-2027-micron-cto-173141999.html</p><p>Laptops are getting more expensive, and chipmakers are feeling the squeeze. The culprit? The ongoing memory shortage that&#x27;s been plaguing the sector.</p><p>Unfortunately, it doesn&#x27;t look like relief will arrive anytime soon, according to Micron (MU) president and CTO Scott DeBoer. In a recent interview on Deirdre Bosa Live (video above), he said supply and demand for memory won&#x27;t line up for a long while.</p><p>&quot;Our supply, we don&#x27;t see it coming into balance anytime we can actually pick in the future right now,&quot; DeBoer said. The Micron president reiterated that 2027 is expected to be &quot;tighter than 2026.&quot;</p><p>During fellow chipmaker Nvidia&#x27;s (NVDA) Tuesday fiscal 2027 Q3 earnings call, its interim CEO Colette Kress noted that rising memory costs will cut into its margins.</p><p>As chipmakers race to build powerful AI systems, they need far more memory — especially DRAM — and Micron has been a beneficiary of this ever-climbing demand. DeBoer pointed to AI agents, which &quot;are driving a significant amount of compute demand, memory demand,&quot; and that growth shows no signs of slowing.</p><p>Micron is investing over $250 billion in the US to expand DRAM capacity, along with expansions at existing fabs worldwide, but that kind of capacity takes &quot;a long time to build, and that&#x27;s a big part of the supply story that we&#x27;re working to mitigate,&quot; DeBoer said.</p><p>Micron&#x27; stock is up roughly 145% since the beginning of the year.</p>]]></content:encoded>
-      <pubDate>Fri, 20 Nov 2026 12:32:35 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-11-20_Memory_supply_constraints_will_be_even_tighter_in_2027_Micron_CTO.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-11-20_Memory_supply_constraints_will_be_even_tighter_in_2027_Micron_CTO.mp3" length="977712" type="audio/mpeg"/>
-      <itunes:duration>00:01:44</itunes:duration>
-      <itunes:author>Paige Oamek</itunes:author>
-      <itunes:summary>Memory supply constraints will be even &#x27;tighter&#x27; in 2027: Micron CTO
-
-2026-11-20
-
-Por Paige Oamek
-
-https://finance.yahoo.com/technology/ai/article/memory-supply-constraints-will-be-even-tighter-in-2027-micron-cto-173141999.html
-
-Laptops are getting more expensive, and chipmakers are feeling the squeeze. The culprit? The ongoing memory shortage that&#x27;s been plaguing the sector.
-
-Unfortunately, it doesn&#x27;t look like relief will arrive anytime soon, according to Micron (MU) president and CTO Scott DeBoer. In a recent interview on Deirdre Bosa Live (video above), he said supply and demand for memory won&#x27;t line up for a long while.
-
-&quot;Our supply, we don&#x27;t see it coming into balance anytime we can actually pick in the future right now,&quot; DeBoer said. The Micron president reiterated that 2027 is expected to be &quot;tighter than 2026.&quot;
-
-During fellow chipmaker Nvidia&#x27;s (NVDA) Tuesday fiscal 2027 Q3 earnings call, its interim CEO Colette Kress noted that rising memory costs will cut into its margins.
-
-As chipmakers race to build powerful AI systems, they need far more memory — especially DRAM — and Micron has been a beneficiary of this ever-climbing demand. DeBoer pointed to AI agents, which &quot;are driving a significant amount of compute demand, memory demand,&quot; and that growth shows no signs of slowing.
-
-Micron is investing over $250 billion in the US to expand DRAM capacity, along with expansions at existing fabs worldwide, but that kind of capacity takes &quot;a long time to build, and that&#x27;s a big part of the supply story that we&#x27;re working to mitigate,&quot; DeBoer said.
-
-Micron&#x27; stock is up roughly 145% since the beginning of the year.</itunes:summary>
-    </item>
-
-    <item>
-      <title>JPMorgan, Visa, and Mastercard disclose cyberattack on third-party vendors</title>
-      <author>David Hollerith</author>
-      <description>JPMorgan, Visa, and Mastercard disclose cyberattack on third-party vendors
-
-2026-11-20
-
-Por David Hollerith
-
-https://finance.yahoo.com/markets/article/jpmorgan-visa-and-mastercard-disclose-cyberattack-on-third-party-vendors-190314490.html
-
-JPMorgan Chase (JPM), Visa (V), and Mastercard (MA) said on Thursday that some select customer data, including names and emails, was accessed by attackers after a cyberattack on a vendor.
-
-Spokespeople for the companies said no payments or card data was leaked and that their own systems were not affected by the incident.
-
-JPMorgan said it believes hackers who attacked a third-party vendor accessed marketing data, including customer names and email addresses. The bank also said the incident isn&#x27;t related to outages many of its customers reported earlier this week, which it blamed on a software bug.
-
-&quot;Based on our investigation so far, we believe the attackers accessed certain marketing data held by those vendors, which may include some customer names and email addresses,&quot; a JPMorgan spokesperson said.
-
-&quot;We were recently informed of an incident at a third-party provider that resulted in the exposure of limited amount of email addresses – non-payments information – from a small subset of cardholders enrolled in a specific benefit program,&quot; a Mastercard spokesperson said. &quot;There is no impact to the Mastercard payment network or the ability for people to use their cards,&quot; the person added.
-
-A Visa spokesperson added claims of the incident are associated to a third-party service provider in the Asia Pacific region.
-
-&quot;This is unrelated to any of the system disruptions across different industries this past week,&quot; the Visa spokesperson added.
-
-A ransomware group known as n0n has claimed responsibility for the attacks on the dark web and shared sample data as proof, according to cybersecurity firm SOCRadar.
-
-The cybersecurity firm told Yahoo Finance that it hasn&#x27;t independently verified whether the ransomware group carried out the intrusion. It also supported JPMorgan, Visa and Mastercard&#x27;s statements that the breaches most likely originated at a third-party vendor and involved marketing and benefit-program data such as names and email addresses.
-
-&quot;The most immediate risk for consumers is targeted phishing that impersonates their bank or card provider,&quot; SOCRadar chief information security officer Ensar Seker said in an emailed statement.
-
-The latest incident comes as consumers are on high alert after a string of major technology outages this November. The Wall Street Journal earlier reported the connection between the breaches and the ransomware group.
-
-Follow David Hollerith on X @DsHollers.
-
-Follow Brooke DiPalma on X at @BrookeDiPalma or email her at bdipalma@yahoofinance.com.</description>
-      <content:encoded><![CDATA[<p>JPMorgan, Visa, and Mastercard disclose cyberattack on third-party vendors</p><p>2026-11-20</p><p>Por David Hollerith</p><p>https://finance.yahoo.com/markets/article/jpmorgan-visa-and-mastercard-disclose-cyberattack-on-third-party-vendors-190314490.html</p><p>JPMorgan Chase (JPM), Visa (V), and Mastercard (MA) said on Thursday that some select customer data, including names and emails, was accessed by attackers after a cyberattack on a vendor.</p><p>Spokespeople for the companies said no payments or card data was leaked and that their own systems were not affected by the incident.</p><p>JPMorgan said it believes hackers who attacked a third-party vendor accessed marketing data, including customer names and email addresses. The bank also said the incident isn&#x27;t related to outages many of its customers reported earlier this week, which it blamed on a software bug.</p><p>&quot;Based on our investigation so far, we believe the attackers accessed certain marketing data held by those vendors, which may include some customer names and email addresses,&quot; a JPMorgan spokesperson said.</p><p>&quot;We were recently informed of an incident at a third-party provider that resulted in the exposure of limited amount of email addresses – non-payments information – from a small subset of cardholders enrolled in a specific benefit program,&quot; a Mastercard spokesperson said. &quot;There is no impact to the Mastercard payment network or the ability for people to use their cards,&quot; the person added.</p><p>A Visa spokesperson added claims of the incident are associated to a third-party service provider in the Asia Pacific region.</p><p>&quot;This is unrelated to any of the system disruptions across different industries this past week,&quot; the Visa spokesperson added.</p><p>A ransomware group known as n0n has claimed responsibility for the attacks on the dark web and shared sample data as proof, according to cybersecurity firm SOCRadar.</p><p>The cybersecurity firm told Yahoo Finance that it hasn&#x27;t independently verified whether the ransomware group carried out the intrusion. It also supported JPMorgan, Visa and Mastercard&#x27;s statements that the breaches most likely originated at a third-party vendor and involved marketing and benefit-program data such as names and email addresses.</p><p>&quot;The most immediate risk for consumers is targeted phishing that impersonates their bank or card provider,&quot; SOCRadar chief information security officer Ensar Seker said in an emailed statement.</p><p>The latest incident comes as consumers are on high alert after a string of major technology outages this November. The Wall Street Journal earlier reported the connection between the breaches and the ransomware group.</p><p>Follow David Hollerith on X @DsHollers.</p><p>Follow Brooke DiPalma on X at @BrookeDiPalma or email her at bdipalma@yahoofinance.com.</p>]]></content:encoded>
-      <pubDate>Fri, 20 Nov 2026 12:32:12 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-11-20_JPMorgan_Visa_and_Mastercard_disclose_cyberattack_on_third-party_vendors.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-11-20_JPMorgan_Visa_and_Mastercard_disclose_cyberattack_on_third-party_vendors.mp3" length="1529179" type="audio/mpeg"/>
-      <itunes:duration>00:02:46</itunes:duration>
-      <itunes:author>David Hollerith</itunes:author>
-      <itunes:summary>JPMorgan, Visa, and Mastercard disclose cyberattack on third-party vendors
-
-2026-11-20
-
-Por David Hollerith
-
-https://finance.yahoo.com/markets/article/jpmorgan-visa-and-mastercard-disclose-cyberattack-on-third-party-vendors-190314490.html
-
-JPMorgan Chase (JPM), Visa (V), and Mastercard (MA) said on Thursday that some select customer data, including names and emails, was accessed by attackers after a cyberattack on a vendor.
-
-Spokespeople for the companies said no payments or card data was leaked and that their own systems were not affected by the incident.
-
-JPMorgan said it believes hackers who attacked a third-party vendor accessed marketing data, including customer names and email addresses. The bank also said the incident isn&#x27;t related to outages many of its customers reported earlier this week, which it blamed on a software bug.
-
-&quot;Based on our investigation so far, we believe the attackers accessed certain marketing data held by those vendors, which may include some customer names and email addresses,&quot; a JPMorgan spokesperson said.
-
-&quot;We were recently informed of an incident at a third-party provider that resulted in the exposure of limited amount of email addresses – non-payments information – from a small subset of cardholders enrolled in a specific benefit program,&quot; a Mastercard spokesperson said. &quot;There is no impact to the Mastercard payment network or the ability for people to use their cards,&quot; the person added.
-
-A Visa spokesperson added claims of the incident are associated to a third-party service provider in the Asia Pacific region.
-
-&quot;This is unrelated to any of the system disruptions across different industries this past week,&quot; the Visa spokesperson added.
-
-A ransomware group known as n0n has claimed responsibility for the attacks on the dark web and shared sample data as proof, according to cybersecurity firm SOCRadar.
-
-The cybersecurity firm told Yahoo Finance that it hasn&#x27;t independently verified whether the ransomware group carried out the intrusion. It also supported JPMorgan, Visa and Mastercard&#x27;s statements that the breaches most likely originated at a third-party vendor and involved marketing and benefit-program data such as names and email addresses.
-
-&quot;The most immediate risk for consumers is targeted phishing that impersonates their bank or card provider,&quot; SOCRadar chief information security officer Ensar Seker said in an emailed statement.
-
-The latest incident comes as consumers are on high alert after a string of major technology outages this November. The Wall Street Journal earlier reported the connection between the breaches and the ransomware group.
-
-Follow David Hollerith on X @DsHollers.
-
-Follow Brooke DiPalma on X at @BrookeDiPalma or email her at bdipalma@yahoofinance.com.</itunes:summary>
     </item>
   </channel>
 </rss>
