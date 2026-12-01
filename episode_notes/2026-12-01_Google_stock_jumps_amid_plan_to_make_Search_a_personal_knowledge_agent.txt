@@ -1,0 +1,21 @@
+Google stock jumps amid plan to make Search a 'personal knowledge agent'
+
+2026-12-01
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/google-stock-jumps-amid-plan-to-make-search-a-personal-knowledge-agent-171646969.html
+
+Google (GOOG, GOOGL) stock was up more than 5% on Monday, outpacing the rest of the "Magnificent Seven" as tech stocks rebounded.
+
+Morgan Stanley added Alphabet to its Fresh Money Buy List on Monday, noting the company as one of the likely benefactors from "a sharp rebound" now that the "semiconductor correction is complete." Over the weekend, Elon Musk said Google was interested in renting additional AI computing capacity from SpaceX (SPCX), which already has a $920 million per month deal with the search giant.
+
+Also on Monday, Business Insider reported Google wants to turn its search engine into a "personal knowledge agent" that can make recommendations and carry out tasks for users. Google Search chief Liz Reid shared the internal roadmap with some employees in October, outlining how the company wants Search to evolve in 2027 and beyond.
+
+Google has already announced AI tools in Search for specific tasks, such as calling local businesses to check prices and availability. The new roadmap goes further, envisioning Search itself as a personal assistant that can anticipate users' needs and act on their behalf.
+
+To work as envisioned, the agent would need extensive access to users' apps, data, and preferences. "We cannot build the most personal knowledge agent without knowing you extremely well," the company said. Google already runs many of the services where users keep that information, from email in Gmail and files in Drive to credit cards in Wallet — giving Google a head start in building an agent that can carry out tasks on users' behalf.
+
+The overhaul comes as Google faces questions about how much money it can make from AI-powered searches. Alphabet stock fell 10% in late October after its third quarter Search revenue missed expectations. Google said AI was driving more searches, but the company was making less money from those queries than from traditional ones.
+
+Follow Rani Molla on X at @ranimolla or email her at rani.molla@yahooinc.com.

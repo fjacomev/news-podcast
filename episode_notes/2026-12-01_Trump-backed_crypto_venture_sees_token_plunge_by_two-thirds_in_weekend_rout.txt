@@ -1,0 +1,31 @@
+Trump-backed crypto venture sees token plunge by two-thirds in weekend rout
+
+2026-12-01
+
+Por David Hollerith
+
+https://finance.yahoo.com/markets/crypto/article/trump-backed-crypto-venture-sees-token-plunge-by-two-thirds-in-weekend-rout-131810857.html
+
+The Trump family's flagship crypto venture, World Liberty Financial, is reeling from a brutal weekend sell-off that saw the project's token lose roughly two-thirds of its value, while its stablecoin briefly fell below its crucial $1 peg.
+
+The company said over the weekend that the sell-off forced World Liberty Financial to offload some of its crypto holdings to repay outstanding debt balances. It also blamed major crypto exchange Binance for closing derivative positions tied to the project's flagship coin.
+
+That token, World Liberty Financial (WLFI), lost 67% of its value between Friday and Monday morning, according to Coinbase data. World Liberty's dollar-pegged stablecoin (USD1) also briefly tipped below its crucial $1 price peg, falling as low as $0.95 on Saturday morning before recovering to $0.99. (Disclosure: Yahoo Finance has a partnership with Coinbase.)
+
+The downturn forced World Liberty to sell a portion of its cryptocurrency holdings to repay outstanding debt, the company said Saturday in a post on X. The company said it did not sell any World Liberty tokens in the process.
+
+"Over the past 24 hours, World Liberty Financial has taken proactive steps to strengthen its treasury and reduce liquidation risk amid a broader crypto market downturn," World Liberty Financial said on X.
+
+"These actions are not a reflection of diminished confidence in WLFI or the broader crypto market," the company added.
+
+Bitcoin (BTC) is down more than 3% over the same period. The world's largest cryptocurrency was changing hands below $60,000 as of early Monday morning.
+
+When asked for details beyond what World Liberty laid out on social media, including the cause of the downturn in crypto assets tied to the project, a World Liberty spokesperson pointed to the company's X account, saying in an email Monday to "please stay tuned there."
+
+The dollar-pegged stablecoin, "USD1 is fully backed, 1:1, by US dollars and cash equivalents and is trading back at par," the spokesperson added.
+
+But the fallout hasn't let up for some investors. As of Monday, lenders on crypto platform Dolomite remained unable to withdraw approximately $105 million held in the project's stablecoin, according to analysis from crypto data provider Dune.
+
+World Liberty was both the largest USD1 borrower and lender on Dolomite when the rout began. Roughly $31 million in outstanding loans held on the platform is attributable to World Liberty's venture unit, according to Dune.
+
+In an earlier social media post on Saturday, World Liberty said crypto exchange Binance had closed derivative positions on its platform tied to its token and that the company had seen reports of losses from users due to the platform's actions.

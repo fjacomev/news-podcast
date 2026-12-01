@@ -1,0 +1,17 @@
+CoreWeave seeks $4.3 billion loan tied to Meta contract
+
+2026-12-01
+
+Por Ines Ferré
+
+https://finance.yahoo.com/markets/article/coreweave-seeks-43-billion-loan-tied-to-meta-contract-133814476.html
+
+CoreWeave (CRWV) is reportedly raising $4.3 billion through a secured loan backed by AI chips deployed under its contract with Meta (META), giving the debt-heavy company access to cheaper financing despite its junk credit rating.
+
+Morgan Stanley and Mitsubishi UFJ Financial Group have begun syndicating the loan, according to a Bloomberg report citing a person familiar with the matter. The secured loan carries an interest rate 3.25 percentage points above a benchmark rate and is being sold at a discount of $0.985 to $0.99 for every dollar of debt. It is expected to receive an investment-grade rating.
+
+The financing comes as investors grow increasingly concerned about the neocloud provider's heavy spending on AI infrastructure and the rising cost of capital. The cost of protecting the company's debt against default for five years hit a record high last week. Its $1.25 billion in bonds due in 2032 recently traded below $0.75 on the dollar, a level often associated with financial distress.
+
+CoreWeave's debt is rated junk by Fitch Ratings, Moody's Ratings, and S&P Global Ratings. The company has increasingly turned to a financing structure that allows it to borrow through a separate entity and pledge GPUs as collateral. The strategy allows CoreWeave to raise capital without directly adding the same level of leverage to its parent company while also lowering its borrowing costs.
+
+CoreWeave and neocloud provider Nebius (NBIS) shares rose on Monday. Peers Applied Digital (APLD) and Nvidia-backed IREN (IREN) also gained.

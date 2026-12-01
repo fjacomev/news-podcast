@@ -1,0 +1,29 @@
+AI stocks face an uncomfortable reality despite Wall Street's recent rally
+
+2026-12-01
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/article/ai-stocks-face-an-uncomfortable-reality-despite-wall-streets-recent-rally-183936897.html
+
+Don't let the stock rally on Jensen Huang's return to Nvidia (NVDA) distract from the broad reality most AI stocks are still facing — that the AI trade continues to have a downward bias.
+
+"What's driving these stocks is that [earnings] numbers for 2027, 2028, 2029 are going to have to get cut," Yorkville Ives partner Dan Ives said on Sozzi Unleashed. "That's the fear in the market given the terminal growth rates, given what's happened — data centers, a lot of it. And … with the Fed raising the cost of capital, it costs more for these companies to build it out."
+
+For months, investors couldn't throw enough money at Nvidia, data-center operators, and anything with an AI story. Now they're looking at the bill.
+
+Amazon (AMZN), Microsoft (MSFT), Alphabet (GOOG, GOOGL), Meta (META), and Oracle (ORCL) are spending staggering sums to build the AI infrastructure of the future. But Wall Street wants to know when that spending starts showing up in profits and cash flow.
+
+And here's the kicker: Even companies delivering monster quarters before year-end are getting whacked.
+
+Dell (DELL) and rival HPE (HPE) just blew away earnings estimates and raised their outlooks. Investors still found reasons to sell. That's how nervous this market has become.
+
+Then there's the AI financing problem, a fear made worse by the unwelcome headlines at key financier Nvidia.
+
+Building the AI empire isn't cheap, and some of the companies doing the heavy lifting are borrowing mountains of money to get it done. Credit investors are demanding more compensation for taking that risk.
+
+The cost of financing is climbing.
+
+Meanwhile, the market is getting less convinced that hyperscalers can keep increasing their spending forever. That's a nasty combination for companies whose valuations assume the AI gravy train never slows down.
+
+"There's a lot of narratives," Ives said. "It's been a very traumatic time for tech investors. And I think that's essentially what you're seeing play out here. And it's a scary time from a volatility and risk perspective. But you know, we've been there before. This truly is a fourth industrial revolution. This is not a 1999, 2000 bubble moment. This is a 1997 moment. And maybe some of the growth scares that happened with Cisco back then."
