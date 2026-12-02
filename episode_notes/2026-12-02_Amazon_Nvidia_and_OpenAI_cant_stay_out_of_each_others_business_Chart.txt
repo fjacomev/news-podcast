@@ -1,0 +1,23 @@
+Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart
+
+2026-12-02
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html
+
+Amazon (AMZN) unveiled a new AI model and chip system to power it on Tuesday, the same day Nvidia (NVDA) announced a new family of AI models. Also on Tuesday, Meta (META) began selling its $299 Muse Charm AI gadget, getting to market ahead of OpenAI's planned device.
+
+This one day illustrates how suppliers and customers are increasingly becoming competitors.
+
+Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market. For companies spending billions on AI, what they earn back depends on which products customers will still pay a premium for as more places to buy them emerge.
+
+Amazon, for example, is trying to capture more of what businesses spend on AI. Running more of that work on its own chips reduces its dependence on third-party processors from Nvidia.
+
+Selling access to rival models alongside its own gives AWS a way to keep getting paid even when customers switch models, which is why OpenAI aims to release future cybersecurity models on Amazon Bedrock the same day it releases them on its own platform.
+
+SpaceX (SPCX), the company behind Grok, makes money renting computing power to two of its biggest AI rivals. Google (GOOG, GOOGL) agreed to pay $920 million a month, and Anthropic (ANT) expects to pay about $3.1 billion a month once SpaceX delivers all the computing power it agreed to supply. That gives SpaceX a way to cash in on demand for the same models it's trying to beat.
+
+The AI boom already had companies bankrolling customers who then bought their products. Now they're finding ways to get paid when a rival makes the sale too.
+
+Follow Rani Molla on X at @ranimolla or email her at rani.molla@yahooinc.com.
