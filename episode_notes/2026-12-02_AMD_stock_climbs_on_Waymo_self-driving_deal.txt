@@ -1,0 +1,31 @@
+AMD stock climbs on Waymo self-driving deal
+
+2026-12-02
+
+Por Daniel Howley
+
+https://finance.yahoo.com/technology/article/amd-stock-climbs-on-waymo-self-driving-deal-164401500.html
+
+Alphabet's (GOOG, GOOGL) Waymo and AMD (AMD) announced a multiyear partnership that will see the autonomous vehicle company use AMD's CPUs and other technologies in its self-driving vehicles.
+
+AMD stock rose more than 7% on the news.
+
+"Physical AI is redefining how intelligent systems perceive, decide and act in the real world, and autonomous driving represents one of its most transformative applications," said Salil Raje, senior vice president and general manager for AMD's embedded business, in a statement.
+
+"Together with Waymo, we're providing the processing power to make daily travel safer and more accessible for everyone."
+
+Neither company disclosed the value or length of the agreement.
+
+Waymo uses technologies from a number of companies to power its autonomous vehicles, including AMD rival Nvidia (NVDA), Samsung (005930.KS), Sandisk (SNDK), and TSMC (TSM).
+
+And in August, the self-driving car company announced its own custom chip designed to "process, fuse, and run advanced neural networks on raw sensor data in real time."
+
+AMD is continuing to push its business beyond computer and data center CPUs, and further into the GPU data center and embedded markets, putting it into closer competition with Nvidia and Intel.
+
+In its most recent earnings report, AMD reported 97% data center revenue growth, helping offset declines in its gaming and PC businesses.
+
+Waymo is the current leader in self-driving capabilities, with test vehicles running in cities across the country and rides available from Atlanta, Ga., to Austin, Texas.
+
+According to the company, its vehicles have driven 271.3 million miles without a driver behind the wheel.
+
+Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.

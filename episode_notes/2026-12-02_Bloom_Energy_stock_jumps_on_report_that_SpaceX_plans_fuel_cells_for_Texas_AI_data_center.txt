@@ -1,0 +1,21 @@
+Bloom Energy stock jumps on report that SpaceX plans fuel cells for Texas AI data center
+
+2026-12-02
+
+Por Paige Oamek
+
+https://finance.yahoo.com/markets/stocks/article/bloom-energy-stock-jumps-on-report-that-spacex-plans-fuel-cells-for-texas-ai-data-center-154726987.html
+
+Bloom Energy (BE) stock rose by double digits Tuesday morning, extending Monday's 18% gain after Bloomberg reported that SpaceX (SPCX) plans to use the company's fuel cells to power a massive AI data center in Texas.
+
+In a Nov. 13 permit application, SpaceX proposed installing 4.3 gigawatts of Bloom's natural gas-powered fuel cells at Starbase. The facility would train an AI model to support Starmind, SpaceX's planned network of orbital data centers. The companies have yet to announce a signed deal.
+
+SpaceX's application estimates emissions of pollutants including carbon monoxide and nitrogen oxides. It gives no annual total for carbon dioxide. Using Bloom's emissions figures attached to the filing, Yahoo Finance calculates that the fuel cells could emit roughly 13 million to 16 million US tons of CO2 per year if they run at full capacity around the clock — as the permit states they will. That would nearly match the total annual emissions of global private jet travel or the yearly carbon footprint of roughly 1 million average Americans.
+
+SpaceX said the project falls below the regulated pollutant threshold for a federal major-source construction permit. Greenhouse gas emissions alone can't trigger that requirement.
+
+Long waits for grid connections are pushing data center developers to generate power on-site. Goldman Sachs estimated US data centers will add 52 gigawatts of power capacity in 2028, nearly triple the 18 gigawatts expected this year. Fuel cells account for about 3% of the on-site natural gas power capacity planned for US data centers, compared with 55% for gas turbines, according to Macquarie.
+
+SpaceX would be another big customer for Bloom, which already has an agreement with Oracle (ORCL) to supply up to 2.8 gigawatts of fuel cells for its cloud and AI build-out, which is awaiting permitting approvals.
+
+Construction at the site in Cameron County, Texas, is projected to start Dec. 31, 2026, with operation by Jan. 31, 2027.

@@ -1,0 +1,21 @@
+Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis
+
+2026-12-02
+
+Por Lucas Ropek
+
+https://finance.yahoo.com/technology/articles/nvidia-reportedly-considering-sweeping-changes-205955712.html
+
+A couple of weeks ago, Nvidia's CEO and co-founder Jensen Huang was ousted from his position at the company by its board following his admission of several extramarital affairs. Last week, amidst pressure from the White House, the board reversed course and reinstated him. Now, as Nvidia weathers scrutiny because of the entire debacle, it is also considering making "sweeping changes" to its board, Semafor reported Monday.
+
+The chip maker is considering "either expanding or replacing current board members, as a response to criticism about [the] company's handling of Jensen's ouster, return, and extramarital affair," business journalist Rohan Goswami wrote on X, citing sources at the company.
+
+The Nvidia board, which is now facing scrutiny itself over its handling of its CEO's ouster and return, is currently composed of 10 people. Some of those board members — like its chair Harvey Jones — have been with the company since it went public in 1993, while others were added more recently. The board, which has a controversial history of deference to Huang, does not even have a succession plan to replace him — and Huang, upon his return, reiterated that he didn't think the company needed one.
+
+The recent scandal has largely turned around Huang's admitted relationship with a woman accused of being a Chinese spy. That woman, Alice Huang, previously worked for Megaspeed, one of Nvidia's key chip customers, which has been accused of illegally diverting chips to China and is under investigation by the Justice Department. While Megaspeed has denied wrongdoing, critics worry that Huang may have passed information along to the Chinese government. The Trump administration — which has developed dense ties to Nvidia — has claimed that Jensen Huang's reinstatement at the company did not pose a national security risk.
+
+Nvidia's apparent desire to reorganize its board is complicated somewhat by the fact that the board is still said to be investigating Huang over his ties to the former Megaspeed executive, and it is unclear when (or even if) such a reorganization might occur. Semafor notes that it is unclear what kind of executives might be added to the board, and that no formal process has yet been launched. TechCrunch reached out to Nvidia for more information.
+
+A signal from Nvidia that it may seek change within its leadership ranks would make sense as part of a broader attempt to rehabilitate its image as Huang prepares to face lawmakers. Huang is scheduled to appear before the House Foreign Affairs Committee on Tuesday for a closed-door session before appearing for a public session of the Senate Banking Committee on Thursday.
+
+Additional changes are expected at Nvidia, and the company said Monday that it plans to expand its national security and export compliance controls, which will "strengthen oversight of how its technology is sold, deployed and accessed worldwide."

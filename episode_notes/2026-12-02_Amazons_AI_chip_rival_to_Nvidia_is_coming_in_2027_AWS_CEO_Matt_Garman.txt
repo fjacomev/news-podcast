@@ -1,0 +1,15 @@
+Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman
+
+2026-12-02
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/technology/article/amazons-ai-chip-rival-to-nvidia-is-coming-in-2027-aws-ceo-matt-garman-191533454.html
+
+Amazon (AMZN) is readying to take a big swing at the dominance of Nvidia's (NVDA) AI chips.
+
+AWS CEO Matt Garman confirmed in his keynote at the tech giant's Reinvent conference on Tuesday that the company's new Trainium 4 chips will land in the second half of 2027.
+
+"Last year, we announced Trainium 4, and the chip-level performance that we're seeing is actually higher than we projected last year," Garman said.
+
+He added, "Compared to Trainium 3, Trainium 4 will deliver 10 times higher FP4 compute, five times more memory bandwidth, and twice as much memory capacity, all while being twice as power efficient as Trainium 3."
