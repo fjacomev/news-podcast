@@ -7,7 +7,7 @@
     <link>https://fjacomev.github.io/news-podcast</link>
     <description>Podcast personal de noticias, leido en voz local</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:47:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:27:17 GMT</lastBuildDate>
     <image>
       <url>https://fjacomev.github.io/news-podcast/cover.jpg</url>
       <title>Fernando AI News</title>
@@ -18,6 +18,172 @@
     <itunes:summary>Podcast personal de noticias, leido en voz local</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
+
+    <item>
+      <title>A Closer Look at Claude’s Mac “Apps”</title>
+      <author>Federico Viticci</author>
+      <description>A Closer Look at Claude’s Mac “Apps”
+
+2026-12-02
+
+Por Federico Viticci
+
+https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/
+
+Yesterday, Anthropic announced a major new feature for artifacts, now available in beta for Mac and Windows: the ability for users to turn artifacts into “apps” they can install on their computers. From the company’s blog:
+
+Starting today, you can use Claude artifacts to create, run, and share desktop apps. The “Install as app” feature is rolling out in beta in Claude for Mac and Windows.
+
+When an artifact is installed as a Mac or Windows app, it gets its own icon and opens in its own window instead of inside Claude. You can share it with others, and it needs your permission before it can interact with your computer. You choose how much to allow.
+
+Each app can use Claude and your connectors, and it updates automatically when the underlying artifact is edited. This simplifies the process for building and maintaining apps for both knowledge workers and developers. Requests the app makes to Claude count toward your plan’s usage limits.
+
+If you’re an AppStories listener, you know that I’ve long thought it was only a matter of time until one of the big labs figured out how to turn their models’ frontier coding capabilities into a means to disrupt the App Store. This move feels like Anthropic’s first step in that direction.
+
+Before I get into the technical details, let me say this upfront: if I were Apple, I’d be very concerned that Anthropic is now shipping a nicely packaged system for users to make whatever app they want and turn Apple’s ecosystem into Claude’s ecosystem of tools and mods on their computers.
+
+Now, the way Anthropic made this happen can be debated, but I think the system is based on some clever engineering and savvy lock-in strategy. First, for these apps to work, you need the main Claude app to be installed and logged in with your account. These apps require the main Claude process to be running because every action they perform is actually handled by the Claude app behind the scenes, including permissions such as Full Disk Access. All apps made with Claude (either the ones you make, or the ones shared with you by other people) get installed at ~/Applications/Claude Apps, so they’re indexed by Spotlight and can be pinned to the macOS Dock. In fact, when you first create an app inside a Claude conversation (which can be a regular Claude session – you do not need to use Claude Code for these), there is a cute animation and install flow that puts an app directly in your Dock. It’s not too dissimilar from how the Shortcuts app can add individual shortcuts to your Mac’s Dock.
+
+Crucially, these are not native apps created with Swift or SwiftUI: they’re HTML apps, wrapped inside an Electron shim, which is entirely managed by Claude’s Chromium process for Electron. It’s somewhat reminiscent of Raycast’s Glaze product, which uses Vite/React web apps, rendered inside Apple’s WKWebView, wrapped in a custom Swift shell. (Glaze also added the ability to integrate native Swift modules into their apps; I expect Anthropic to add this too.)
+
+To test out this Claude feature, I wanted to create a disk analyzer utility with a menu bar companion for my Mac. The initial prompt was pure vibe coding:
+
+make me an artifact that analyzes disk space on my Mac with a stunning native Liquid Glass UI and install it in my dock
+
+A few minutes later, Opus 5.5 made something that worked and installed it in my Dock, but it wasn’t great. So, I kept tweaking it. As Claude was working, I noticed that it kept editing a single index.html file:
+
+When the app was done, I asked Claude Code to explain how the other Claude built the app. Here is the Claude Code explanation of it all:
+
+Storage Lens isn’t a traditional Mac app. Its 900 KB bundle holds no web code at all, just three pieces:
+
+- A 51 KB Objective-C launcher, linked only against Cocoa and Foundation. It uses Electron’s “app shim” mechanism to find
+
+/Applicat
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>A Closer Look at Claude’s Mac “Apps”</p><p>2026-12-02</p><p>Por Federico Viticci</p><p>https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/</p><p>Yesterday, Anthropic announced a major new feature for artifacts, now available in beta for Mac and Windows: the ability for users to turn artifacts into “apps” they can install on their computers. From the company’s blog:</p><p>Starting today, you can use Claude artifacts to create, run, and share desktop apps. The “Install as app” feature is rolling out in beta in Claude for Mac and Windows.</p><p>When an artifact is installed as a Mac or Windows app, it gets its own icon and opens in its own window instead of inside Claude. You can share it with others, and it needs your permission before it can interact with your computer. You choose how much to allow.</p><p>Each app can use Claude and your connectors, and it updates automatically when the underlying artifact is edited. This simplifies the process for building and maintaining apps for both knowledge workers and developers. Requests the app makes to Claude count toward your plan’s usage limits.</p><p>If you’re an AppStories listener, you know that I’ve long thought it was only a matter of time until one of the big labs figured out how to turn their models’ frontier coding capabilities into a means to disrupt the App Store. This move feels like Anthropic’s first step in that direction.</p><p>Before I get into the technical details, let me say this upfront: if I were Apple, I’d be very concerned that Anthropic is now shipping a nicely packaged system for users to make whatever app they want and turn Apple’s ecosystem into Claude’s ecosystem of tools and mods on their computers.</p><p>Now, the way Anthropic made this happen can be debated, but I think the system is based on some clever engineering and savvy lock-in strategy. First, for these apps to work, you need the main Claude app to be installed and logged in with your account. These apps require the main Claude process to be running because every action they perform is actually handled by the Claude app behind the scenes, including permissions such as Full Disk Access. All apps made with Claude (either the ones you make, or the ones shared with you by other people) get installed at ~/Applications/Claude Apps, so they’re indexed by Spotlight and can be pinned to the macOS Dock. In fact, when you first create an app inside a Claude conversation (which can be a regular Claude session – you do not need to use Claude Code for these), there is a cute animation and install flow that puts an app directly in your Dock. It’s not too dissimilar from how the Shortcuts app can add individual shortcuts to your Mac’s Dock.</p><p>Crucially, these are not native apps created with Swift or SwiftUI: they’re HTML apps, wrapped inside an Electron shim, which is entirely managed by Claude’s Chromium process for Electron. It’s somewhat reminiscent of Raycast’s Glaze product, which uses Vite/React web apps, rendered inside Apple’s WKWebView, wrapped in a custom Swift shell. (Glaze also added the ability to integrate native Swift modules into their apps; I expect Anthropic to add this too.)</p><p>To test out this Claude feature, I wanted to create a disk analyzer utility with a menu bar companion for my Mac. The initial prompt was pure vibe coding:</p><p>make me an artifact that analyzes disk space on my Mac with a stunning native Liquid Glass UI and install it in my dock</p><p>A few minutes later, Opus 5.5 made something that worked and installed it in my Dock, but it wasn’t great. So, I kept tweaking it. As Claude was working, I noticed that it kept editing a single index.html file:</p><p>When the app was done, I asked Claude Code to explain how the other Claude built the app. Here is the Claude Code explanation of it all:</p><p>Storage Lens isn’t a traditional Mac app. Its 900 KB bundle holds no web code at all, just three pieces:</p><p>- A 51 KB Objective-C launcher, linked only against Cocoa and Foundation. It uses Electron’s “app shim” mechanism to find</p><p>/Applicat</p>]]></content:encoded>
+      <pubDate>Wed, 02 Dec 2026 14:27:11 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-02_A_Closer_Look_at_Claudes_Mac_Apps.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-02_A_Closer_Look_at_Claudes_Mac_Apps.mp3" length="8256730" type="audio/mpeg"/>
+      <itunes:duration>00:15:40</itunes:duration>
+      <itunes:author>Federico Viticci</itunes:author>
+      <itunes:summary>A Closer Look at Claude’s Mac “Apps”
+
+2026-12-02
+
+Por Federico Viticci
+
+https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/
+
+Yesterday, Anthropic announced a major new feature for artifacts, now available in beta for Mac and Windows: the ability for users to turn artifacts into “apps” they can install on their computers. From the company’s blog:
+
+Starting today, you can use Claude artifacts to create, run, and share desktop apps. The “Install as app” feature is rolling out in beta in Claude for Mac and Windows.
+
+When an artifact is installed as a Mac or Windows app, it gets its own icon and opens in its own window instead of inside Claude. You can share it with others, and it needs your permission before it can interact with your computer. You choose how much to allow.
+
+Each app can use Claude and your connectors, and it updates automatically when the underlying artifact is edited. This simplifies the process for building and maintaining apps for both knowledge workers and developers. Requests the app makes to Claude count toward your plan’s usage limits.
+
+If you’re an AppStories listener, you know that I’ve long thought it was only a matter of time until one of the big labs figured out how to turn their models’ frontier coding capabilities into a means to disrupt the App Store. This move feels like Anthropic’s first step in that direction.
+
+Before I get into the technical details, let me say this upfront: if I were Apple, I’d be very concerned that Anthropic is now shipping a nicely packaged system for users to make whatever app they want and turn Apple’s ecosystem into Claude’s ecosystem of tools and mods on their computers.
+
+Now, the way Anthropic made this happen can be debated, but I think the system is based on some clever engineering and savvy lock-in strategy. First, for these apps to work, you need the main Claude app to be installed and logged in with your account. These apps require the main Claude process to be running because every action they perform is actually handled by the Claude app behind the scenes, including permissions such as Full Disk Access. All apps made with Claude (either the ones you make, or the ones shared with you by other people) get installed at ~/Applications/Claude Apps, so they’re indexed by Spotlight and can be pinned to the macOS Dock. In fact, when you first create an app inside a Claude conversation (which can be a regular Claude session – you do not need to use Claude Code for these), there is a cute animation and install flow that puts an app directly in your Dock. It’s not too dissimilar from how the Shortcuts app can add individual shortcuts to your Mac’s Dock.
+
+Crucially, these are not native apps created with Swift or SwiftUI: they’re HTML apps, wrapped inside an Electron shim, which is entirely managed by Claude’s Chromium process for Electron. It’s somewhat reminiscent of Raycast’s Glaze product, which uses Vite/React web apps, rendered inside Apple’s WKWebView, wrapped in a custom Swift shell. (Glaze also added the ability to integrate native Swift modules into their apps; I expect Anthropic to add this too.)
+
+To test out this Claude feature, I wanted to create a disk analyzer utility with a menu bar companion for my Mac. The initial prompt was pure vibe coding:
+
+make me an artifact that analyzes disk space on my Mac with a stunning native Liquid Glass UI and install it in my dock
+
+A few minutes later, Opus 5.5 made something that worked and installed it in my Dock, but it wasn’t great. So, I kept tweaking it. As Claude was working, I noticed that it kept editing a single index.html file:
+
+When the app was done, I asked Claude Code to explain how the other Claude built the app. Here is the Claude Code explanation of it all:
+
+Storage Lens isn’t a traditional Mac app. Its 900 KB bundle holds no web code at all, just three pieces:
+
+- A 51 KB Objective-C launcher, linked only against Cocoa and Foundation. It uses Electron’s “app shim” mechanism to find
+
+/Applicat
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
+
+    <item>
+      <title>Crypto breathes a sigh of relief after Anthropic&#x27;s encryption disclosure</title>
+      <author>David Hollerith</author>
+      <description>Crypto breathes a sigh of relief after Anthropic&#x27;s encryption disclosure
+
+2026-12-02
+
+Por David Hollerith
+
+https://finance.yahoo.com/markets/crypto/article/crypto-breathes-a-sigh-of-relief-after-anthropics-encryption-disclosure-160520628.html
+
+Bitcoin (BTC-USD) climbed back above $60,000 early Tuesday after artificial intelligence giant Anthropic (ANT) said its latest research into cryptography posed no immediate threat to real-world security systems.
+
+Speculation that Anthropic&#x27;s unreleased AI models had made a breakthrough in cracking encryption helped fuel a sell-off in cryptocurrencies Monday, extending a growing worry that AI advancements could pose an existential risk to the world of digital assets.
+
+Anthropic said late Monday that its Claude model had uncovered weaknesses in some of the advanced cryptographic methods designed to withstand attacks from future quantum computers.
+
+The findings do not directly threaten the cryptography that bitcoin or ether currently rely on to secure transactions.
+
+In the past 24 hours, bitcoin&#x27;s price has risen 3% and is changing hands above $60,000. Meanwhile, major privacy coin Zcash (ZEC) is up 8%.
+
+Crypto stocks are also catching some of the relief. Shares of Coinbase Global (COIN), Galaxy Digital (GLXY), and Strategy (MSTR) rose by about 7% or more Tuesday morning. (Disclosure: Yahoo Finance has a partnership with Coinbase.)
+
+Crypto&#x27;s relief rally on Tuesday comes after days of selling pressure from investors in US exchange-traded funds holding bitcoin, ether, and other major crypto assets. US spot bitcoin ETFs shed an estimated $424 million on Monday, marking a ninth consecutive trading day of net outflows, according to JPMorgan.
+
+Even so, the breakthrough is a reminder that one of the crypto industry&#x27;s biggest long-term tech worries may come sooner than anticipated.
+
+While crypto developers have been weighing how to upgrade blockchains to withstand the eventual arrival of powerful quantum computers, Anthropic&#x27;s findings suggest advances in artificial intelligence could not only add urgency to their deadline but also complicate the development of those defenses.
+
+Last week, the Ethereum Foundation said it&#x27;s prioritizing the need to build defenses against advanced artificial intelligence over those designed to thwart quantum threats. Two days later, a developer group for Zcash urged the privacy coin&#x27;s wider community to migrate away from older privacy channels more quickly, citing the Anthropic-enabled proofing of the so-called Riemann hypothesis.
+
+As speculation around the Anthropic release gained more attention, Ark Invest CEO Cathie Wood defended worries on Monday, arguing the crypto world&#x27;s encryption is far ahead of traditional financial services.
+
+&quot;Crypto probably is faring much better than banks,&quot; Wood claimed in a post on X.
+
+Follow David Hollerith on X @DsHollers.</description>
+      <content:encoded><![CDATA[<p>Crypto breathes a sigh of relief after Anthropic&#x27;s encryption disclosure</p><p>2026-12-02</p><p>Por David Hollerith</p><p>https://finance.yahoo.com/markets/crypto/article/crypto-breathes-a-sigh-of-relief-after-anthropics-encryption-disclosure-160520628.html</p><p>Bitcoin (BTC-USD) climbed back above $60,000 early Tuesday after artificial intelligence giant Anthropic (ANT) said its latest research into cryptography posed no immediate threat to real-world security systems.</p><p>Speculation that Anthropic&#x27;s unreleased AI models had made a breakthrough in cracking encryption helped fuel a sell-off in cryptocurrencies Monday, extending a growing worry that AI advancements could pose an existential risk to the world of digital assets.</p><p>Anthropic said late Monday that its Claude model had uncovered weaknesses in some of the advanced cryptographic methods designed to withstand attacks from future quantum computers.</p><p>The findings do not directly threaten the cryptography that bitcoin or ether currently rely on to secure transactions.</p><p>In the past 24 hours, bitcoin&#x27;s price has risen 3% and is changing hands above $60,000. Meanwhile, major privacy coin Zcash (ZEC) is up 8%.</p><p>Crypto stocks are also catching some of the relief. Shares of Coinbase Global (COIN), Galaxy Digital (GLXY), and Strategy (MSTR) rose by about 7% or more Tuesday morning. (Disclosure: Yahoo Finance has a partnership with Coinbase.)</p><p>Crypto&#x27;s relief rally on Tuesday comes after days of selling pressure from investors in US exchange-traded funds holding bitcoin, ether, and other major crypto assets. US spot bitcoin ETFs shed an estimated $424 million on Monday, marking a ninth consecutive trading day of net outflows, according to JPMorgan.</p><p>Even so, the breakthrough is a reminder that one of the crypto industry&#x27;s biggest long-term tech worries may come sooner than anticipated.</p><p>While crypto developers have been weighing how to upgrade blockchains to withstand the eventual arrival of powerful quantum computers, Anthropic&#x27;s findings suggest advances in artificial intelligence could not only add urgency to their deadline but also complicate the development of those defenses.</p><p>Last week, the Ethereum Foundation said it&#x27;s prioritizing the need to build defenses against advanced artificial intelligence over those designed to thwart quantum threats. Two days later, a developer group for Zcash urged the privacy coin&#x27;s wider community to migrate away from older privacy channels more quickly, citing the Anthropic-enabled proofing of the so-called Riemann hypothesis.</p><p>As speculation around the Anthropic release gained more attention, Ark Invest CEO Cathie Wood defended worries on Monday, arguing the crypto world&#x27;s encryption is far ahead of traditional financial services.</p><p>&quot;Crypto probably is faring much better than banks,&quot; Wood claimed in a post on X.</p><p>Follow David Hollerith on X @DsHollers.</p>]]></content:encoded>
+      <pubDate>Wed, 02 Dec 2026 14:23:00 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-02_Crypto_breathes_a_sigh_of_relief_after_Anthropics_encryption_disclosure.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-02_Crypto_breathes_a_sigh_of_relief_after_Anthropics_encryption_disclosure.mp3" length="1644481" type="audio/mpeg"/>
+      <itunes:duration>00:03:00</itunes:duration>
+      <itunes:author>David Hollerith</itunes:author>
+      <itunes:summary>Crypto breathes a sigh of relief after Anthropic&#x27;s encryption disclosure
+
+2026-12-02
+
+Por David Hollerith
+
+https://finance.yahoo.com/markets/crypto/article/crypto-breathes-a-sigh-of-relief-after-anthropics-encryption-disclosure-160520628.html
+
+Bitcoin (BTC-USD) climbed back above $60,000 early Tuesday after artificial intelligence giant Anthropic (ANT) said its latest research into cryptography posed no immediate threat to real-world security systems.
+
+Speculation that Anthropic&#x27;s unreleased AI models had made a breakthrough in cracking encryption helped fuel a sell-off in cryptocurrencies Monday, extending a growing worry that AI advancements could pose an existential risk to the world of digital assets.
+
+Anthropic said late Monday that its Claude model had uncovered weaknesses in some of the advanced cryptographic methods designed to withstand attacks from future quantum computers.
+
+The findings do not directly threaten the cryptography that bitcoin or ether currently rely on to secure transactions.
+
+In the past 24 hours, bitcoin&#x27;s price has risen 3% and is changing hands above $60,000. Meanwhile, major privacy coin Zcash (ZEC) is up 8%.
+
+Crypto stocks are also catching some of the relief. Shares of Coinbase Global (COIN), Galaxy Digital (GLXY), and Strategy (MSTR) rose by about 7% or more Tuesday morning. (Disclosure: Yahoo Finance has a partnership with Coinbase.)
+
+Crypto&#x27;s relief rally on Tuesday comes after days of selling pressure from investors in US exchange-traded funds holding bitcoin, ether, and other major crypto assets. US spot bitcoin ETFs shed an estimated $424 million on Monday, marking a ninth consecutive trading day of net outflows, according to JPMorgan.
+
+Even so, the breakthrough is a reminder that one of the crypto industry&#x27;s biggest long-term tech worries may come sooner than anticipated.
+
+While crypto developers have been weighing how to upgrade blockchains to withstand the eventual arrival of powerful quantum computers, Anthropic&#x27;s findings suggest advances in artificial intelligence could not only add urgency to their deadline but also complicate the development of those defenses.
+
+Last week, the Ethereum Foundation said it&#x27;s prioritizing the need to build defenses against advanced artificial intelligence over those designed to thwart quantum threats. Two days later, a developer group for Zcash urged the privacy coin&#x27;s wider community to migrate away from older privacy channels more quickly, citing the Anthropic-enabled proofing of the so-called Riemann hypothesis.
+
+As speculation around the Anthropic release gained more attention, Ark Invest CEO Cathie Wood defended worries on Monday, arguing the crypto world&#x27;s encryption is far ahead of traditional financial services.
+
+&quot;Crypto probably is faring much better than banks,&quot; Wood claimed in a post on X.
+
+Follow David Hollerith on X @DsHollers.</itunes:summary>
+    </item>
 
     <item>
       <title>Bloom Energy stock jumps on report that SpaceX plans fuel cells for Texas AI data center</title>
@@ -7007,128 +7173,6 @@ UBS strategists noted they still expect the S&amp;P 500 to reach new highs in th
 The firm recently downgraded US equities from Attractive to Neutral.
 
 Strategists advise reducing tech concentration and moving into intermediate-duration bonds, such as 2- to 10-year maturities, as they can offer strong yields and portfolio protection.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Goldman Traders See Entry Point in US Stocks But Warn of Risks</title>
-      <author>Natalia Kniazhevich</author>
-      <description>Goldman Traders See Entry Point in US Stocks But Warn of Risks
-
-2026-11-23
-
-Por Natalia Kniazhevich
-
-https://finance.yahoo.com/markets/stocks/articles/goldman-traders-see-entry-point-190502514.html
-
-(Bloomberg) -- Goldman Sachs Group Inc.&#x27;s trading desk says last week&#x27;s selloff has created an attractive opportunity to snap up US stocks. Still, the bank cautions that overall investor positioning remains elevated, signaling the broader capitulation needed for a meaningful rally could be missing.
-
-Most Read from Bloomberg
-
-The bank&#x27;s Volatility Panic Index spiked to 9.8 out of 10 on Friday, approaching historical extremes. Hedge funds have aggressively reduced exposure, with the bank&#x27;s prime brokerage data showing a third consecutive week of global equity selling. Short sales outpaced long purchases by 1.5 to 1, while US single-stock shorting reached the highest level since June 2022 on a weekly level. Fundamental long-short funds have pushed a measure of their risk appetite known as net leverage to 42.3%, the lowest level in a year.
-
-Hedge funds&#x27; equity unwind has become &quot;quite extended&quot; and markets are nearing a &quot;tactical entry&quot; point, the bank&#x27;s trading desk wrote in a note to clients on Sunday. But a few major headwinds are still in place: the broader stock-market positioning remains elevated, the Federal Reserve is expected to keep raising interest rates and future profits from massive artificial intelligence investments remain uncertain.
-
-&quot;Generally speaking, panic like we&#x27;ve recently seen has been a good opportunity to start adding risk,&quot; the bank&#x27;s traders wrote in the note. &quot;But there are two important differences with today&#x27;s setup that we&#x27;re getting pushback on.&quot;
-
-The first major risk to a meaningful rally in US equities is the Fed, according to Goldman. The bank&#x27;s traders pointed to parallels with the fourth quarter of 2018, when the Fed&#x27;s tightening cycle and weakening risk appetite pushed US stocks to the brink of a bear market. After a sharp selloff in October 2018, the S&amp;P 500 proceeded to fall another 6.8% before reaching a bottom. In the five historical instances when Goldman&#x27;s panic index exceeded 9 during a rate-hiking cycle, the S&amp;P 500 has gained just 0.4% on average in the next three months.
-
-The second important variable is broader investor positioning, which hasn&#x27;t followed hedge funds in slashing equity exposure. Goldman&#x27;s US Equity Sentiment Indicator, which tracks nine positioning measures across groups like mutual funds and retail investors, remains in the 75th percentile of historical observations. Investors have poured nearly $170 billion into US equity mutual funds and exchange-traded funds since the start of the fourth quarter, while asset managers&#x27; equity futures exposure sits in the 82nd percentile of readings going back 10 years ago.</description>
-      <content:encoded><![CDATA[<p>Goldman Traders See Entry Point in US Stocks But Warn of Risks</p><p>2026-11-23</p><p>Por Natalia Kniazhevich</p><p>https://finance.yahoo.com/markets/stocks/articles/goldman-traders-see-entry-point-190502514.html</p><p>(Bloomberg) -- Goldman Sachs Group Inc.&#x27;s trading desk says last week&#x27;s selloff has created an attractive opportunity to snap up US stocks. Still, the bank cautions that overall investor positioning remains elevated, signaling the broader capitulation needed for a meaningful rally could be missing.</p><p>Most Read from Bloomberg</p><p>The bank&#x27;s Volatility Panic Index spiked to 9.8 out of 10 on Friday, approaching historical extremes. Hedge funds have aggressively reduced exposure, with the bank&#x27;s prime brokerage data showing a third consecutive week of global equity selling. Short sales outpaced long purchases by 1.5 to 1, while US single-stock shorting reached the highest level since June 2022 on a weekly level. Fundamental long-short funds have pushed a measure of their risk appetite known as net leverage to 42.3%, the lowest level in a year.</p><p>Hedge funds&#x27; equity unwind has become &quot;quite extended&quot; and markets are nearing a &quot;tactical entry&quot; point, the bank&#x27;s trading desk wrote in a note to clients on Sunday. But a few major headwinds are still in place: the broader stock-market positioning remains elevated, the Federal Reserve is expected to keep raising interest rates and future profits from massive artificial intelligence investments remain uncertain.</p><p>&quot;Generally speaking, panic like we&#x27;ve recently seen has been a good opportunity to start adding risk,&quot; the bank&#x27;s traders wrote in the note. &quot;But there are two important differences with today&#x27;s setup that we&#x27;re getting pushback on.&quot;</p><p>The first major risk to a meaningful rally in US equities is the Fed, according to Goldman. The bank&#x27;s traders pointed to parallels with the fourth quarter of 2018, when the Fed&#x27;s tightening cycle and weakening risk appetite pushed US stocks to the brink of a bear market. After a sharp selloff in October 2018, the S&amp;P 500 proceeded to fall another 6.8% before reaching a bottom. In the five historical instances when Goldman&#x27;s panic index exceeded 9 during a rate-hiking cycle, the S&amp;P 500 has gained just 0.4% on average in the next three months.</p><p>The second important variable is broader investor positioning, which hasn&#x27;t followed hedge funds in slashing equity exposure. Goldman&#x27;s US Equity Sentiment Indicator, which tracks nine positioning measures across groups like mutual funds and retail investors, remains in the 75th percentile of historical observations. Investors have poured nearly $170 billion into US equity mutual funds and exchange-traded funds since the start of the fourth quarter, while asset managers&#x27; equity futures exposure sits in the 82nd percentile of readings going back 10 years ago.</p>]]></content:encoded>
-      <pubDate>Mon, 23 Nov 2026 12:23:25 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-11-23_Goldman_Traders_See_Entry_Point_in_US_Stocks_But_Warn_of_Risks.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-11-23_Goldman_Traders_See_Entry_Point_in_US_Stocks_But_Warn_of_Risks.mp3" length="1590634" type="audio/mpeg"/>
-      <itunes:duration>00:02:54</itunes:duration>
-      <itunes:author>Natalia Kniazhevich</itunes:author>
-      <itunes:summary>Goldman Traders See Entry Point in US Stocks But Warn of Risks
-
-2026-11-23
-
-Por Natalia Kniazhevich
-
-https://finance.yahoo.com/markets/stocks/articles/goldman-traders-see-entry-point-190502514.html
-
-(Bloomberg) -- Goldman Sachs Group Inc.&#x27;s trading desk says last week&#x27;s selloff has created an attractive opportunity to snap up US stocks. Still, the bank cautions that overall investor positioning remains elevated, signaling the broader capitulation needed for a meaningful rally could be missing.
-
-Most Read from Bloomberg
-
-The bank&#x27;s Volatility Panic Index spiked to 9.8 out of 10 on Friday, approaching historical extremes. Hedge funds have aggressively reduced exposure, with the bank&#x27;s prime brokerage data showing a third consecutive week of global equity selling. Short sales outpaced long purchases by 1.5 to 1, while US single-stock shorting reached the highest level since June 2022 on a weekly level. Fundamental long-short funds have pushed a measure of their risk appetite known as net leverage to 42.3%, the lowest level in a year.
-
-Hedge funds&#x27; equity unwind has become &quot;quite extended&quot; and markets are nearing a &quot;tactical entry&quot; point, the bank&#x27;s trading desk wrote in a note to clients on Sunday. But a few major headwinds are still in place: the broader stock-market positioning remains elevated, the Federal Reserve is expected to keep raising interest rates and future profits from massive artificial intelligence investments remain uncertain.
-
-&quot;Generally speaking, panic like we&#x27;ve recently seen has been a good opportunity to start adding risk,&quot; the bank&#x27;s traders wrote in the note. &quot;But there are two important differences with today&#x27;s setup that we&#x27;re getting pushback on.&quot;
-
-The first major risk to a meaningful rally in US equities is the Fed, according to Goldman. The bank&#x27;s traders pointed to parallels with the fourth quarter of 2018, when the Fed&#x27;s tightening cycle and weakening risk appetite pushed US stocks to the brink of a bear market. After a sharp selloff in October 2018, the S&amp;P 500 proceeded to fall another 6.8% before reaching a bottom. In the five historical instances when Goldman&#x27;s panic index exceeded 9 during a rate-hiking cycle, the S&amp;P 500 has gained just 0.4% on average in the next three months.
-
-The second important variable is broader investor positioning, which hasn&#x27;t followed hedge funds in slashing equity exposure. Goldman&#x27;s US Equity Sentiment Indicator, which tracks nine positioning measures across groups like mutual funds and retail investors, remains in the 75th percentile of historical observations. Investors have poured nearly $170 billion into US equity mutual funds and exchange-traded funds since the start of the fourth quarter, while asset managers&#x27; equity futures exposure sits in the 82nd percentile of readings going back 10 years ago.</itunes:summary>
-    </item>
-
-    <item>
-      <title>California AG subpoenas Nvidia over worries about Huang’s ties with China</title>
-      <author>Ram Iyer</author>
-      <description>California AG subpoenas Nvidia over worries about Huang’s ties with China
-
-2026-11-23
-
-Por Ram Iyer
-
-https://finance.yahoo.com/technology/articles/california-ag-subpoenas-nvidia-over-132111430.html
-
-California&#x27;s Attorney General Rob Bonta on Thursday evening said the state has served an investigative subpoena to Nvidia following news of former CEO Jensen Huang&#x27;s affair with a woman who the U.S. government believes is a Chinese spy.
-
-The state is investigating the company to find out if its advanced GPUs or confidential information may have been shared with China, and if the company had somehow misled its investors and the public.
-
-&quot;The conduct of Nvidia and its former CEO raises bright red flags, including about the ways in which the company may have misled investors,&quot; Bonta said in a statement.
-
-&quot;My office is investigating whether Nvidia or Jensen Huang&#x27;s actions resulted in China obtaining advanced chips or confidential information — and if Nvidia misled investors and the public about this risk, in violation of the law,&quot; he added.
-
-The investigation comes in the wake of a messy couple of weeks for Nvidia, which has overnight come under intense scrutiny around the world due to the implications of Huang&#x27;s alleged relationship with the Chinese national, Alice Huang (who is not related to Jensen).
-
-The Nvidia founder resigned last week after further revelations of extramarital affairs with the company&#x27;s employees. And while many tech voices have been petitioning Nvidia to bring back Huang as CEO, saying they see him as indispensable to the further development of the AI industry, the company&#x27;s new chair, Harvey Jones, said earlier this week that Nvidia had no intention of reinstating Huang to his position.
-
-The company&#x27;s board has hired a law firm as well as an independent slate of directors to investigate the extent of the damage, and the U.S. government is trying to find out the extent of Alice Huang&#x27;s ties with the Chinese government.
-
-The U.S. Congress is also gearing up to subpoena Huang, seeking questions about the affair, and the SEC is said to be launching a civil probe into the company, trying to find out if Nvidia&#x27;s public disclosures could have misled investors.
-
-Democratic representatives have also opened an inquiry into the Trump administration&#x27;s management of Nvidia&#x27;s chip sales to China. In a scathing letter to Commerce Secretary Howard Lutnick, Democrats last week asked the Commerce Department to preserve records about an arrangement that they called questionable and illegal.
-
-&quot;Nvidia is in a messy, transnational situation but the underlying principle of our corporate securities law is clear: Companies cannot mislead their investors,&quot; Bonta wrote.
-
-Huang has agreed to testify before Congress after several senior lawmakers threatened to subpoena him.</description>
-      <content:encoded><![CDATA[<p>California AG subpoenas Nvidia over worries about Huang’s ties with China</p><p>2026-11-23</p><p>Por Ram Iyer</p><p>https://finance.yahoo.com/technology/articles/california-ag-subpoenas-nvidia-over-132111430.html</p><p>California&#x27;s Attorney General Rob Bonta on Thursday evening said the state has served an investigative subpoena to Nvidia following news of former CEO Jensen Huang&#x27;s affair with a woman who the U.S. government believes is a Chinese spy.</p><p>The state is investigating the company to find out if its advanced GPUs or confidential information may have been shared with China, and if the company had somehow misled its investors and the public.</p><p>&quot;The conduct of Nvidia and its former CEO raises bright red flags, including about the ways in which the company may have misled investors,&quot; Bonta said in a statement.</p><p>&quot;My office is investigating whether Nvidia or Jensen Huang&#x27;s actions resulted in China obtaining advanced chips or confidential information — and if Nvidia misled investors and the public about this risk, in violation of the law,&quot; he added.</p><p>The investigation comes in the wake of a messy couple of weeks for Nvidia, which has overnight come under intense scrutiny around the world due to the implications of Huang&#x27;s alleged relationship with the Chinese national, Alice Huang (who is not related to Jensen).</p><p>The Nvidia founder resigned last week after further revelations of extramarital affairs with the company&#x27;s employees. And while many tech voices have been petitioning Nvidia to bring back Huang as CEO, saying they see him as indispensable to the further development of the AI industry, the company&#x27;s new chair, Harvey Jones, said earlier this week that Nvidia had no intention of reinstating Huang to his position.</p><p>The company&#x27;s board has hired a law firm as well as an independent slate of directors to investigate the extent of the damage, and the U.S. government is trying to find out the extent of Alice Huang&#x27;s ties with the Chinese government.</p><p>The U.S. Congress is also gearing up to subpoena Huang, seeking questions about the affair, and the SEC is said to be launching a civil probe into the company, trying to find out if Nvidia&#x27;s public disclosures could have misled investors.</p><p>Democratic representatives have also opened an inquiry into the Trump administration&#x27;s management of Nvidia&#x27;s chip sales to China. In a scathing letter to Commerce Secretary Howard Lutnick, Democrats last week asked the Commerce Department to preserve records about an arrangement that they called questionable and illegal.</p><p>&quot;Nvidia is in a messy, transnational situation but the underlying principle of our corporate securities law is clear: Companies cannot mislead their investors,&quot; Bonta wrote.</p><p>Huang has agreed to testify before Congress after several senior lawmakers threatened to subpoena him.</p>]]></content:encoded>
-      <pubDate>Mon, 23 Nov 2026 12:22:47 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-11-23_California_AG_subpoenas_Nvidia_over_worries_about_Huangs_ties_with_China.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-11-23_California_AG_subpoenas_Nvidia_over_worries_about_Huangs_ties_with_China.mp3" length="1532474" type="audio/mpeg"/>
-      <itunes:duration>00:02:48</itunes:duration>
-      <itunes:author>Ram Iyer</itunes:author>
-      <itunes:summary>California AG subpoenas Nvidia over worries about Huang’s ties with China
-
-2026-11-23
-
-Por Ram Iyer
-
-https://finance.yahoo.com/technology/articles/california-ag-subpoenas-nvidia-over-132111430.html
-
-California&#x27;s Attorney General Rob Bonta on Thursday evening said the state has served an investigative subpoena to Nvidia following news of former CEO Jensen Huang&#x27;s affair with a woman who the U.S. government believes is a Chinese spy.
-
-The state is investigating the company to find out if its advanced GPUs or confidential information may have been shared with China, and if the company had somehow misled its investors and the public.
-
-&quot;The conduct of Nvidia and its former CEO raises bright red flags, including about the ways in which the company may have misled investors,&quot; Bonta said in a statement.
-
-&quot;My office is investigating whether Nvidia or Jensen Huang&#x27;s actions resulted in China obtaining advanced chips or confidential information — and if Nvidia misled investors and the public about this risk, in violation of the law,&quot; he added.
-
-The investigation comes in the wake of a messy couple of weeks for Nvidia, which has overnight come under intense scrutiny around the world due to the implications of Huang&#x27;s alleged relationship with the Chinese national, Alice Huang (who is not related to Jensen).
-
-The Nvidia founder resigned last week after further revelations of extramarital affairs with the company&#x27;s employees. And while many tech voices have been petitioning Nvidia to bring back Huang as CEO, saying they see him as indispensable to the further development of the AI industry, the company&#x27;s new chair, Harvey Jones, said earlier this week that Nvidia had no intention of reinstating Huang to his position.
-
-The company&#x27;s board has hired a law firm as well as an independent slate of directors to investigate the extent of the damage, and the U.S. government is trying to find out the extent of Alice Huang&#x27;s ties with the Chinese government.
-
-The U.S. Congress is also gearing up to subpoena Huang, seeking questions about the affair, and the SEC is said to be launching a civil probe into the company, trying to find out if Nvidia&#x27;s public disclosures could have misled investors.
-
-Democratic representatives have also opened an inquiry into the Trump administration&#x27;s management of Nvidia&#x27;s chip sales to China. In a scathing letter to Commerce Secretary Howard Lutnick, Democrats last week asked the Commerce Department to preserve records about an arrangement that they called questionable and illegal.
-
-&quot;Nvidia is in a messy, transnational situation but the underlying principle of our corporate securities law is clear: Companies cannot mislead their investors,&quot; Bonta wrote.
-
-Huang has agreed to testify before Congress after several senior lawmakers threatened to subpoena him.</itunes:summary>
     </item>
   </channel>
 </rss>
