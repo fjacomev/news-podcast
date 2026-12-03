@@ -1,0 +1,51 @@
+'The game of espionage has changed': How Silicon Valley is increasingly targeted by foreign intelligence
+
+2026-12-03
+
+Por Jake Conley
+
+https://finance.yahoo.com/markets/article/the-game-of-espionage-has-changed-how-silicon-valley-is-increasingly-targeted-by-foreign-intelligence-110000697.html
+
+Nvidia (NVDA) CEO Jensen Huang's affair with a woman US intelligence officials have said may be a Chinese asset comes amid a shift in international espionage efforts: Spies are increasingly targeting the private sector, particularly the tech industry, instead of the government.
+
+Where front-running innovations critical to national security used to come out of government laboratories and top-secret military projects, those developments now largely originate in Silicon Valley, Chip Usher, senior director for intelligence at the security consultancy Special Competitive Studies Project, told Yahoo Finance.
+
+"We are well past the Vannevar Bush days, where key innovations were developed at the Pentagon or NASA or the intelligence community," said Usher, who spent more than 30 years at the US Central Intelligence Agency. "The game of espionage has changed to match."
+
+Private industry has long played a key role in the development of technologies critical to US national security. Companies including DuPont, Eastman Kodak, and Union Carbide were among the industrial giants enlisted by the federal government to support the Manhattan Project during World War II.
+
+That balance has shifted. Where the government once directed and financed many of the country's most consequential technological endeavors, the US has become increasingly reliant on innovations developed by private companies pursuing commercial objectives.
+
+Private-sector businesses performed nearly 80% of all research and development work in the US in 2024, while the government accounted for only 8% — a divide that has steadily widened since the early 1980s, per federal data.
+
+Usher said that has coincided with a shift in the international espionage community's efforts, which are increasingly targeting the corporate sector and its employees.
+
+"[There is a] growing importance of advanced technologies to not just our economy, but to the fate of nations," he said. "Silicon Valley is the beating heart of innovation, and everybody wants in, so that [espionage attempts] is not going to stop."
+
+The Office of the Director of National Intelligence issued a similar warning in 2024, writing to the US business community, "Unfortunately, our adversaries continue to exploit early-stage investments in US startups to take their sensitive data," threatening "US economic and national security and can directly lead to the failure of these companies."
+
+That shift has also shown up in China, the US's primary opponent in the race toward the forefront of AI technologies critical to national security, as Communist Party bulletins written by senior leaders of China's intelligence apparatus have laid out emerging priorities around the advent of AI.
+
+Questions directed to Huang by the House of Representatives' Foreign Affairs Committee and the Select Committee on China in the closed-door hearing on Tuesday were expected to focus on the relationship between Huang and Alice Huang,the former head of Singapore-based data center company Megaspeed, and whether advanced Nvidia chips were exported to China in violation of US export controls
+
+Huang said in a public statement on Tuesday that he didn't believe Alice Huang was a Chinese intelligence asset or spy, and that he does not believe he "ever provided sensitive or confidential information about NVIDIA or anything else."
+
+"Some countries are trying every means to 'strangle' China in key technology fields, and the technological competition among major countries has entered the most intense, challenging, and critical 'close combat period,'" Chen Yixin, head of China's Ministry of State Security, wrote in a party bulletin in December.
+
+Yixin wrote in a separate bulletin in April that the Ministry of State Security will "deepen the fight against blockades" and "solve the problems of 'not being able to obtain, buy, or beg for' these technologies."
+
+Former FBI director Christopher Wray and Ken McCallum, the current director general of the UK's MI5 domestic intelligence agency, warned of the same threat to the business and technology community from Chinese espionage efforts in a joint address in 2022.
+
+"Most of what is at risk from Chinese Communist Party aggression is not, so to speak, my stuff," McCallum said. "It's yours — the world-leading expertise, technology, research and commercial advantage developed and held by people in this room, and others like you."
+
+In what the FBI has described the case as the first-ever conviction of AI-related economic espionage, a federal jury in January convicted a former Google software engineer of establishing covert relationships with two companies controlled by the Chinese government and stealing more than 2,000 pages of confidential information relating to Google's chipmaking efforts and other proprietary technology.
+
+Only weeks ago in November, the Department of Justice indicted a Russian national on charges of conspiring to act as an agent of a foreign government, "conduct[ing] surveillance and gather[ing] information about employees of a Silicon Valley technology and defense company." The Russian national, Igor D'iu, was "allegedly recruited, directed, and funded by the Russian government," the Justice Department said.
+
+The shift in the focus of espionage efforts will require Silicon Valley to update its thinking and operational security around the threat posed by foreign intelligence services, Usher said, including more direct coordination between the tech sector and the US national security apparatus.
+
+In opening remarks released to the public on Tuesday, Huang said to congressional leaders that he and Nvidia "welcome the opportunity to work constructively with Congress and the Administration to develop the policies that best ensure America's security and success." Nvidia on Monday announced an expansion of its national security and export policy compliance efforts.
+
+"The United States intelligence community and the national security enterprise needs to expand its perception, its interpretation, of what our attack surface looks like to include our companies," Usher said. "[There is a] growing importance of advanced technologies to not just our economy, but to the fate of nations."
+
+Follow Jake Conley on X @byjakeconley or email him at jake.conley@yahooinc.com.

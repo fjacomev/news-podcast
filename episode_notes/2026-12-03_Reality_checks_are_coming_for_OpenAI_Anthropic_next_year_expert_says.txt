@@ -1,0 +1,23 @@
+'Reality checks' are coming for OpenAI, Anthropic next year, expert says
+
+2026-12-03
+
+Por Aaron McDade
+
+https://finance.yahoo.com/technology/article/reality-checks-are-coming-for-openai-anthropic-next-year-expert-says-183850301.html
+
+The leading AI labs will likely face a major test next year as markets deliver "reality checks" on their financial metrics and valuations, according to a corporate finance expert.
+
+Aswath Damodaran, a professor at New York University's Stern School of Business who teaches corporate finance and valuation, told Yahoo Finance's Deirdre Bosa on Tuesday that OpenAI (OPAI.PVT) and Anthropic (ANT) will likely face more scrutiny over their finances next year.
+
+"I think with Anthropic, we're going to see actual numbers come in, and we can't play this game of ARR [annualized recurring revenue] much longer," Damodaran said. "I think the market is going to demand some reality checks along the way."
+
+Damodaran called Anthropic's valuation "absurd" and predicted it will fall unless the costs of training and running its AI models start to improve, and said that OpenAI "is going to have a tough time going public at the trillion-dollar market cap it wants."
+
+Damodaran noted that total revenue from AI products to date is between $250 billion and $300 billion, a fraction of the $4 trillion to $5 trillion in capital expenditures spent on AI infrastructure such as data centers. "Either those revenues have to become trillions of dollars for us to break even, or we're going to be writing off a big chunk of that capex," Damodaran said.
+
+Along with revenue growth and valuation, Damodaran said the competition between the two firms will remain in focus in 2027, but Anthropic "looks like it's in the lead" of the AI race for now.
+
+Recent reports noted OpenAI has struggled to close a downsized $20 billion funding round, but fundraising isn't the only troubling headline facing the firm lately. The Information, citing people familiar with the matter, reported on Tuesday that the ChatGPT maker expects to burn through $45 billion this year, above its prior projections.
+
+Even with his concerns about the valuations and costs facing the AI labs, Damodaran pointed out that the rise of two trillion-dollar companies from nothing in just a few years is "an amazing creation," and settling at a valuation of $1 trillion wouldn't make either lab a failure.
