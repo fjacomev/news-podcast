@@ -1,0 +1,33 @@
+The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring
+
+2026-12-03
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html
+
+The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring
+
+The cybersecurity trade has turned into one of the hottest on Wall Street heading into year-end.
+
+And a brutal new warning underscores why.
+
+Cybersecurity stocks are surging in premarket trading on Thursday after eight of the world's biggest technology companies issued an extraordinary warning: The world needs to upgrade its encryption systems as soon as possible.
+
+Shares of Cloudflare (NET) jumped 10%, CrowdStrike (CRWD) rose 7%, and Palo Alto Networks (PANW) gained 8%.
+
+The warning, backed by OpenAI (OPAI.PVT), Anthropic (ANT), Google (GOOG), Microsoft (MSFT), Apple (AAPL), Amazon (AMZN), Oracle (ORCL) and Cloudflare, followed an alert from the National Security Agency (NSA) that discoveries by AI companies pose a "significant threat" to cryptographic systems protecting sensitive information.
+
+Cloudflare CEO Matthew Prince wasn't exactly subtle about the urgency.
+
+"Do not ignore this. Do not underestimate it," he warned in an X post, noting that his company had been briefed on something significant.
+
+He later added in another post, "The best advice right now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms. We're not doomed; the researchers have been responsible, and we have time before any potential techniques are released, but this is no longer a drill."
+
+The concern is that advances in AI and quantum computing could undermine encryption that protects everything from online banking and cryptocurrency to government communications. The proposed answer is post-quantum cryptography — stronger security designed to withstand future threats.
+
+Companies and governments may have to spend aggressively to upgrade their defences. That means a potentially enormous new market for cybersecurity providers, which is why their stock prices are ripping higher.
+
+AI isn't just creating a technology boom. It's creating a security bill. And somebody is going to get paid to collect it.
+
+Brian Sozzi is Yahoo Finance's Executive Editor, host of the Sozzi Unleashed morning show, the 'Power Players With Brian Sozzi' podcast and a member of Yahoo Finance's editorial leadership team.

@@ -1,0 +1,29 @@
+Amazon to buy 120 Blue Origin rocket launches for upgraded internet satellites
+
+2026-12-03
+
+Por Joey Roulette
+
+https://finance.yahoo.com/technology/articles/amazon-buy-120-blue-origin-103708471.html
+
+By Joey Roulette
+
+WASHINGTON, Dec 3 (Reuters) - Amazon (AMZN) said on Thursday it signed a deal with Jeff Bezos' Blue Origin to buy 120 New Glenn rocket launches to get over 5,000 of its broadband internet satellites to orbit starting in 2029, a massive order likely worth billions of dollars as the company races to get an initial phase of its space-based internet venture up and running.
+
+Amazon's satellite internet unit Leo, a budding rival to SpaceX's vast Starlink constellation, has faced repeated delays in its satellite deployment plans because of mishaps with the rockets it has previously booked.
+
+The Blue Origin order adds to the 100 launches already ordered and will serve a next-generation tranche of Leo satellites that will follow Amazon's initial batch of 3,236, of which roughly 13% have reached orbit since the company's deployment campaign began in 2025.
+
+Blue Origin's New Glenn, the centerpiece of the company's launch business that also rivals SpaceX, has flown three missions since debuting in 2025, its third flight a mission failure. An engine issue in May ahead of its fourth flight triggered a launchpad explosion that will keep it grounded until at least next month.
+
+Amazon's latest deal for the rocket includes 70 of a more powerful variant of New Glenn that has not yet flown, the New Glenn 9x4, marking that model's first customer.
+
+Amazon did not disclose the value of the deal. It said, "New Glenn's reusable design lowers per-satellite launch costs."
+
+The company last month lost 40 Leo satellites in a rocket failure with United Launch Alliance's Vulcan launcher. That failure deepened a dire shortage in US launch capacity and further held up Amazon's deployment plans, as New Glenn remains grounded and SpaceX winds down sales of its Falcon 9, the world's most active rocket.
+
+Amazon has launch contracts with SpaceX for its Falcon 9, as well as with France's Arianespace, whose Ariane 6 rocket last month sent 36 Leo satellites to orbit from a launch site in French Guiana. Amazon has moved up planned Falcon 9 launches after the recent rocket failures, with the next mission planned this month.
+
+The company on Tuesday announced it will spend nearly $2 billion to build a 700,000-square-foot satellite manufacturing facility in the state of Washington. Amazon said that the expansion will triple its satellite production capacity as it builds batches of new satellites capable of connecting directly with mobile devices.
+
+(Reporting by Joey Roulette in Washington; Editing by Sriraj Kalluvila)
