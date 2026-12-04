@@ -1,0 +1,25 @@
+Strategy, Coinbase, and Robinhood stocks slide as bitcoin drops
+
+2026-12-04
+
+Por Paige Oamek
+
+https://finance.yahoo.com/markets/crypto/article/strategy-coinbase-and-robinhood-stocks-slide-as-bitcoin-drops-151219280.html
+
+Crypto stocks took a beating Thursday morning as growing worries over digital security sent the sector on a downward spiral.
+
+Bitcoin (BTC-USD) plunged more than 11% in 24 hours, hitting its lowest level since August 2024 and marking its steepest daily sell-off since February. The cryptocurrency is now down roughly 40% year-to-date, wiping out nearly $1.5 trillion from its record high last year. Per Yahoo Finance's calculations, it's just the sixth time since 2014 that bitcoin has fallen 10% or more to a yearly low.
+
+Crypto-linked stocks tumbled Thursday morning. Strategy (MSTR) sank 15%, while Robinhood (HOOD) fell over 3%. Coinbase (COIN) and Circle (CRCL) slid roughly 8%.
+
+On Wednesday, the US National Security Agency urged operators of the government's most sensitive systems to "immediately accelerate" their move to quantum-proof encryption, noting that artificial intelligence companies had made "recent discoveries" affecting some current standards.
+
+Read more: Bitcoin price tumbles to 2-year lows. Is it an investing opportunity?
+
+Bitcoin's security relies on cryptographic signatures that prove who owns each coin, and if those were broken, attackers could forge signatures and steal funds.
+
+That night, Amazon (AMZN), Anthropic, Apple (AAPL), Cloudflare (NET), Google (GOOGL), Microsoft (MSFT), OpenAI, and Oracle (ORCL) released a joint statement saying they "strongly support" the government's guidance.
+
+Meanwhile, Elon Musk also weighed in, posting, "Ur btc is safe (for now)." As Yahoo's Brian Sozzi wrote on Thursday, the "for now" in that sentence does a lot of work.
+
+Meanwhile, cybersecurity stocks caught a bid. CrowdStrike (CRWD), Palo Alto Networks (PANW), and Cloudflare (NET) each gained more than 12% early Thursday as investors bet on a coming wave of security upgrades.

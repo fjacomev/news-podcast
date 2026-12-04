@@ -1,0 +1,81 @@
+Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony
+
+2026-12-04
+
+Por Paige Oamek
+
+https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html
+
+Nvidia (NVDA) CEO Jensen Huang appeared before the Senate Banking Committee on Thursday to testify about his relationship with suspected Chinese spy and former Megaspeed executive Alice Huang and chip smuggling operations to China.
+
+The public hearing, Jensen Huang's first, featured several surprising moments and combative interactions between the chief executive and senators, with lawmakers frequently questioning Jensen Huang's naivety about chip shipments to the US's top technological and military adversary.
+
+Senators also hammered Jensen Huang over Nvidia's succession planning, with at least one senator calling for the committee to subpoena the company's board.
+
+These are the biggest moments from the Nvidia chief's hearing.
+
+Nvidia stock fell 4% before the bell on Friday.
+
+Senators challenged Jensen Huang's narrative of naivety
+
+Democratic Sen. Elizabeth Warren kicked off the hearing's confrontational tone, asking: "Are you the only CEO in the world who doesn't read front-page stories?"
+
+She then questioned Huang's October statement to Bloomberg that Nvidia had accounted for all its chip deployments to Megaspeed.
+
+"What I want to know now is, when you made that statement two months ago, was that a lie, or if it was true, tell us right now. How many chips did Nvidia sell to Megaspeed, and which ones were deployed to China?"
+
+Sen. John Kennedy, known for his colorful questions and remarks during hearings, did not disappoint. The Republican senator from Louisiana started off his time with this doozy of a question:
+
+"We have an attractive Chinese businesswoman, 20 years your junior, who's buying billions of dollars worth of Nvidia chips and technology. Nvidia is making a 75% profit margin on those chips. She's using that technology to run a data center, or data centers, whose main customers were Chinese companies listed as military, as Chinese military companies, by the Department of Defense. And on top of that, she wants to have sex with you. That didn't raise any red flags?"
+
+"No red flags from our work with Megaspeed was ever raised," Jensen Huang replied.
+
+Kennedy pushed back, arguing that the Nvidia CEO should have been more aware of his company's importance and of China's tactics of spying.
+
+Unsatisfied with Huang's answer, Kennedy got spicy: "You want to plead you're just this naive? I don't mean any disrespect, but do you think Elvis is still alive? Do you think you can land on the sun if you go at night?"
+
+We learned a lot more about the Nvidia CEO's relationship with Alice Huang
+
+Jensen Huang confirmed that his relationship with Alice Huang began in late 2024 or early 2025 and ended in early 2026.
+
+Sen. Jack Reed, a Democrat from Rhode Island, asked Jensen Huang, "During your numerous conferences and discussions with the president, did he ever bring up the allegations against Miss Huang?" to which Huang said no.
+
+Reed followed with a question: "Did you ever have any conversation with the president about Miss Huang?" to which the Nvidia CEO responded, "Not until it came to light, sir."
+
+"I did not share I had sexual — I had sex with Alice," said Huang, appearing to trip over his words. He also later stated that he and the alleged spy were "not in love" and that during his interactions with her he "did not believe she was a Chinese intelligence asset or a spy."
+
+Nvidia's changes were greater than Jensen Huang perceived, he said
+
+Huang maintained throughout his public comments on Thursday that Nvidia is a different company today than the one he sketched out in a Denny's more than 30 years ago — and that his understanding of Nvidia's role hadn't kept pace.
+
+"For over 30 years, I focused Nvidia on moving technology forward and growing the company," Huang said in his opening statement. "I have been devoted to engineering and building a world-leading technology business and did not see clearly enough, until recently, Nvidia's place in geopolitics."
+
+That response garnered significant pushback from members of the Senate Banking Committee, including questions from Senator Cynthia Lummis (R-Wyo.) about whether Nvidia had created government-level security protocols at the level of the Central Intelligence Agency (CIA) or the National Security Agency (NSA).
+
+Nvidia on Monday announced plans to expand its national security and export control compliance programs, including the creation of a new chief compliance officer role and the elevation of the company's chief security officer to report directly to Huang. The announcement, which Huang referenced throughout his testimony, wasn't enough to stop critical commentary from the Banking Committee.
+
+"You don't make Uncrustables," Ohio Republican Sen. Bernie Moreno said during Thursday's hearing. "You make very important, incredibly transformational technology that can be weaponized [and] that kills Americans."
+
+Senators also paid significant attention to Huang's approach to succession planning, a topic that has been squarely in focus ever since Huang's 11-day ouster from his role as CEO. Huang, who is reported to have as many as 60 people who report directly to him, said on Thursday that while Nvidia takes succession seriously, the company doesn't believe in "heir apparent designation."
+
+"Nvidia was built differently," Huang said. "If we build our company like every other company, we would achieve the same thing as every other company."
+
+Huang, in response to questions about succession planning from Sen. Bill Hagerty (R-Tenn.), argued that if he had anointed an heir apparent 10 years ago, "it would be precisely the wrong person today" because of how fast the technological landscape is changing.
+
+"I believe that you have significant key man risk in this company," Hagerty said. "I also believe the board of directors has an obligation to the shareholders to have a coherent succession plan in place."
+
+Discrepancies over Megaspeed came to light
+
+Sen. Catherine Cortez Masto, a Democrat from Nevada, pressed the CEO on his handling of Megaspeed, a company under a Commerce Department export-control investigation since 2024, noting that he was contacted about it in May 2025 and later placed the company on a no-sell list.
+
+"That was in 2025, yet you admitted today that from late 2024 into early 2026, you were still having a relationship with Miss Huang from Megaspeed. So, it is astounding to all of us how you can sit here today … talking about how you do not believe your chips have been diverted," Cortez Mastro said. "We actually have documentation from federal officials showing that they have been diverted."
+
+In October, in an interview with Bloomberg, Huang told the outlet, "We've studied all their deployments of our GPUs and counted every one," referring to Megaspeed, adding that he thought "the US government also has as well."
+
+However, Nvidia's high-performance Blackwell AI chips that are banned for export to China have surfaced inside a Shanghai data center tied to Alice Huang and Megaspeed. Sen. Chris Van Hollen followed up on this interview.
+
+"Is it your testimony today that you do not believe that Megaspeed or any of its affiliates transferred any chips, including Blackwell chips, to China?" asked Van Hollen.
+
+"Based on our investigation, we have found no evidence that the claims were substantiated," replied Huang.But when asked about other actors that may have played a role in those chips arriving in the country, Huang had this to say:
+
+"We are learning about these affiliates through media reports just as you are, and we are going to get to the bottom of this … We are going to look into it; we are going to work with law enforcement, but at the moment I don't think we have any conclusions we can make."

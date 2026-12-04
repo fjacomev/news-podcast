@@ -1,0 +1,61 @@
+Crypto Insiders Urge Calm as AI Fears Fuel Brutal Bitcoin Rout
+
+2026-12-04
+
+Por Ryan Weeks; Anna Irrera
+
+https://finance.yahoo.com/markets/crypto/articles/crypto-insiders-urge-calm-ai-162523378.html
+
+(Bloomberg) -- Andrew Webley woke up on Thursday to a crypto market in meltdown. By breakfast time in London, market bellwether Bitcoin had plunged to around $55,000 — and still had further to fall.
+
+Most Read from Bloomberg
+
+Webley, who runs London-listed Bitcoin accumulator Smarter Web Co., decided to capitalize on the decline and buy more tokens for his own personal stash. By early afternoon, Bitcoin had fallen more than 14% to a two-year low as other investors headed for the exit instead.
+
+Driving the token's retreat were fears that advances in artificial intelligence and quantum computing could soon undermine the cryptographic foundations of digital assets. On Wednesday, the National Security Agency urged an accelerated shift to cryptography designed to withstand attacks by quantum computers. That followed a disclosure from Anthropic PBC that its Claude AI models had identified weaknesses in the math operating some of those defenses.
+
+While the NSA's statement applied to the entire universe of digital commerce, it was felt most acutely in cryptocurrencies, whose existence is mediated by a network of computers using hard-to-alter code that runs largely beyond the reach of human supervision. Should some advanced technology figure out a way to subvert it, billions of dollars in stored value might be debased faster than technologists are able to react.
+
+Webley brushed off the warnings. "Everyone's acting as if this afternoon, no Bitcoin wallet's going to be safe," he said in an interview. "And that's what markets do, right? Markets overreact."
+
+Across the crypto industry, a similar message was taking shape: This isn't the final call, but it's time to prepare for it. Even as executives sought to reassure investors amid a crisis-level selloff, developers were weighing how quickly they could overhaul the technology that keeps digital assets secure.
+
+Take Adam Back, the chief executive officer Blockstream Corp., who is believed by some to be Satoshi Nakamoto, Bitcoin's pseudonymous creator — a claim he denies. The Anthropic announcement was "an academic sort of gotcha nerd-snipe," he said in an interview, while the NSA warning was similarly immaterial for Bitcoin.
+
+Even so, Blockstream has spent the last 18 months working on a system called SHRINCS to boost Bitcoin's resilience in a post-quantum world. Recent AI breakthroughs are "real, if largely theoretical" for the moment, Back said.
+
+"That doesn't mean we should relax, because there have been a number of non-cryptographic but AI-related security issues in the past six months. It is a time to move," he added.
+
+Conservative Shift
+
+A similar attitude can be observed in the Ethereum ecosystem, which underpins countless major cryptocurrency projects, platforms and activity. Ether, the second largest cryptocurrency and Ethereum's native token, fell more than 10% on Thursday.
+
+The NSA announcement was just the latest in a series of warnings, said Ansgar Dietrichs, executive director and co-founder of Ethlabs, a research and development nonprofit.
+
+Similar developments over the coming year will "keep chipping away" at the foundations of cryptography, he said, but some parts will remain robust. The right response is to migrate "to the most conservative basis that you can possibly find."
+
+For Ethereum, as with SHRINCS, that means moving to a system that makes it even harder for computers to forge the digital signatures that approve transactions. Dietrichs expects the blockchain network to be fully prepared for the threat of quantum computing by the end of 2027, but stressed that developers could move faster if needed — albeit at the expense of some functionality.
+
+Already, he and his colleagues are discussing whether to advise investors who've got hundreds of millions of dollars sitting on Ethereum to move their assets sooner.
+
+"Until you hear a very specific recommendation targeted at you, you should not feel compelled to act," he said. "Headless acting probably just puts you at risk."
+
+Others have already started to take action. A number of long-dormant Bitcoin wallets, which had amassed their holdings more than a decade ago, began to move some of their coins to new addresses on Thursday. The movements show how even the industry's earliest adopters are seeking to reduce their exposure, according to Lacie Zhang, research lead at Bitget Wallet.
+
+For now, the crypto industry appears to be focused on the task at hand. Crypto exchange Coinbase established an independent advisory board on quantum in January, convening experts to help tackle the topic's biggest issues and respond quicker to incoming threats.
+
+Post-quantum solutions also already exist for some blockchain networks, crypto hedge fund Re7 Capital founder Evgeny Gokhberg said, while others are actively working toward implementing them in 2027 and beyond.
+
+As a result, the big question seems not to be whether the latest warnings necessitate action, but how pressing the threat may be. Oren Yomtov, blockchain research lead at crypto technology company Fireblocks, said the risks are indeed "more immediate" than people may have first assumed.
+
+"Nobody showed an actual attack on crypto wallets or their underlying cryptographic assumptions, but the 2030-2035 planning timelines should be shortened," Yomtov added.
+
+Advances in AI are such, though, that the crypto industry appears to be taking no chances.
+
+"A powerful enough quantum computer would break the elliptic-curve signatures most secure processes and most blockchains rely on today, and nobody can say with confidence when that will be," said Laurent Castillo, vice president of engineering architecture at Ledger SAS, a crypto security firm. "We don't think that's a reason to wait."
+
+(Updates with additional context in fourth paragraph.)
+
+Most Read from Bloomberg Businessweek
+
+2026 Bloomberg L.P.
