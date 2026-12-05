@@ -1,0 +1,29 @@
+OpenAI is leaping blind into its IPO, even with Anthropic paving the way
+
+2026-12-05
+
+Por Hamza Shaban
+
+https://finance.yahoo.com/technology/article/openai-is-leaping-blind-into-its-ipo-even-with-anthropic-paving-the-way-110000580.html
+
+Prepping for an IPO is tricky even in the best of times. That's especially true for a new wave of transformational AI companies, whose ambitions are recognized as earth-shattering but whose business propositions and profitability are still untested.
+
+Anthropic (ANT) had the privilege of going first. And clever analysts can argue the merits and drawbacks of being first to debut on the market. The fragility and fickleness of the AI trade also meant that, depending on when you looked at Anthropic's stock price over the past two weeks, you could be proven either wrong or vindicated about the Claude maker's impeccable timing.
+
+OpenAI (OPAI.PVT) is the next frontier AI lab to leap into an IPO. And it's confronting a similar scheduling problem.
+
+Earlier this week, the Wall Street Journal reported the company behind ChatGPT is falling short of its internal quarterly revenue targets, in the latest destabilizing news in the run-up to its IPO — and destabilizing for other AI stocks too. The report drew renewed concerns about the sustainability of the company's growth and added pressure to put forward the strongest case to appeal to potential investors.
+
+"We are still in the very early stages of realizing the economic potential of this technology," OpenAI said in a statement. "Our advertising business is scaling rapidly, and we're unlocking significant new commercial opportunities in areas like cybersecurity."
+
+OpenAI ended November with about $50 billion in annualized revenue, according to the report. That figure was roughly unchanged from two months earlier and nearly 20% below the company's internal guidance.
+
+The worrying update sent shockwaves throughout the market. AI-related stocks fell, highlighting the sensitivity to any new morsel of information and how the standing of a still-private but important company can serve as a barometer for an entire industry.
+
+The AI trade is experiencing a tough go as it is, even without this latest wrinkle of revenue uncertainty. And for OpenAI, the downbeat narrative adds to its IPO scheduling problem. If the company delays its debut to shore up its financials, investors might get spooked. And the broader market might perceive the move as a vote of no confidence for AI as an enterprise.
+
+But if OpenAI charges ahead, confident that its investments will prove fruitful, turbulent market conditions might weaken its debut anyway. Both scenarios carry risk, and swiftly changing AI narratives make it hard to gauge whether waiting out a storm is worse than just trying to sail around it.
+
+Anthropic leading the way presumably gave OpenAI a model to learn from. Some adjustments on pricing here, and better judgment on timing there. But with so many competing variables, even a heavily prepped OpenAI will be taking a leap of faith.
+
+Follow Hamza Shaban on X @hshaban.

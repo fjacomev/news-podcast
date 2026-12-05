@@ -1,0 +1,33 @@
+Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good
+
+2026-12-05
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html
+
+Add Microsoft (MSFT) co-founder Bill Gates to the growing list of tech heavyweights warning about artificial intelligence this week.
+
+"Soon AI will be substantially better than people at most tasks, and there is no limit to how much better it can become," Gates said in a new letter Friday to members and incoming members of Congress.
+
+Gates continued, "As someone who believes deeply in the power of innovation to improve people's lives, I have always wanted technological advances to go as fast as possible. With AI, my feelings are different. We want to maximize the benefits and prevent the problems. This would be a lot easier if the technology were advancing at a slower pace. Unfortunately, the risks are already emerging and the problems may cause significant harm in the next few years. This is why it is so important for you to make addressing AI your highest priority. The stakes could not be higher."
+
+Gates' concerns come amid a fresh warning from OpenAI (OPAI.PVT), Anthropic (ANT), Google (GOOG), Microsoft (MSFT), Apple (AAPL), Amazon (AMZN), Oracle (ORCL), and Cloudflare (NET) about security risks posed by AI. This followed an alert from the US National Security Agency (NSA) that discoveries made by AI companies pose a "significant threat" to cryptographic systems that protect sensitive information.
+
+Cloudflare CEO Matthew Prince wasn't exactly subtle about the urgency.
+
+"Do not ignore this. Do not underestimate it," he warned in an X post, noting that his company had been briefed on something significant.
+
+The concern is that advances in AI and quantum computing could undermine the encryption that protects everything from online banking and cryptocurrency to government communications. The proposed answer is post-quantum cryptography — stronger security designed to withstand future threats.
+
+Gates proposed a 100-day, seven-step action plan on AI for members of Congress.
+
+Congress needs to start using AI itself. Gates said lawmakers and their staff should use AI to analyze legislation, budgets, and constituent needs.
+
+"A congressional office or committee using AI can be more than twice as effective as one that does not," Gates notes.
+
+Put AI to work fixing government services. Fund pilot programs that help families access benefits, small businesses navigate government, and underserved communities get healthcare. Keep human assistance available.
+
+Gates said, "AI can make all government agencies far more efficient and responsive."
+
+Give one person responsibility for AI policy. Gates wants a central, empowered office to coordinate AI policy across federal agencies and establish standards for evaluating AI models.

@@ -1,0 +1,37 @@
+Why November's lower unemployment rate is actually bad news
+
+2026-12-05
+
+Por Hamza Shaban
+
+https://finance.yahoo.com/economy/article/why-novembers-lower-unemployment-rate-is-actually-bad-news-164435712.html
+
+The November jobs report surprised markets with a loss of 6,000 jobs — a far different result than the expected gain of 90,000.
+
+But the data release from the Bureau of Labor Statistics also showed that the unemployment rate fell to 4% from 4.1% — which at first glance seems like a silver lining.
+
+It's not. What it means is worse.
+
+"Unemployment fell to 4%, but was more driven by a falling participation rate than job creation," ING's James Knightley wrote.
+
+In other words, people are deciding to quit looking for work, thus leaving the labor force entirely. That's because the unemployment rate officially counts only people without work who are actively seeking a job — a critical difference from "labor force participation." That number mostly remained unchanged.
+
+Economist ' reactions were very clear: This is yet another indication that we are firmly in a "low-hire, low-fire economy," even if other economic data earlier this week pointed to an increase in job openings.
+
+This is one of those counterintuitive pieces of data, like how bad news can sometimes be good news for stocks. (For example, layoffs often boost stocks, or a bad economic data day like today can also boost stocks if it changes what markets think the Fed will do without causing worry.)
+
+BlackRock's Rick Rieder, who was a Fed chair candidate, said this new wrinkle in the unemployment rate is meaningful.
+
+"In addition to the data volatility we've witnessed this year, we have also experienced a meaningful reduction in labor supply in some segments of the economy," Rieder wrote after the data was released.
+
+On top of that, Rieder noted an "uptick in productivity growth in some sectors that argues for a reduced need for new labor."
+
+Immediately, AI comes to mind. But Rieder wrote that while he expects AI shocks are coming, "the fact is that the productivity gains we've seen predated the widespread adoption of AI and can be found in many other technological advances as well," suggesting that this is merely a continuation of a trend that has seen profit-per-employee numbers surge to 25-year highs.
+
+"A great deal more can now be accomplished by many businesses utilizing roughly the same labor inputs," Rieder added. Again, this is before any major AI impacts, prompting questions about what's ahead and reflecting Bill Gates's warning to Congress this week.
+
+For the Fed, markets still expect two rate hikes soon: one in December and another in January. The Fed has admitted it's far more concerned about inflation than the labor market right now, which, even with this data, is still considered solid by economists.
+
+Still, Knightley views markets as too aggressively pricing the Fed's moves, given lower wage growth and calming commodity prices. All of which raise the stakes for the next few inflation reports.
+
+Follow Hamza Shaban on X @hshaban.
