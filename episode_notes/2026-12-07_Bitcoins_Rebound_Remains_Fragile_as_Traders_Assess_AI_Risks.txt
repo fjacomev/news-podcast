@@ -1,0 +1,51 @@
+Bitcoin's Rebound Remains Fragile as Traders Assess AI Risks
+
+2026-12-07
+
+Por Sidhartha Shukla
+
+https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-remains-fragile-traders-053427723.html
+
+Bitcoin's Rebound Remains Fragile as Traders Assess AI Risks
+
+1 / 1
+
+Bitcoin's Rebound Remains Fragile as Traders Assess AI Risks
+
+Sidhartha Shukla
+
+Updated 5 min read
+
+(Bloomberg) -- Bitcoin (BTC-USD) remained on a weak footing Monday after stabilizing over the weekend as crypto industry executives sought to reassure investors about their readiness to counter potential threats from artificial intelligence and quantum computing.
+
+The largest cryptocurrency traded around $47,800 at 1:30 p.m. in Singapore, climbing almost 3% in Asia and holding onto gains made in the wake of its plunge below $41,000 on Saturday — to its lowest price in nearly three years.
+
+Bitcoin has lost about a fifth of its value since Wednesday, when a statement from the US National Security Agency exacerbated fears around the cryptography that underpins digital assets. That sparked what has become one of the biggest liquidation events in crypto's history, with roughly $8.95 billion worth of bets across tokens liquidated so far this month, according to CoinGlass.
+
+While recent advances in AI have contributed to worries that modern cryptography could be cracked sooner than previously thought, such capabilities have not yet been demonstrated. After calling for calm in the markets last week, industry leaders over the weekend said they were accelerating their timelines for post-quantum readiness.
+
+"With the release of a more tangible plan and timetable, I think the initial panic has subsided," said Richard Galvin, executive chairman at crypto investment firm DACM. Still, "Bitcoin has underperformed materially this month as the perception is that it is probably the hardest network, from a logistical perspective, to upgrade," he said.
+
+Bitcoin's fear gauge has remained elevated despite the cryptocurrency's weekend recovery, suggesting traders remain on edge. The Volmex Bitcoin Implied Volatility Index — a measure of expected price swings in the next 30 days — slipped below 80 on Monday, down from a high of 109.46 on Friday. But the persistently high reading suggest options traders are bracing for unusually large swings, underscoring fragile confidence in the token's rebound.
+
+Bearish sentiment also persisted in Bitcoin's perpetual futures market. Funding rates across exchanges turned negative on Saturday for the first time in six months, according to CryptoQuant data. Negative funding rates mean traders holding short positions pay those holding long positions, signaling expectations of further moves downward.
+
+For Bitcoin, the threat cuts especially deep. Investors have long been drawn to the idea that they can buy the cryptocurrency, put it away and pass it on to their children without ever having to trust a bank or a government. Developers may well find ways to protect Bitcoin against the next generation of computing. But some of its appeal may be lost if investors have to constantly worry about the next technological breakthrough and whether the notoriously fractious Bitcoin community can agree on how to respond.
+
+"The decentralized nature of the network, previously considered a strength, has suddenly turned into a liability as a quick transition to post-quantum protocols appears more difficult to coordinate," said Caroline Mauron, co-founder of Orbit Markets. "Long-dormant wallets moving their coins added to the panic."
+
+Some crypto projects have built businesses around trading and payments, giving investors something more tangible to value. And while stablecoins and tokenized securities face similar technological risks, the dollars and bonds backing them would still exist even if the systems used to transfer them were compromised.
+
+Some networks also have a more proven track record when it comes to coordinating and implementing upgrades.
+
+"Ethereum has a clear advantage," said Esme Pau, head of capital markets and policy at Certik. "Even though Ethereum has more to upgrade, it has a stronger record of coordinated upgrades, a post-quantum team and is already testing on prototype networks."
+
+Investors will continuously scrutinize how quantum-ready networks are in the future, she added, saying the metric will become a "permanent institutional due diligence factor."
+
+Meanwhile, crypto firms and executives have said they're seeking to accelerate upgrades to their own infrastructure, with some saying they could have solutions ready within months. Coinbase said it aims to have post-quantum signature support on its Base network ready by the first quarter.
+
+"The cryptography breakthroughs don't create a practical attack vector today, but it does accelerate the timeline to upgrade by quite a bit," Brian Armstrong, Coinbase chief executive officer, wrote in a post on X.
+
+Binance co-CEO Richard Teng said the world's largest crypto exchange has been preparing for the post-quantum transition for years and is now "speeding it up." Star Xu, CEO of exchange OKX, proposed committing at least $10 million to an industrywide effort to the research and implementation of post-quantum upgrades.
+
+The rush to reassure markets that crypto faces no imminent threats came after the NSA last week urged a shift to post-quantum cryptographic standards. A subsequent joint statement from major technology companies supporting the guidance added to unease. Cloudflare CEO Matthew Prince further stoked concerns when he suggested there was non-public information regarding the security of existing cryptography.

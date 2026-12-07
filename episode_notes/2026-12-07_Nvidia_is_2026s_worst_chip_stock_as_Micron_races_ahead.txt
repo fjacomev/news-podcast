@@ -1,0 +1,39 @@
+Nvidia is 2026's worst chip stock as Micron races ahead
+
+2026-12-07
+
+Por Jared Blikre
+
+https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html
+
+Two weeks after chip stocks crashed like it was 2008, and a day after Jensen Huang spent hours answering senators' questions about Nvidia chips smuggled into China, Micron (MU) and Nvidia (NVDA) have become mirror images.
+
+Micron is up over 10% since Black Friday, and Nvidia is down about 10%.
+
+Friday's AI sell-off, which came as OpenAI reportedly missed its revenue targets, knocked nearly every chip stock lower. It didn't change the week's story. Nvidia ranks dead last among 62 stocks in a Yahoo Finance chip basket, and its loss alone wiped out the other 61's gains.
+
+From AI king to black eye
+
+Zoom out and it gets worse. Nvidia is down about a quarter this year, the worst in the basket. Micron has more than doubled, adding close to $600 billion in market value, the most of any chip stock. Nvidia has shed more than $1 trillion, the biggest loss of any US stock.
+
+Nvidia's headaches are its own. This week brought Huang's Senate testimony, a report of a delayed quarterly filing, and word of a closed-door House Intelligence hearing next week. Even on Cyber Monday, Wall Street shopped for chips — just not Nvidia.
+
+Memory's moment
+
+Micron's story is simpler. The world can't get enough memory, and Micron's chief technology officer said last month that supply will be even tighter in 2027. When a product is that scarce, the company making it sets the price.
+
+Nvidia's story runs the other way. Its fat margins are what's under attack, and NYU Stern professor Aswath Damodaran told Deirdre Bosa Live on Tuesday that the pressure would be there "with or without Jensen's troubles."
+
+Put the two stories together, and the gap between the companies has nearly closed. In August 2025, Nvidia was worth 36 Microns. Now it's worth fewer than four, a smaller gap than when ChatGPT launched in 2022.
+
+Wall Street hasn't given up on either one. Schwab chief investment strategist Liz Ann Sonders told Yahoo Finance on Wednesday that Nvidia ranks last in contribution to S&P 500 returns this year. Yet the two are still carrying next year's earnings story.
+
+"The tech sector accounts for almost 80% of expected earnings growth for the S&P next year. And of that, only two stocks account for 60% of that, which is Nvidia and Micron."
+
+Internal AI tools helped analyze interview transcripts, research, and draft this post. Humans reviewed, edited, and fact-checked this post before publication.
+
+Jared Blikre is the global markets and data editor for Yahoo Finance. Follow him on X at @SPYJared or email him at jaredblikre@yahooinc.com
+
+Click here for in-depth analysis of the latest stock market news and events moving stock prices
+
+Read the latest financial and business news from Yahoo Finance

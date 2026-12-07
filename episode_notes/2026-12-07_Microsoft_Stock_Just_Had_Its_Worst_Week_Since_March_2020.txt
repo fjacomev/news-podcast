@@ -1,0 +1,69 @@
+Microsoft Stock Just Had Its Worst Week Since March 2020
+
+2026-12-07
+
+Por Omor Ibne Ehsan
+
+https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/
+
+Microsoft Stock Just Had Its Worst Week Since March 2020
+
+This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them.
+
+Microsoft (NASDAQ:MSFT | MSFT Price Prediction) closed Friday at $450.00, while Wall Street’s average price target stands at $636.18. That gap implies about 41.4% upside, which is unusually wide for a company this large and this closely followed.
+
+Friday alone took off $17.11, or 3.66%, and left Microsoft with a market value of $3.34 trillion. Shares slipped another 0.78% after hours to $446.49.
+
+Over the full week, the stock fell 8.69% from its $492.85 close on November 27. Measured by weekly closing prices alone, that was its worst week since the one ended March 20, 2020. During that COVID-crash week, shares dropped 13.52%, from $158.83 to $137.35.
+
+The business is still growing fast. The market is likely underpricing that growth, even as the company spends at a record pace on AI data centers.
+
+Five Days of Selling With One Small Bounce
+
+The slide built across the week. Shares fell 1.15% Monday to $487.20, then 2.41% Tuesday to $475.46.
+
+Wednesday brought the only gain, a 0.23% rise to $476.54. Thursday more than erased it with a 1.98% drop to $467.11. The closest weekly drops since 2020 were 7.65% in the week ended January 30, 2026, 7.46% in the weeks ended June 5, 2026 and November 21, 2025, and 7.45% in a September 2022 week.
+
+Friday’s close was the lowest since July 29, 2026. That day the stock finished at $390.54, and it jumped to $451.10 the next day.
+
+Shares now sit 19.0% below the November 4 record close of $555.80. A 20% decline from that record would mean $444.64. The 52-week range runs from $349.20 to $559.15.
+
+OpenAI Exposure Is Both Asset and Risk
+
+Friday’s drop came on a day when AI-linked stocks slid. The selling followed a report that OpenAI ended November with about $50 billion in annualized revenue, almost 20% below its internal target and about the same as two months earlier. The Nasdaq Composite fell 2.37% to 24,186.78, and the S&P 500 lost 1.47% to 7,297.07.
+
+In October 2025, Microsoft said its stake in OpenAI Group PBC was roughly 27%, worth about $135 billion. OpenAI also agreed to buy an additional $250 billion of Azure services.
+
+That deal feeds a $677 billion[1] commercial backlog. But if a major customer’s growth stalls, it can stretch out its commitments.
+
+Capital Spending Doubled While Free Cash Flow Thinned
+
+Fiscal first-quarter revenue rose 19% to $92.3 billion, and operating income climbed 21% to $45.9 billion. Net income and diluted EPS both rose 32%, to $36.6 billion and $4.92.
+
+Microsoft Cloud revenue grew 30% to $63.9 billion, and Azure grew 48%. Chief financial officer Amy Hood said, “We delivered a strong start to the fiscal year.”
+
+Spending is the main concern for skeptics. Additions to property and equipment rose to $39.4 billion from $19.4 billion a year earlier. Against $58.0 billion of operating cash flow, that left about $18.6 billion of free cash flow.
+
+Management expects second-quarter capital spending of over $50 billion[2]. That spending pays off only if Azure delivers its guided 49% to 50%[2] constant-currency growth and customers beyond OpenAI fill the new capacity.
+
+Earnings Up 36% While the Multiple Sits Near Its Floor
+
+Trailing 12-month revenue reached $346.45 billion, up 17.9%. Over the same period, EPS rose 36.2% to $19.15.
+
+At $450, the stock trades at a P/E of 24. Its historical median is 33, its long-run range runs from 21 to 55, and its forward P/E is 22.
+
+Some of that compression makes sense. Roughly three-quarters[2] of capital spending goes to short-lived chips, and that will push depreciation higher. Still, the fiscal 2027 EPS consensus rose to $20.0841 from $19.7531 over 90 days, with 25 upward revisions against 3 downward in the past month.
+
+Of 58 analysts, 14 assign it a Strong Buy, 41 a Buy, and 3 a Hold, with no Sells. Price targets are opinions, though, and the average target assumes AI returns arrive on schedule.
+
+What Could Reprice MSFT Stock From Here
+
+Microsoft’s valuation looks attractive relative to its earnings growth. A P/E of 24 on earnings growing 36.2% already prices in a lot of the spending risk, and the 41.4% gap to the average target leaves room for error.
+
+July shows how fast sentiment can turn. After hitting a low at $390.54, shares jumped to $451.10 the next day following the fiscal fourth-quarter report[3], although a move that large is unlikely without a similar catalyst.
+
+The case breaks if OpenAI’s revenue stays flat while quarterly spending keeps rising past $50 billion. In that case, free cash flow would shrink further, and the multiple could slide toward 21.
+
+The $0.98 quarterly dividend, raised 8% in September, is payable December 10. The annual meeting will be held virtually on December 8. After that, keep an eye on Azure growth, because it will show whether the spending is paying for itself.
+
+Contact [email protected] for any questions or corrections.

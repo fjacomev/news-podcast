@@ -1,0 +1,29 @@
+Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs
+
+2026-12-07
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html
+
+Cracks are emerging in Wall Street's confidence in Nvidia (NVDA).
+
+Citigroup analyst Atif Malik cut his price target on the AI chipmaker to $190 from $240 on Monday, as governance concerns, delayed financial disclosures and potential export restrictions cloud the outlook.
+
+"Governance trumps fundamentals, for now," Malik said.
+
+The bank is also trimming its forecasts. It reduced its calendar 2028 sales estimate by roughly 6% to 7% and its earnings per share forecast by about 10%, citing expectations of tighter U.S. controls on AI chip shipments through Southeast Asia.
+
+The more cautious profit outlook does not amount to a fully bearish call on Nvidia. Citi maintained its Buy rating but lowered the valuation multiple it is willing to assign the company to 12 times projected 2027 earnings, from 15 times previously.
+
+Nvidia shares fell 2.6% in early trading Monday.
+
+Nvidia missed its Dec. 4 regulatory deadline to file its quarterly Form 10-Q report with the SEC after discovering "material weaknesses" in its internal controls over financial reporting.
+
+The embattled chipmaker acknowledged that senior management "failed to set an appropriate tone at the top," failed to disclose personal conflicts of interest and failed to properly escalate employee hotline complaints.
+
+The delay stems directly from an ongoing board investigation into CEO Jensen Huang's personal relationships with an employee and with a former executive at Megaspeed, a Singaporean customer suspected of smuggling Nvidia chips into China. The investigation also covers a separate undisclosed relationship between former field operations chief Ajay Puri and a former Super Micro Computer sales leader.
+
+"The stock is essentially in the penalty box till this situation clears up and there is more clarity on the complex spider web of the Blackwell/Megaspeed/Jensen/Alice Huang saga," Yorkville Ives partner Dan Ives said.
+
+Brian Sozzi is Yahoo Finance's Executive Editor, host of the Sozzi Unleashed morning show, the 'Power Players With Brian Sozzi' podcast and a member of Yahoo Finance's editorial leadership team.
