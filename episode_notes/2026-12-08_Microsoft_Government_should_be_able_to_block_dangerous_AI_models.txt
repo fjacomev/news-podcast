@@ -1,0 +1,19 @@
+Microsoft: Government should be able to block 'dangerous' AI models
+
+2026-12-08
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html
+
+Microsoft (MSFT) is the latest tech giant to call for new limits on AI, joining Anthropic (ANT) in urging lawmakers to empower regulators to block the release of "dangerous" models.
+
+In a proposal published Tuesday, Microsoft president Brad Smith urged Congress to pass a bipartisan AI safety law in the first half of 2027 that would require the government to test the most powerful models before they're released. He also called for limits on private companies' use of AI tools designed to break encryption. Additionally, Smith urged governments to expand bank-style "know your customer" requirements for cloud providers, with identity checks for customers seeking frontier-scale computing power or elevated access to high-risk AI capabilities.
+
+Microsoft has been pushing for federal AI oversight since at least 2023, when it proposed licensing powerful models and setting safety requirements before release. Tuesday's proposal explicitly calls for regulators to be able to delay a launch until a company implements safety fixes. Smith also raised the possibility of reserving some of the riskiest AI research for government labs.
+
+The proposal follows similar calls from OpenAI (OPAI.PVT) and Anthropic last week. As Yahoo Finance's Jared Blikre reported, OpenAI called for limits on how far AI should be allowed to surpass human intelligence. Anthropic said it would wait 14 days before using a new model to help build its successor, and CEO Dario Amodei called for mandatory outside testing. Microsoft builds its own AI models and offers access to models from OpenAI and Anthropic through its cloud platform. It still trails both companies in developing the most advanced general-purpose models.
+
+The warnings didn't scare off Anthropic investors that day. As The New York Times' DealBook noted, shares rose even as Amodei called for tougher oversight and disclosed that the company had delayed training its next model by at least six weeks. Microsoft stock is up 0.5% in premarket trading.
+
+Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.

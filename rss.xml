@@ -7,7 +7,7 @@
     <link>https://fjacomev.github.io/news-podcast</link>
     <description>Podcast personal de noticias, leido en voz local</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:39:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:27:58 GMT</lastBuildDate>
     <image>
       <url>https://fjacomev.github.io/news-podcast/cover.jpg</url>
       <title>Fernando AI News</title>
@@ -18,6 +18,156 @@
     <itunes:summary>Podcast personal de noticias, leido en voz local</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
+
+    <item>
+      <title>Microsoft: Government should be able to block &#x27;dangerous&#x27; AI models</title>
+      <author>Rani Molla</author>
+      <description>Microsoft: Government should be able to block &#x27;dangerous&#x27; AI models
+
+2026-12-08
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html
+
+Microsoft (MSFT) is the latest tech giant to call for new limits on AI, joining Anthropic (ANT) in urging lawmakers to empower regulators to block the release of &quot;dangerous&quot; models.
+
+In a proposal published Tuesday, Microsoft president Brad Smith urged Congress to pass a bipartisan AI safety law in the first half of 2027 that would require the government to test the most powerful models before they&#x27;re released. He also called for limits on private companies&#x27; use of AI tools designed to break encryption. Additionally, Smith urged governments to expand bank-style &quot;know your customer&quot; requirements for cloud providers, with identity checks for customers seeking frontier-scale computing power or elevated access to high-risk AI capabilities.
+
+Microsoft has been pushing for federal AI oversight since at least 2023, when it proposed licensing powerful models and setting safety requirements before release. Tuesday&#x27;s proposal explicitly calls for regulators to be able to delay a launch until a company implements safety fixes. Smith also raised the possibility of reserving some of the riskiest AI research for government labs.
+
+The proposal follows similar calls from OpenAI (OPAI.PVT) and Anthropic last week. As Yahoo Finance&#x27;s Jared Blikre reported, OpenAI called for limits on how far AI should be allowed to surpass human intelligence. Anthropic said it would wait 14 days before using a new model to help build its successor, and CEO Dario Amodei called for mandatory outside testing. Microsoft builds its own AI models and offers access to models from OpenAI and Anthropic through its cloud platform. It still trails both companies in developing the most advanced general-purpose models.
+
+The warnings didn&#x27;t scare off Anthropic investors that day. As The New York Times&#x27; DealBook noted, shares rose even as Amodei called for tougher oversight and disclosed that the company had delayed training its next model by at least six weeks. Microsoft stock is up 0.5% in premarket trading.
+
+Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.</description>
+      <content:encoded><![CDATA[<p>Microsoft: Government should be able to block &#x27;dangerous&#x27; AI models</p><p>2026-12-08</p><p>Por Rani Molla</p><p>https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html</p><p>Microsoft (MSFT) is the latest tech giant to call for new limits on AI, joining Anthropic (ANT) in urging lawmakers to empower regulators to block the release of &quot;dangerous&quot; models.</p><p>In a proposal published Tuesday, Microsoft president Brad Smith urged Congress to pass a bipartisan AI safety law in the first half of 2027 that would require the government to test the most powerful models before they&#x27;re released. He also called for limits on private companies&#x27; use of AI tools designed to break encryption. Additionally, Smith urged governments to expand bank-style &quot;know your customer&quot; requirements for cloud providers, with identity checks for customers seeking frontier-scale computing power or elevated access to high-risk AI capabilities.</p><p>Microsoft has been pushing for federal AI oversight since at least 2023, when it proposed licensing powerful models and setting safety requirements before release. Tuesday&#x27;s proposal explicitly calls for regulators to be able to delay a launch until a company implements safety fixes. Smith also raised the possibility of reserving some of the riskiest AI research for government labs.</p><p>The proposal follows similar calls from OpenAI (OPAI.PVT) and Anthropic last week. As Yahoo Finance&#x27;s Jared Blikre reported, OpenAI called for limits on how far AI should be allowed to surpass human intelligence. Anthropic said it would wait 14 days before using a new model to help build its successor, and CEO Dario Amodei called for mandatory outside testing. Microsoft builds its own AI models and offers access to models from OpenAI and Anthropic through its cloud platform. It still trails both companies in developing the most advanced general-purpose models.</p><p>The warnings didn&#x27;t scare off Anthropic investors that day. As The New York Times&#x27; DealBook noted, shares rose even as Amodei called for tougher oversight and disclosed that the company had delayed training its next model by at least six weeks. Microsoft stock is up 0.5% in premarket trading.</p><p>Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.</p>]]></content:encoded>
+      <pubDate>Tue, 08 Dec 2026 14:27:57 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-08_Microsoft_Government_should_be_able_to_block_dangerous_AI_models.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-08_Microsoft_Government_should_be_able_to_block_dangerous_AI_models.mp3" length="1333721" type="audio/mpeg"/>
+      <itunes:duration>00:02:24</itunes:duration>
+      <itunes:author>Rani Molla</itunes:author>
+      <itunes:summary>Microsoft: Government should be able to block &#x27;dangerous&#x27; AI models
+
+2026-12-08
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html
+
+Microsoft (MSFT) is the latest tech giant to call for new limits on AI, joining Anthropic (ANT) in urging lawmakers to empower regulators to block the release of &quot;dangerous&quot; models.
+
+In a proposal published Tuesday, Microsoft president Brad Smith urged Congress to pass a bipartisan AI safety law in the first half of 2027 that would require the government to test the most powerful models before they&#x27;re released. He also called for limits on private companies&#x27; use of AI tools designed to break encryption. Additionally, Smith urged governments to expand bank-style &quot;know your customer&quot; requirements for cloud providers, with identity checks for customers seeking frontier-scale computing power or elevated access to high-risk AI capabilities.
+
+Microsoft has been pushing for federal AI oversight since at least 2023, when it proposed licensing powerful models and setting safety requirements before release. Tuesday&#x27;s proposal explicitly calls for regulators to be able to delay a launch until a company implements safety fixes. Smith also raised the possibility of reserving some of the riskiest AI research for government labs.
+
+The proposal follows similar calls from OpenAI (OPAI.PVT) and Anthropic last week. As Yahoo Finance&#x27;s Jared Blikre reported, OpenAI called for limits on how far AI should be allowed to surpass human intelligence. Anthropic said it would wait 14 days before using a new model to help build its successor, and CEO Dario Amodei called for mandatory outside testing. Microsoft builds its own AI models and offers access to models from OpenAI and Anthropic through its cloud platform. It still trails both companies in developing the most advanced general-purpose models.
+
+The warnings didn&#x27;t scare off Anthropic investors that day. As The New York Times&#x27; DealBook noted, shares rose even as Amodei called for tougher oversight and disclosed that the company had delayed training its next model by at least six weeks. Microsoft stock is up 0.5% in premarket trading.
+
+Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.</itunes:summary>
+    </item>
+
+    <item>
+      <title>Musk misfire? Tesla-SpaceX merger called off as CEO&#x27;s dream of unified holding company hits reality</title>
+      <author>Pras Subramanian</author>
+      <description>Musk misfire? Tesla-SpaceX merger called off as CEO&#x27;s dream of unified holding company hits reality
+
+2026-12-08
+
+Por Pras Subramanian
+
+https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html
+
+In a stunner this morning, Tesla (TSLA) said its merger talks with SpaceX (SPCX) are off, citing an inability to agree on terms, including valuation. Tesla&#x27;s special committee has been dissolved, and Tesla shares — which were priced at a premium — are now sliding, down over 10%.
+
+Interestingly, at last week&#x27;s Tesla shareholder meeting, Tesla chair Robyn Denholm said, &quot;While we are making progress, we have not yet reached an agreement, and we cannot guarantee that we will.&quot; While that seemed like boilerplate legal language, it may have hinted at tension below the surface.
+
+The big question is whether Tesla&#x27;s board calling off merger talks is also a snub of the man pushing most forcefully for it — Elon Musk. Musk has long envisioned one company that can do it all, and has wanted to put all of his various companies — which some have dubbed the Muskonomy — under one umbrella.
+
+&quot;This is a rebuke of Musk, who is not used to hearing the word no,&quot; said Jo-Ellen Pozner, associate professor of management at Santa Clara University&#x27;s Leavey School of Business. &quot;Over the past five years or more, it often seemed as if the seas parted in front of him.&quot;
+
+Musk, who rarely stays quiet on X, had not commented on the collapse of the talks as of publication.
+
+Musk had been pushing for a Tesla-SpaceX tie-up even before his rocket and satellite company went public in mid-June. And on SpaceX&#x27;s most recent earnings call in late October, CEO Elon Musk disclosed that both companies had formed special committees to discuss a deal. He said there was &quot;a lot of merit to combining the companies.&quot;
+
+Musk has long said he wants around 25% of Tesla, versus 20% today. He owns about 48% of SpaceX and holds around 82% of its voting power through super-voting Class B shares.
+
+Barclays analyst Dan Levy called &quot;Musk&#x27;s desire to consolidate control&quot; the &quot;crucial element&quot; for a merger. Levy said after the earnings report that a tie-up between Musk&#x27;s two biggest companies had become the &quot;consensus expectation.&quot;
+
+But the board — and the special committee — felt differently.
+
+&quot;In our view this is a shocker: the deal that would have merged Musk&#x27;s ecosystem fell through,&quot; Dan Ives of Yorkville Ives wrote in a note to investors. &quot;Price was always the issue, and in our view Tesla had to be valued above $475 per share for a deal to get done, and the SpaceX board clearly could not get there.&quot;
+
+&quot;SpaceX&#x27;s minority investors win as they are somewhat helpless given Musk&#x27;s control of the company,&quot; said Columbia Business School professor Shivaram Rajgopal.
+
+Others felt this was the right move for Tesla shareholders.
+
+Others questioned whether the deal made business sense at all.
+
+&quot;Why did I conclude the lack of business logic behind this deal? It is a conglomerate merger between two businesses operating in unrelated industries,&quot; said Feng Gu, professor of accounting and law at University at Buffalo School of Management and co-author of the book &quot;The M&amp;A Failure Trap: Why Most Mergers and Acquisitions Fail and How the Few Succeed.&quot;
+
+Gu said conglomerate mergers do not make economic sense and are bad for shareholders. &quot;In fact, SpaceX itself is already a conglomerate, and merging it with Tesla will compound the problems with conglomerates,&quot; he said.
+
+Gu also said it isn&#x27;t clear who would benefit, since Tesla is not a high-growth business at this time while SpaceX is widely viewed as one. &quot;So why would SpaceX investors want to get into a business with lower growth prospects?&quot; he said.
+
+Approval would also require more than 50% of total outstanding shares, and abstentions count as &quot;no&quot; votes.
+
+Maybe the board felt the votes weren&#x27;t there given the proposed deal terms. Or maybe — just maybe — this
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>Musk misfire? Tesla-SpaceX merger called off as CEO&#x27;s dream of unified holding company hits reality</p><p>2026-12-08</p><p>Por Pras Subramanian</p><p>https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html</p><p>In a stunner this morning, Tesla (TSLA) said its merger talks with SpaceX (SPCX) are off, citing an inability to agree on terms, including valuation. Tesla&#x27;s special committee has been dissolved, and Tesla shares — which were priced at a premium — are now sliding, down over 10%.</p><p>Interestingly, at last week&#x27;s Tesla shareholder meeting, Tesla chair Robyn Denholm said, &quot;While we are making progress, we have not yet reached an agreement, and we cannot guarantee that we will.&quot; While that seemed like boilerplate legal language, it may have hinted at tension below the surface.</p><p>The big question is whether Tesla&#x27;s board calling off merger talks is also a snub of the man pushing most forcefully for it — Elon Musk. Musk has long envisioned one company that can do it all, and has wanted to put all of his various companies — which some have dubbed the Muskonomy — under one umbrella.</p><p>&quot;This is a rebuke of Musk, who is not used to hearing the word no,&quot; said Jo-Ellen Pozner, associate professor of management at Santa Clara University&#x27;s Leavey School of Business. &quot;Over the past five years or more, it often seemed as if the seas parted in front of him.&quot;</p><p>Musk, who rarely stays quiet on X, had not commented on the collapse of the talks as of publication.</p><p>Musk had been pushing for a Tesla-SpaceX tie-up even before his rocket and satellite company went public in mid-June. And on SpaceX&#x27;s most recent earnings call in late October, CEO Elon Musk disclosed that both companies had formed special committees to discuss a deal. He said there was &quot;a lot of merit to combining the companies.&quot;</p><p>Musk has long said he wants around 25% of Tesla, versus 20% today. He owns about 48% of SpaceX and holds around 82% of its voting power through super-voting Class B shares.</p><p>Barclays analyst Dan Levy called &quot;Musk&#x27;s desire to consolidate control&quot; the &quot;crucial element&quot; for a merger. Levy said after the earnings report that a tie-up between Musk&#x27;s two biggest companies had become the &quot;consensus expectation.&quot;</p><p>But the board — and the special committee — felt differently.</p><p>&quot;In our view this is a shocker: the deal that would have merged Musk&#x27;s ecosystem fell through,&quot; Dan Ives of Yorkville Ives wrote in a note to investors. &quot;Price was always the issue, and in our view Tesla had to be valued above $475 per share for a deal to get done, and the SpaceX board clearly could not get there.&quot;</p><p>&quot;SpaceX&#x27;s minority investors win as they are somewhat helpless given Musk&#x27;s control of the company,&quot; said Columbia Business School professor Shivaram Rajgopal.</p><p>Others felt this was the right move for Tesla shareholders.</p><p>Others questioned whether the deal made business sense at all.</p><p>&quot;Why did I conclude the lack of business logic behind this deal? It is a conglomerate merger between two businesses operating in unrelated industries,&quot; said Feng Gu, professor of accounting and law at University at Buffalo School of Management and co-author of the book &quot;The M&amp;A Failure Trap: Why Most Mergers and Acquisitions Fail and How the Few Succeed.&quot;</p><p>Gu said conglomerate mergers do not make economic sense and are bad for shareholders. &quot;In fact, SpaceX itself is already a conglomerate, and merging it with Tesla will compound the problems with conglomerates,&quot; he said.</p><p>Gu also said it isn&#x27;t clear who would benefit, since Tesla is not a high-growth business at this time while SpaceX is widely viewed as one. &quot;So why would SpaceX investors want to get into a business with lower growth prospects?&quot; he said.</p><p>Approval would also require more than 50% of total outstanding shares, and abstentions count as &quot;no&quot; votes.</p><p>Maybe the board felt the votes weren&#x27;t there given the proposed deal terms. Or maybe — just maybe — this</p>]]></content:encoded>
+      <pubDate>Tue, 08 Dec 2026 14:27:22 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-08_Musk_misfire_Tesla-SpaceX_merger_called_off_as_CEOs_dream_of_unified_holding_company_hits_reality.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-08_Musk_misfire_Tesla-SpaceX_merger_called_off_as_CEOs_dream_of_unified_holding_company_hits_reality.mp3" length="2985962" type="audio/mpeg"/>
+      <itunes:duration>00:05:36</itunes:duration>
+      <itunes:author>Pras Subramanian</itunes:author>
+      <itunes:summary>Musk misfire? Tesla-SpaceX merger called off as CEO&#x27;s dream of unified holding company hits reality
+
+2026-12-08
+
+Por Pras Subramanian
+
+https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html
+
+In a stunner this morning, Tesla (TSLA) said its merger talks with SpaceX (SPCX) are off, citing an inability to agree on terms, including valuation. Tesla&#x27;s special committee has been dissolved, and Tesla shares — which were priced at a premium — are now sliding, down over 10%.
+
+Interestingly, at last week&#x27;s Tesla shareholder meeting, Tesla chair Robyn Denholm said, &quot;While we are making progress, we have not yet reached an agreement, and we cannot guarantee that we will.&quot; While that seemed like boilerplate legal language, it may have hinted at tension below the surface.
+
+The big question is whether Tesla&#x27;s board calling off merger talks is also a snub of the man pushing most forcefully for it — Elon Musk. Musk has long envisioned one company that can do it all, and has wanted to put all of his various companies — which some have dubbed the Muskonomy — under one umbrella.
+
+&quot;This is a rebuke of Musk, who is not used to hearing the word no,&quot; said Jo-Ellen Pozner, associate professor of management at Santa Clara University&#x27;s Leavey School of Business. &quot;Over the past five years or more, it often seemed as if the seas parted in front of him.&quot;
+
+Musk, who rarely stays quiet on X, had not commented on the collapse of the talks as of publication.
+
+Musk had been pushing for a Tesla-SpaceX tie-up even before his rocket and satellite company went public in mid-June. And on SpaceX&#x27;s most recent earnings call in late October, CEO Elon Musk disclosed that both companies had formed special committees to discuss a deal. He said there was &quot;a lot of merit to combining the companies.&quot;
+
+Musk has long said he wants around 25% of Tesla, versus 20% today. He owns about 48% of SpaceX and holds around 82% of its voting power through super-voting Class B shares.
+
+Barclays analyst Dan Levy called &quot;Musk&#x27;s desire to consolidate control&quot; the &quot;crucial element&quot; for a merger. Levy said after the earnings report that a tie-up between Musk&#x27;s two biggest companies had become the &quot;consensus expectation.&quot;
+
+But the board — and the special committee — felt differently.
+
+&quot;In our view this is a shocker: the deal that would have merged Musk&#x27;s ecosystem fell through,&quot; Dan Ives of Yorkville Ives wrote in a note to investors. &quot;Price was always the issue, and in our view Tesla had to be valued above $475 per share for a deal to get done, and the SpaceX board clearly could not get there.&quot;
+
+&quot;SpaceX&#x27;s minority investors win as they are somewhat helpless given Musk&#x27;s control of the company,&quot; said Columbia Business School professor Shivaram Rajgopal.
+
+Others felt this was the right move for Tesla shareholders.
+
+Others questioned whether the deal made business sense at all.
+
+&quot;Why did I conclude the lack of business logic behind this deal? It is a conglomerate merger between two businesses operating in unrelated industries,&quot; said Feng Gu, professor of accounting and law at University at Buffalo School of Management and co-author of the book &quot;The M&amp;A Failure Trap: Why Most Mergers and Acquisitions Fail and How the Few Succeed.&quot;
+
+Gu said conglomerate mergers do not make economic sense and are bad for shareholders. &quot;In fact, SpaceX itself is already a conglomerate, and merging it with Tesla will compound the problems with conglomerates,&quot; he said.
+
+Gu also said it isn&#x27;t clear who would benefit, since Tesla is not a high-growth business at this time while SpaceX is widely viewed as one. &quot;So why would SpaceX investors want to get into a business with lower growth prospects?&quot; he said.
+
+Approval would also require more than 50% of total outstanding shares, and abstentions count as &quot;no&quot; votes.
+
+Maybe the board felt the votes weren&#x27;t there given the proposed deal terms. Or maybe — just maybe — this
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
 
     <item>
       <title>Nvidia stock leads chip sector lower as Micron gets a downgrade</title>
@@ -7211,148 +7361,6 @@ Apple&#x27;s original lawsuit accused OpenAI of probing Apple job candidates for
 OpenAI has denied the allegations, saying it does not have or want Apple&#x27;s trade secrets. Last week, it countersued Apple, accusing the company of designing employment practices intended to &quot;trap&quot; staffers and prevent them from working on competitors&#x27; technology.
 
 A representative for OpenAI referred Business Insider to the counterclaims the company filed on Friday.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Google has an AI problem Wall Street can&#x27;t ignore: Rising credit risk and falling profit estimates</title>
-      <author>Brian Sozzi</author>
-      <description>Google has an AI problem Wall Street can&#x27;t ignore: Rising credit risk and falling profit estimates
-
-2026-12-02
-
-Por Brian Sozzi
-
-https://finance.yahoo.com/markets/stocks/article/google-has-an-ai-problem-wall-street-cant-ignore-rising-credit-risk-and-falling-profit-estimates-150542644.html
-
-Shares of Alphabet (GOOG, GOOGL) may be basking in the glow of a stunning 11% five-day rally as optimism on the AI trade has returned (for now).
-
-But investors would be wise not to ignore two flashing red signals with one month left in the year: rising credit risk and falling earnings estimates.
-
-Five-year credit default swap spreads on Alphabet have surged to roughly 95 basis points, according to new data from Barclays (chart below), their highest level in the measurement period. This suggests investors are demanding more protection against Google&#x27;s credit risk.
-
-At the same time, Wall Street&#x27;s 2027 earnings estimates on Alphabet have been cut sharply from their October peak, now sitting at $14.84 per share (chart below).
-
-The more cautious view of Alphabet in the market is warranted.
-
-Remember, Google&#x27;s search business notched sales of $63.4 billion in the third quarter, below the $64.9 billion expected. The miss fueled fears that Google&#x27;s search empire is being chipped away by the likes of Claude and ChatGPT, despite Google&#x27;s massive investment.
-
-Second, Google posted negative free cash flow of $9.1 billion versus a Wall Street estimate of negative $3.5 billion.
-
-In a market that is jittery about negative free cash flow at Big Tech, this is not the number the Street wanted to see.
-
-Wall Street is extrapolating these trends continue in the fourth quarter and front half of 2027, which calls into question the sustainability of Alphabet&#x27;s 6% rally over the past month. Shares are still down 6% year to date.
-
-&quot;We would expect GOOGL to be largely rangebound over the next three months as the Search segment likely reports decelerating revenue growth against materially toughening comps in Q4 and Q1. But as comparisons become easier beginning in Q2:27 and International AI Mode monetization ramps (helped by Agentic Intent) and we get closer to the point of peak free cash flow losses (2027), we would anticipate a material re-rating in GOOGL shares,&quot; Evercore ISI analyst Mark Mahaney wrote.</description>
-      <content:encoded><![CDATA[<p>Google has an AI problem Wall Street can&#x27;t ignore: Rising credit risk and falling profit estimates</p><p>2026-12-02</p><p>Por Brian Sozzi</p><p>https://finance.yahoo.com/markets/stocks/article/google-has-an-ai-problem-wall-street-cant-ignore-rising-credit-risk-and-falling-profit-estimates-150542644.html</p><p>Shares of Alphabet (GOOG, GOOGL) may be basking in the glow of a stunning 11% five-day rally as optimism on the AI trade has returned (for now).</p><p>But investors would be wise not to ignore two flashing red signals with one month left in the year: rising credit risk and falling earnings estimates.</p><p>Five-year credit default swap spreads on Alphabet have surged to roughly 95 basis points, according to new data from Barclays (chart below), their highest level in the measurement period. This suggests investors are demanding more protection against Google&#x27;s credit risk.</p><p>At the same time, Wall Street&#x27;s 2027 earnings estimates on Alphabet have been cut sharply from their October peak, now sitting at $14.84 per share (chart below).</p><p>The more cautious view of Alphabet in the market is warranted.</p><p>Remember, Google&#x27;s search business notched sales of $63.4 billion in the third quarter, below the $64.9 billion expected. The miss fueled fears that Google&#x27;s search empire is being chipped away by the likes of Claude and ChatGPT, despite Google&#x27;s massive investment.</p><p>Second, Google posted negative free cash flow of $9.1 billion versus a Wall Street estimate of negative $3.5 billion.</p><p>In a market that is jittery about negative free cash flow at Big Tech, this is not the number the Street wanted to see.</p><p>Wall Street is extrapolating these trends continue in the fourth quarter and front half of 2027, which calls into question the sustainability of Alphabet&#x27;s 6% rally over the past month. Shares are still down 6% year to date.</p><p>&quot;We would expect GOOGL to be largely rangebound over the next three months as the Search segment likely reports decelerating revenue growth against materially toughening comps in Q4 and Q1. But as comparisons become easier beginning in Q2:27 and International AI Mode monetization ramps (helped by Agentic Intent) and we get closer to the point of peak free cash flow losses (2027), we would anticipate a material re-rating in GOOGL shares,&quot; Evercore ISI analyst Mark Mahaney wrote.</p>]]></content:encoded>
-      <pubDate>Wed, 02 Dec 2026 11:36:35 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-02_Google_has_an_AI_problem_Wall_Street_cant_ignore_Rising_credit_risk_and_falling_profit_estimates.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-02_Google_has_an_AI_problem_Wall_Street_cant_ignore_Rising_credit_risk_and_falling_profit_estimates.mp3" length="1307004" type="audio/mpeg"/>
-      <itunes:duration>00:02:21</itunes:duration>
-      <itunes:author>Brian Sozzi</itunes:author>
-      <itunes:summary>Google has an AI problem Wall Street can&#x27;t ignore: Rising credit risk and falling profit estimates
-
-2026-12-02
-
-Por Brian Sozzi
-
-https://finance.yahoo.com/markets/stocks/article/google-has-an-ai-problem-wall-street-cant-ignore-rising-credit-risk-and-falling-profit-estimates-150542644.html
-
-Shares of Alphabet (GOOG, GOOGL) may be basking in the glow of a stunning 11% five-day rally as optimism on the AI trade has returned (for now).
-
-But investors would be wise not to ignore two flashing red signals with one month left in the year: rising credit risk and falling earnings estimates.
-
-Five-year credit default swap spreads on Alphabet have surged to roughly 95 basis points, according to new data from Barclays (chart below), their highest level in the measurement period. This suggests investors are demanding more protection against Google&#x27;s credit risk.
-
-At the same time, Wall Street&#x27;s 2027 earnings estimates on Alphabet have been cut sharply from their October peak, now sitting at $14.84 per share (chart below).
-
-The more cautious view of Alphabet in the market is warranted.
-
-Remember, Google&#x27;s search business notched sales of $63.4 billion in the third quarter, below the $64.9 billion expected. The miss fueled fears that Google&#x27;s search empire is being chipped away by the likes of Claude and ChatGPT, despite Google&#x27;s massive investment.
-
-Second, Google posted negative free cash flow of $9.1 billion versus a Wall Street estimate of negative $3.5 billion.
-
-In a market that is jittery about negative free cash flow at Big Tech, this is not the number the Street wanted to see.
-
-Wall Street is extrapolating these trends continue in the fourth quarter and front half of 2027, which calls into question the sustainability of Alphabet&#x27;s 6% rally over the past month. Shares are still down 6% year to date.
-
-&quot;We would expect GOOGL to be largely rangebound over the next three months as the Search segment likely reports decelerating revenue growth against materially toughening comps in Q4 and Q1. But as comparisons become easier beginning in Q2:27 and International AI Mode monetization ramps (helped by Agentic Intent) and we get closer to the point of peak free cash flow losses (2027), we would anticipate a material re-rating in GOOGL shares,&quot; Evercore ISI analyst Mark Mahaney wrote.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Nvidia debuts Nemotron 4 family of open AI models at first GTC since CEO saga</title>
-      <author>Daniel Howley</author>
-      <description>Nvidia debuts Nemotron 4 family of open AI models at first GTC since CEO saga
-
-2026-12-02
-
-Por Daniel Howley
-
-https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html
-
-Nvidia (NVDA) unveiled its Nemotron 4 family of open AI models during its GTC DC event on Tuesday.
-
-The company says there will be three versions of Nemotron 4: Ultra, Super, and Lightning. Super will launch first in early 2027, with Nvidia saying it generates tokens at 5x the rate of the company&#x27;s Nemotron 3 Super model.
-
-Partners, Nvidia says, have seen accuracy improvements of 60% when using Nemotron 4 Super.
-
-In addition to Nemotron 4, Nvidia is updating existing models, including its Nemotron 3.5 Decision for application and AI agent decision-making and GR00T 2 for physical robotics.
-
-Nvidia also revealed the Model Risk Bench for improving AI model risk across cybersecurity, data protection, harmful content, bias, and human-AI interaction.
-
-Developed in conjunction with Microsoft (MSFT) and other partners, Nvidia says the Model Risk Bench has more than 65 evaluations to identify potential model risks.
-
-Nvidia says the framework will be used as part of the Artificial Analysis Safety Index, an independently operated leaderboard that will allow users and enterprises to evaluate each model&#x27;s respective safety capabilities.
-
-GTC DC is Nvidia&#x27;s first conference since CEO Jensen Huang resigned amid affair scandals, including one with a suspected Chinese spy and two others reportedly with Nvidia employees, before returning to the role days later with the backing of President Trump.
-
-Huang has championed the open AI movement in the US, which raised concerns that without him at the helm of Nvidia, China would continue to gain in the space, leaving America behind.
-
-But Nvidia also faces questions about how some of its chips have ended up in China.
-
-Rather than appearing at GTC, Huang is scheduled to testify in a closed-door hearing about Nvidia chips in China before the chairs and ranking members of the Foreign Affairs Committee and Select Committee on China.
-
-And on Thursday, he will publicly testify about the matter before the Senate Committee on Banking, Housing, and Urban Affairs.
-
-Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.</description>
-      <content:encoded><![CDATA[<p>Nvidia debuts Nemotron 4 family of open AI models at first GTC since CEO saga</p><p>2026-12-02</p><p>Por Daniel Howley</p><p>https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html</p><p>Nvidia (NVDA) unveiled its Nemotron 4 family of open AI models during its GTC DC event on Tuesday.</p><p>The company says there will be three versions of Nemotron 4: Ultra, Super, and Lightning. Super will launch first in early 2027, with Nvidia saying it generates tokens at 5x the rate of the company&#x27;s Nemotron 3 Super model.</p><p>Partners, Nvidia says, have seen accuracy improvements of 60% when using Nemotron 4 Super.</p><p>In addition to Nemotron 4, Nvidia is updating existing models, including its Nemotron 3.5 Decision for application and AI agent decision-making and GR00T 2 for physical robotics.</p><p>Nvidia also revealed the Model Risk Bench for improving AI model risk across cybersecurity, data protection, harmful content, bias, and human-AI interaction.</p><p>Developed in conjunction with Microsoft (MSFT) and other partners, Nvidia says the Model Risk Bench has more than 65 evaluations to identify potential model risks.</p><p>Nvidia says the framework will be used as part of the Artificial Analysis Safety Index, an independently operated leaderboard that will allow users and enterprises to evaluate each model&#x27;s respective safety capabilities.</p><p>GTC DC is Nvidia&#x27;s first conference since CEO Jensen Huang resigned amid affair scandals, including one with a suspected Chinese spy and two others reportedly with Nvidia employees, before returning to the role days later with the backing of President Trump.</p><p>Huang has championed the open AI movement in the US, which raised concerns that without him at the helm of Nvidia, China would continue to gain in the space, leaving America behind.</p><p>But Nvidia also faces questions about how some of its chips have ended up in China.</p><p>Rather than appearing at GTC, Huang is scheduled to testify in a closed-door hearing about Nvidia chips in China before the chairs and ranking members of the Foreign Affairs Committee and Select Committee on China.</p><p>And on Thursday, he will publicly testify about the matter before the Senate Committee on Banking, Housing, and Urban Affairs.</p><p>Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.</p>]]></content:encoded>
-      <pubDate>Wed, 02 Dec 2026 11:36:00 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-02_Nvidia_debuts_Nemotron_4_family_of_open_AI_models_at_first_GTC_since_CEO_saga.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-02_Nvidia_debuts_Nemotron_4_family_of_open_AI_models_at_first_GTC_since_CEO_saga.mp3" length="1396983" type="audio/mpeg"/>
-      <itunes:duration>00:02:30</itunes:duration>
-      <itunes:author>Daniel Howley</itunes:author>
-      <itunes:summary>Nvidia debuts Nemotron 4 family of open AI models at first GTC since CEO saga
-
-2026-12-02
-
-Por Daniel Howley
-
-https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html
-
-Nvidia (NVDA) unveiled its Nemotron 4 family of open AI models during its GTC DC event on Tuesday.
-
-The company says there will be three versions of Nemotron 4: Ultra, Super, and Lightning. Super will launch first in early 2027, with Nvidia saying it generates tokens at 5x the rate of the company&#x27;s Nemotron 3 Super model.
-
-Partners, Nvidia says, have seen accuracy improvements of 60% when using Nemotron 4 Super.
-
-In addition to Nemotron 4, Nvidia is updating existing models, including its Nemotron 3.5 Decision for application and AI agent decision-making and GR00T 2 for physical robotics.
-
-Nvidia also revealed the Model Risk Bench for improving AI model risk across cybersecurity, data protection, harmful content, bias, and human-AI interaction.
-
-Developed in conjunction with Microsoft (MSFT) and other partners, Nvidia says the Model Risk Bench has more than 65 evaluations to identify potential model risks.
-
-Nvidia says the framework will be used as part of the Artificial Analysis Safety Index, an independently operated leaderboard that will allow users and enterprises to evaluate each model&#x27;s respective safety capabilities.
-
-GTC DC is Nvidia&#x27;s first conference since CEO Jensen Huang resigned amid affair scandals, including one with a suspected Chinese spy and two others reportedly with Nvidia employees, before returning to the role days later with the backing of President Trump.
-
-Huang has championed the open AI movement in the US, which raised concerns that without him at the helm of Nvidia, China would continue to gain in the space, leaving America behind.
-
-But Nvidia also faces questions about how some of its chips have ended up in China.
-
-Rather than appearing at GTC, Huang is scheduled to testify in a closed-door hearing about Nvidia chips in China before the chairs and ranking members of the Foreign Affairs Committee and Select Committee on China.
-
-And on Thursday, he will publicly testify about the matter before the Senate Committee on Banking, Housing, and Urban Affairs.
-
-Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.</itunes:summary>
     </item>
   </channel>
 </rss>
