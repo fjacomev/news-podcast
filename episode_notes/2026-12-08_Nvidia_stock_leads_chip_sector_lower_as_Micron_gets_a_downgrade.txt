@@ -1,0 +1,21 @@
+Nvidia stock leads chip sector lower as Micron gets a downgrade
+
+2026-12-08
+
+Por Ines Ferré
+
+https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html
+
+Chip stocks opened lower Monday, with battered chip giant Nvidia (NVDA) falling more than 5% after delaying the filing of its 10-Q quarterly report. Nvidia shares have tumbled 30% over the past month, with reinstated CEO Jensen Huang facing questions from lawmakers last week.
+
+Citigroup analyst Atif Malik cut his price target on the AI chipmaker to $190 from $240 amid governance concerns, delayed financial disclosures, and potential export restrictions clouding the outlook. The stock has lost roughly 16% over the past four sessions, and also erased all its gains since President Trump intervened two weeks ago to push for Huang's reinstatement at the chip giant.
+
+The rest of the AI trade was under renewed pressure on Monday, with Nvidia peer AMD (AMD) sinking 5%. Broadcom (AVGO) also declined 2% while Intel (INTC) dropped by about 5%.
+
+Memory chipmaker Micron Technology (MU) shares fell 6% as well after Bernstein downgraded the stock to Market Perform from Outperform and slashed its price target to $760 from $1,300. The firm warned that demand for some of Micron's memory chips could weaken as Chinese cloud providers have cut orders amid tighter export controls.
+
+Rival SK Hynix (SKHY) also extended declines from Friday's session, sinking more than 5%.
+
+Storage and memory players Seagate (STX), Western Digital (WDC), and Sandisk (SNDK) all sank as the AI trade came under pressure.
+
+The iShares Semiconductor ETF (SOXX) declined 4%, extending losses of 7% in the prior session. The index is down nearly 40% from its all-time high in June.

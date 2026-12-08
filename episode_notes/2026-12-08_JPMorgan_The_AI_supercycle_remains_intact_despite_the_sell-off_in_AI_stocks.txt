@@ -1,0 +1,33 @@
+JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks
+
+2026-12-08
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html
+
+Wall Street has buried the AI trade, but JPMorgan's research team thinks investors are missing the bigger picture: The artificial intelligence supercycle is nowhere near over.
+
+In a new note, the bank argued that the recent sell-off in AI stocks is a reset that could extend the life of the AI boom rather than kill it.
+
+"The AI supercycle remains intact," JPMorgan analysts wrote.
+
+Their argument is pretty compelling.
+
+The bank estimated that hyperscaler capital spending will surge to roughly $1.7 trillion in 2027, up from about $900 billion. Meanwhile, combined backlogs at Amazon's (AMZN) AWS, Google (GOOG) Cloud, and Microsoft's (MSFT) Azure exceed $1.5 trillion.
+
+In other words, the demand pipeline is enormous. JPMorgan believes the real constraint isn't a lack of customers who want AI. It's the industry's ability to build enough computing capacity to serve them.
+
+The bank also points to a massive earnings divide: AI-related companies are growing earnings at roughly 35%, compared with about 5% for the rest of the market.
+
+Still, there are legitimate reasons to be nervous, JPMorgan conceded.
+
+For one, financing the build-out is becoming more complicated as debt markets absorb hundreds of billions of dollars in AI-related borrowing. JPMorgan said equity markets will also need to help fund the expansion.
+
+And then there's the unsexy stuff that could derail the whole party: electricity, permitting, grid connections, water, and local opposition to data centers. You can have all the AI chips in the world. They aren't much use without somewhere to plug them in.
+
+But JPMorgan's central point deserves attention. Investors may be underestimating the extent of demand for intelligence as AI becomes embedded in everyday business operations and household life.
+
+The market is treating the current bottlenecks as evidence that the AI boom is running out of gas. JPMorgan sees them as growing pains.
+
+Writing off the entire AI supercycle because the first phase of the infrastructure build-out has gotten messy could be an expensive mistake for investors, the bank argues.

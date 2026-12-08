@@ -1,0 +1,29 @@
+Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats
+
+2026-12-08
+
+Por David Hollerith
+
+https://finance.yahoo.com/markets/article/jamie-dimon-warns-of-10-times-more-errors-as-companies-race-to-counter-ai-threats-144635699.html
+
+JPMorgan Chase (JPM) CEO Jamie Dimon warned Saturday that corporate America's rush to shore up its technology infrastructure against mounting artificial intelligence threats is likely to lead to more operational disruptions.
+
+Speaking at the Reagan National Defense Forum in California on Saturday, Dimon described a massive effort underway across major US companies to address the growing number of technological vulnerabilities that have come to light from AI-related advancements — and how it has left technology workers exhausted and raised the risk of mistakes.
+
+"Right now most of us are making changes in systems at 10 times the pace as before, and therefore, all things being equal, you're going to make 10 times more errors," Dimon said.
+
+"We're telling the people we got to get this stuff done quickly. And they're tired. They've now been doing this for six months," he added.
+
+Last month, JPMorgan blamed a software bug following a spike in customer reports of service outages. The bank said customers of other financial institutions making payments involving JPMorgan may have also experienced delays.
+
+More recently, London-based Standard Chartered said it had temporarily suspended online and mobile banking services in several markets as a security precaution after detecting "unusual but limited activity." Standard Chartered has since said it was gradually restoring services.
+
+"We had a software upgrade that didn't work properly … We made a mistake on how we did it. But you're going to read more of that," Dimon said of the transaction delay event, emphasizing that the operational delays weren't related to a cyberattack.
+
+The warning from Dimon comes after a punishing sell-off in cryptocurrencies this past week sparked by fears that AI is accelerating the day computing can crack the cryptography that secures much of the digital asset world. Bitcoin (BTC) fell as low as $41,000 on Saturday. It has since caught some relief to trade above $47,000.
+
+The National Security Agency (NSA) and some of the world's largest technology companies urged businesses last week to accelerate their adoption of cryptography designed to withstand attacks from quantum computers. Many of the cryptographic techniques under scrutiny are also used by banks, businesses and governments. Authorities have not yet identified an immediate threat.
+
+Dimon said the latest cryptography concerns only compound an already formidable challenge for businesses grappling with software vulnerabilities uncovered using AI.
+
+Even before last week's cryptography scare, some of the companies behind the country's most critical infrastructure have been working to bolster their technology infrastructure.

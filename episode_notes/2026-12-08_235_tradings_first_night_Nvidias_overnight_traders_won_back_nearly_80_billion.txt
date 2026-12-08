@@ -1,0 +1,37 @@
+23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion
+
+2026-12-08
+
+Por Jared Blikre
+
+https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html
+
+The stock market's new night shift clocked in at 9 p.m. ET Sunday with a mess waiting: Nvidia's (NVDA) late-filing notice and congressional hearing transcript had knocked more than $120 billion off its market value after Friday's close.
+
+By 4 a.m., the night shift had bought much of the dip.
+
+That was the debut of 23/5 trading. Nasdaq, NYSE Arca, and three other exchanges now run a 9 p.m.-4 a.m. ET session Sunday through Thursday nights, so news that breaks after the closing bell no longer waits for morning. Wall Street's graveyard shift runs right through Asia's regular trading day.
+
+Nvidia was the session's most-traded stock, according to South Korea's SBS. It had ended Friday's after-hours trading down nearly 4% after delaying its quarterly report over a board investigation tied to CEO Jensen Huang. When the session ended, it was down about 1% from Friday's close, a comeback worth nearly $80 billion.
+
+It wasn't alone. Alphabet (GOOG, GOOGL) and Microsoft (MSFT) ended the night above Friday's close, and the SPDR S&P 500 ETF (SPY) erased its after-hours drop. Asia's chip names were the exception. Taiwan's market fell about 5% after Nvidia said it's reviewing chip shipments there, and TSMC (TSM) sank further overnight.
+
+A thin crowd at first
+
+The crowd was small, though. Nearly a third of S&P 500 (^GSPC) stocks didn't trade once overnight, by Yahoo Finance's count, and Bloomberg reported that the gap between Nvidia's buy and sell prices ran about four times wider than usual.
+
+That can make a quote look scarier than it is. A single small trade in Church & Dwight (CHD) around 2 a.m. printed 8% below Friday's close, its only trade all night. It's one reason the session takes only limit orders, which let traders name their price.
+
+The busiest names also included Micron (MU), SanDisk (SNDK), Anthropic (ANT), Strategy (MSTR), SpaceX (SPCX), and Tesla (TSLA). Strategy jumped about 11% overnight as bitcoin bounced back from last week's crash.
+
+Then the morning crowd showed up
+
+The rebound faded once regular early trading opened at 4 a.m. Within two hours, Nvidia slipped back below its Friday after-hours price as Citi cut its price target on governance worries. Tesla fell as much as 12% after calling off merger talks with SpaceX shortly before 7 a.m.
+
+Night one showed that the overnight market is real and reacts to news, but it's still a small room.
+
+"News that breaks at night," Allstarcharts wrote in a Sunday note, "moves prices at night."
+
+Internal AI tools helped analyze interview transcripts, research, and draft this post. Humans reviewed, edited, and fact-checked this post before publication.
+
+Jared Blikre is the global markets and data editor for Yahoo Finance. Follow him on X at @SPYJared or email him at jaredblikre@yahooinc.com.

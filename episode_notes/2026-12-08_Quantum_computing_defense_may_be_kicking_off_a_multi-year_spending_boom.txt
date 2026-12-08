@@ -1,0 +1,31 @@
+Quantum computing defense may be kicking off a multi-year spending boom
+
+2026-12-08
+
+Por Hamza Shaban
+
+https://finance.yahoo.com/technology/article/quantum-computing-defense-may-be-kicking-off-a-multi-year-spending-boom-110000781.html
+
+Cybersecurity companies have a bolstered bull case to sell to investors. All those advanced AI tools that help you with your work? Bad actors have access to those tools too. And productivity for malicious entities means havoc for everyone else.
+
+Adding to the AI threat is a newly issued government warning about the risks posed by quantum computing. The public-key encryption that serves as the foundation for crucial financial and communications infrastructure could be undermined in a new computing paradigm.
+
+But cyber firms are converting that newfound anxiety into an investment thesis: In a more dangerous AI-powered and quantum-vulnerable world, we can help protect you.
+
+If all of this feels incredibly sudden — it is. As Bank of America noted in a note Monday, budgets are being jumpstarted in real time against a threat that went from "abstract" to "emergency" in an instant.
+
+But that's about the only clarity anyone has right now.
+
+"The quantum story went from a 2030s planning exercise to a 2027 budget line in the span of four days, and we think investors are still underestimating what that shift means for security spending," wrote Yorkville Ives's Dan Ives in a note on Monday.
+
+Ives raised his price targets on six cyber names, including CrowdStrike (CRWD), Palo Alto Networks (PANW), and Check Point (CHKP), in part on the observation that AI is finding vulnerabilities faster than businesses can find and defend against them.
+
+Taking a step back, corporate America transitioning to post-quantum computing will serve as a potential tailwind for longer-term cybersecurity spending and computing infrastructure in general, according to Bank of America. Companies will have to beef up their cyber budgets to assess their own exposure to traditional cryptography breaking down. And then they'll need to spend on upgrading their existing infrastructure — both software and potentially even some hardware.
+
+"Updates are complex, touching a wide range of hardware & soﬅware, so spending will likely unfold over several years rather than drive an immediate industrywide acceleration," wrote Bank of America's analysts.
+
+As Ives notes, this adds yet another layer of infrastructure spending onto corporate budgets.
+
+"This is a multi-year tailwind layered on top of an AI-driven spending cycle that was already the strongest we have seen in the sector," Ives wrote. "Heading into 2027 we expect cybersecurity to once again rank among the best performing sectors in tech."
+
+Follow Hamza Shaban on X @hshaban.

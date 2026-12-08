@@ -1,0 +1,67 @@
+The Fed is set to raise rates this week. Its next move is less clear.
+
+2026-12-08
+
+Por Jennifer Schonberger
+
+https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html
+
+The Federal Reserve is widely expected to raise interest rates on Wednesday — the second hike this year. The central bank is caught in a delicate balancing act: Inflation has heated up more than expected this fall, even as a sharp pullback in the massive AI-led stock rally has begun to tighten financial conditions.
+
+That tension raises a key question for Chairman Kevin Warsh and his colleagues. Policymakers must decide whether burgeoning inflation — fueled by higher oil prices from the Iran conflict, new tariffs, and heavy AI data center build-out costs — can be contained with a few targeted adjustments, or if stubborn price pressures will force more rate hikes next year than investors currently anticipate.
+
+Meanwhile, with the AI sell-off and tighter credit raising doubts about the durability of the tech-driven boom, the Fed must judge whether Wall Street is already doing some of its cooling work for it.
+
+The data underscores the central bank's dilemma. The Fed's preferred inflation gauge, the "core" Personal Consumption Expenditures (PCE) index — which strips out volatile food and energy costs — accelerated to a three-year high in October, rising 3.3%, up from 3.1% in September.
+
+Leading up to the meeting, Fed officials had different views on how aggressively to respond. Fed governor Chris Waller said that if the central bank hikes by a quarter point this week, it will need to signal a follow-up hike of the same size in January — or else deliver a jumbo half-percentage-point increase now.
+
+New York Fed president John Williams, however, has pushed back against calls for supersize moves, saying that he doesn't think the situation calls for "dramatic action." Instead, Williams believes the Fed needs to take a more forward-looking approach to inflation and rate-setting, noting that monetary policy works with a one- to two-year lag.
+
+Warsh noted after the Fed's last meeting that financial conditions had tightened, though they still weren't tight. Since then, stocks nearly entered a bear market before staging a partial recovery, while price pressures continued to build.
+
+"I think it's too soon to say with a lot of conviction that yes, that's enough tightening and therefore the Fed can back off," said Loretta Mester, former president of the Cleveland Federal Reserve. "Even though financial conditions have tightened some over the past couple of weeks, and they're closer to neutral than they were, they're still accommodative. Given that, I think you're going to have to do a little bit more on the funds rate to get that inflation down in a timely way."
+
+Mester added that there is a case for more than one rate hike early next year, arguing policymakers need to take a more nimble approach and cannot wait for total clarity when inflation has stayed above target for so long.
+
+Esther George, former head of the Kansas City Fed, distinguished the recent tech pullback from the dot-com bust of the 1990s, noting that the central bank is now wrestling with an inflation problem.
+
+"It seems increasingly clear that all the expectations for disinflation have not come about," George said in an interview. "I think it'd be hard to say financial conditions have tightened in a way that makes the Fed pause and has an impact on the price stability mandate that they have to focus on."
+
+George doesn't think the drivers of AI have fundamentally changed, noting that while investors have reassessed stock valuations, which may change some financing dynamics for a bit, the demand for the technology remains strong and doesn't change the inflation picture for her.
+
+She expects the Fed to unwind the three rate cuts from 2025, and following a hike in September and another expected this week, she sees two more increases in 2027.
+
+Raphael Bostic, former president of the Atlanta Fed, told Yahoo Finance he thinks market volatility is likely to persist, though he expects policymakers to look past the day-to-day noise to focus on underlying economic signals.
+
+"The AI shift in financial markets has been much more a psychological shift than a reflection of actual behavioral changes from major hyperscalers and others," Bostic said. "It's too soon to tell sort of where things are going to turn out."
+
+He anticipates the Fed will pencil in at least two more hikes over the coming year, though the exact pace will depend on competing views about economic momentum and when AI's promised productivity gains finally materialize.
+
+"I do think the data have been pretty clear that we have an inflation problem," he said, contrasting stubborn price growth with a relatively healthy labor market. With inflation holding above the Fed's 2% target for nearly six years, services inflation elevated, and goods prices failing to return to their historical flat-to-negative trend, Bostic believes there needs to be a real sense of urgency before long-term inflation expectations start to drift higher.
+
+Fresh tariffs could complicate the rate path
+
+Complicating the outlook further are newly proposed tariffs from the Trump administration, which have raised the higher-for-longer specter.
+
+Williams has been relatively sanguine about the inflation outlook in part because he believes earlier tariffs have largely washed out of the data — though he acknowledged that view would change if new duties are put in place.
+
+George warned against underestimating the new proposals, noting businesses will have to recalculate how to absorb or pass along higher costs. "You will have to keep rates higher for longer, and that of course runs into business cycle issues and other things too," she said.
+
+Mester added that potential price increases on Chinese imports give the Fed another reason to stay vigilant, even if forecasts already account for tariff levels similar to the emergency-power duties struck down by the Supreme Court in 2025.
+
+But Luke Tilley, chief economist for Wilmington Trust, doesn't think prospective tariffs will be a main driver of Fed policy.
+
+"We've seen this movie before," said Tilley, who believes tariff impacts peaked last year. "The first one is always bigger than the sequels, and I don't see that upcoming tariffs would have a material impact on broader inflation."
+
+In fact, Tilley thinks the Fed will turn less hawkish in a few months when he expects inflation pressures to begin fading.
+
+He contends that the recent surge in core inflation isn't driven by broad consumer demand, but rather by twin supply shocks: energy prices and the rapid build-out of AI infrastructure. Together, just three narrow categories — energy, airfares, and information processing equipment — make up a mere 5% of the PCE basket, yet they account for a quarter of overall inflation.
+
+But he sees those pressures already beginning to ease, pointing to an 11% drop in gasoline prices last month, falling jet fuel costs, and a plateau in computer memory prices alongside declining computer hardware costs.
+
+"I don't think that more monetary tightening is necessary to slow inflation," Tilley said. "I think it's going on already because it's so isolated to those twin shocks."
+
+He suggested Warsh could signal that September's rate hike is already working and that a December increase might be enough if it triggers a sufficient slowdown and correction in AI.
+
+Tilley believes a similar scenario seen in 2018-2019 could play out — raising rates now and pivoting toward rate cuts next year once those supply shocks fade.

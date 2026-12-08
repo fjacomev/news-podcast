@@ -1,0 +1,35 @@
+Retail investors just cut their Nvidia buying in half, Anthropic by 70%
+
+2026-12-08
+
+Por Jared Blikre
+
+https://finance.yahoo.com/markets/article/retail-investors-just-cut-their-nvidia-buying-in-half-anthropic-by-70-142704613.html
+
+Retail traders spent November selling just about anything not named Nvidia or Anthropic. Last week, they went shopping again, and outside of those two names, SanDisk, SpaceX, and Alphabet led the list.
+
+From Monday through Thursday, retail traders were net buyers of the rest of the market for the first time since October. SanDisk (SNDK) drew the most money, followed by SpaceX (SPCX) and Alphabet (GOOG, GOOGL), while Micron (MU) flipped from selling to buying. Tesla (TSLA) and Apple (AAPL) were among the stocks they sold.
+
+The comeback is still small. Retail flows "remain narrow and locked into certain names," Vanda wrote, according to Vanda Research, which tracks retail trading.
+
+Individual investors poured more than $4 billion into Nvidia (NVDA) last month and about $700 million into newly listed Anthropic (ANT), according to Vanda. Strip those two out, and they sold a net $1.5 billion of everything else, their biggest month of selling since 2017. Nvidia's buying "hid this weakness in the headline total," Vanda wrote.
+
+The favorites are fading
+
+The two stocks that carried November are getting less love. Retail traders' daily Nvidia buying fell by about half last week from November's pace, and Anthropic buying dropped by more than 70% from the frenzy that followed its Nov. 19 debut.
+
+That's a cooldown, not a breakup. Retail traders have bought Nvidia every trading day since October, and it remains their top pick by a wide margin.
+
+Their patience is being tested, though. Nvidia closed Friday more than 40% below its October record, and its troubles deepened after the bell when the company delayed its quarterly report over a board investigation tied to CEO Jensen Huang. Traders in Wall Street's first overnight session won back much of the after-hours drop. Vanda's numbers run through Thursday, before all of that.
+
+Many of November's dip buyers are already underwater. Vanda estimated the average retail Nvidia buyer in the week ending Nov. 20 paid about $148 a share, roughly 7% above Friday's close.
+
+Wall Street is warming up
+
+Big investors are leaning back in, too. Vanda's gauge of institutional positioning in AI stocks has climbed off its lowest level since May 2025, and institutions have been net buyers of call options — bets that a stock will rise — for five straight sessions. Cloud giants and cybersecurity stocks led Thursday's activity.
+
+Neither crowd is spreading its money very far yet. Vanda called it "early signs of AI animal spirits returning, not yet a full re-risking."
+
+Internal AI tools helped analyze interview transcripts, research, and draft this post. Humans reviewed, edited, and fact-checked this post before publication.
+
+Jared Blikre is the global markets and data editor for Yahoo Finance. Follow him on X at @SPYJared or email him at jaredblikre@yahooinc.com.
