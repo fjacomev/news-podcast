@@ -1,0 +1,107 @@
+2026-12-08 analisis-peninsula-paraguay-uno-v3-novedades-audio
+
+2026-12-08
+
+Por Texto propio
+
+Análisis de la oportunidad de inversión Peninsula Paraguay Uno. Versión tres, solo las novedades, para escuchar.
+
+Fecha: ocho de diciembre de dos mil veintiséis. Este texto resume únicamente lo que se agregó o cambió en la versión tres del informe, a partir de los documentos del cuarto de datos. Lo que no cambió, como el análisis de la economía de Paraguay, la seguridad y el narcotráfico, se encuentra en la versión dos y sigue vigente. Es un análisis informativo, no una recomendación personalizada de inversión.
+
+Una aclaración sobre las fuentes. Cuando digo "según el acuerdo firmado" me refiero al acuerdo de accionistas del treinta de julio de dos mil veintiséis. Cuando digo "según el modelo" me refiero al modelo financiero de la versión para extranjeros. Cuando digo "según el resumen de condiciones" me refiero al documento del dos de diciembre, que dice que, si hay diferencias, prevalece el acuerdo firmado. Y cuando digo "mi cálculo", es un cálculo propio. Dos documentos legales llegaron como imágenes escaneadas, así que los leí con reconocimiento de texto, y las cláusulas importantes las verifiqué mirando la imagen. Todas las cifras de retorno son proyecciones, no resultados realizados.
+
+PARTE UNO. LA RESPUESTA CORTA
+
+La recomendación no cambia en su conclusión. Sigue siendo una oportunidad seria, con riesgo global alto y atractivo neutro. Lo que cambia son tres cosas. Primero, la calidad de la documentación sube de media baja a media, porque ahora hay documentos legales firmados y un modelo financiero. Segundo, dos dudas de la versión dos quedaron resueltas: la brecha entre el retorno bruto y el neto, y la diferencia en los honorarios de Altius. Tercero, aparecieron tres puntos nuevos de preocupación: la redacción de la cláusula de reparto de ganancias, el gobierno con acciones sin voto, y una cláusula de sanciones que permite quitarte las acciones a valor nominal.
+
+PARTE DOS. LA ESTRUCTURA REAL
+
+El vehículo se llama Parana Holding, una sociedad anónima paraguaya. Esa sociedad invierte en otra sociedad anónima por cada proyecto. El inversionista recibe acciones preferidas Clase B, que tienen solo derechos económicos y no tienen voto. Peninsula tiene las acciones Clase A, que sí votan. La duración estatutaria es de noventa y nueve años.
+
+Esto importa por lo siguiente. Los derechos que protegen al inversionista, como la mayoría simple de la Clase B para ciertos asuntos, no están en los estatutos sino en el acuerdo de accionistas, que es un contrato.
+
+El plazo también es distinto de lo comunicado. El teaser y la presentación hablaban de siete años, más dos extensiones de un año. El acuerdo firmado define un período de inversión de cuatro años, que empieza doce meses después del primer llamado de capital, y por eso termina hacia agosto de dos mil treinta y uno. Después vienen tres años de liquidación, y Peninsula puede extenderla dos años más por su cuenta. En total, el fondo puede durar hasta alrededor de dos mil treinta y cuatro, o dos mil treinta y seis con la extensión. Es decir, entre ocho y diez años desde el primer llamado.
+
+PARTE TRES. LO QUE SE RESOLVIÓ
+
+Primero, la brecha entre el retorno bruto y el neto. En la versión dos, mi cálculo daba un retorno neto de casi veinticinco por ciento, pero el emisor declaraba unos veintiuno. Esa diferencia de unos dieciséis puntos no se entendía. Con los flujos mensuales del modelo ahora sí se explica, y mi cálculo reproduce el neto del emisor.
+
+Así se descompone. El retorno bruto de los proyectos es de casi veintiocho por ciento, casi tres veces el capital. Después de los gastos del vehículo baja a unos veinticuatro por ciento, dos veces y media el capital. Después de la participación de Peninsula en las ganancias y el impuesto al valor agregado, baja a casi veintiuno por ciento, poco más de dos veces el capital.
+
+Los gastos del vehículo son la pieza que faltaba. Suman un millón trescientos sesenta mil dólares sobre unos diez millones de dólares que se llaman en total, es decir, trece y medio por ciento. De eso, unos novecientos veinte mil dólares son el honorario de gestión. Como esos gastos se pagan con llamados de capital, solo casi ochenta y nueve por ciento de cada dólar que aportas llega realmente a un proyecto.
+
+Además, el calendario del modelo es lento. Los aportes van de agosto de dos mil veintiséis a octubre de dos mil treinta, y las distribuciones de noviembre de dos mil treinta a julio de dos mil treinta y tres. En promedio pasan unos cuatro años entre que pones el dinero y lo recibes de vuelta.
+
+Segundo, el residual de honorarios de Altius. En la versión dos había una diferencia de medio por ciento de las ventas que no se explicaba. Ahora se explica: es el impuesto al valor agregado de diez por ciento sobre los honorarios. Los honorarios de Altius, antes de impuesto, suman unos cuatro millones doscientos mil dólares en los tres proyectos, y con el impuesto suman cuatro millones seiscientos mil dólares, que es la cifra del modelo.
+
+Tercero, la duda sobre los casi tres millones setecientos mil dólares sin proyecto. Del dinero que se llama, unos dos millones seiscientos mil dólares son del cuarto proyecto y el resto son gastos del vehículo.
+
+PARTE CUATRO. LO QUE PREOCUPA
+
+Primero, la cláusula de reparto de ganancias. La presentación decía que Peninsula recibe el cien por ciento de las ganancias en una etapa de recuperación, hasta alcanzar veinte por ciento de la ganancia total. El acuerdo firmado dice algo diferente. Dice que, después de que los accionistas reciban su capital más el ocho por ciento anual, Peninsula puede facturar veinte por ciento de la llamada Retribución Preferente, más impuesto, y luego el resto se reparte ochenta por ciento para los inversionistas y veinte por ciento para Peninsula.
+
+El problema es que el propio acuerdo define la Retribución Preferente como el capital más el ocho por ciento. Si se lee literalmente, veinte por ciento de esa suma es bastante más que lo que supone el modelo. Hay tres lecturas posibles. La del modelo y la presentación. La literal. Y una tercera, que aplica el veinte por ciento solo sobre el componente del ocho por ciento, y da un resultado casi igual al del modelo. La definición del acuerdo apunta a la lectura literal. Hay que pedir una aclaración por escrito, con un ejemplo numérico.
+
+Segundo, el gobierno. Las acciones Clase B no tienen voto. El directorio es de una sola persona, designada por Peninsula, igual que el síndico y cualquier reemplazo. Los inversionistas pueden pedir la remoción del director solo por causas específicas, como fraude o una condena firme, y hace falta el sesenta por ciento de la Clase B. No encontré remoción sin causa ni un comité de inversionistas en el texto que revisé. Lo que sí hay es mayoría simple de la Clase B para aprobar nuevos contratos con partes relacionadas, deuda y cambios a la cascada, y también informes trimestrales y estados financieros auditados cada año. Peninsula puede remover a Altius si hay retrasos, desvíos de presupuesto o una rentabilidad menor al setenta y cinco por ciento de lo proyectado, pero esa decisión la toma Peninsula, no los inversionistas.
+
+Tercero, la opción de compra a valor nominal. Si un accionista, o quien lo controle, sufre lo que el acuerdo llama un evento de sanción, Peninsula puede exigir que le vendan todas sus acciones a su valor nominal. Un evento de sanción incluye estar en una lista de sanciones, ser sancionado por una autoridad, o una condena firme por delitos como soborno o lavado de activos. En la práctica, es un riesgo de pérdida total si ocurre algo así, incluso con una sanción que no sea firme. Es poco probable para una familia con fondos limpios, pero conviene acotar la cláusula.
+
+Cuarto, el cuarto proyecto. Sigue sin identificar. El modelo le asigna siete millones ochocientos mil dólares de distribuciones, treinta y uno por ciento del total, con una estructura sin deuda. Sin ese proyecto, los tres proyectos identificados dan unas dos coma ocho veces el capital, en lugar de casi tres. Parte del retorno de la cartera depende de un proyecto que todavía no existe.
+
+Quinto, el proyecto Colman. Según el modelo, tiene cuatro millones seiscientos mil dólares de deuda contra un millón cuatrocientos mil dólares de capital, es decir, unas tres veces y un quinto de deuda sobre capital. Sigue siendo el proyecto más frágil.
+
+Sexto, los fondos antes de tener acciones. Según el acuerdo de suscripción, el pago se hace por transferencia en dólares a una cuenta de ahorro de Parana Holding en un banco local. Mientras no se formalice el aumento de capital, el dinero se registra como aporte irrevocable para una capitalización futura. La sociedad se compromete a hacer su mejor esfuerzo para emitir las acciones en doce meses. Si no lo logra, el inversionista puede pedir la devolución con intereses.
+
+Séptimo, los llamados de capital y la mora. Los llamados se hacen con veinte días de aviso. Si no pagas, tras diez días hábiles otro accionista puede prestarte esa cantidad a una tasa de referencia más cinco puntos, y tus distribuciones se desvían para pagarle, o bien te diluyen. Para ti significa gestionar cada llamado con una transferencia internacional a Paraguay.
+
+Octavo, inconsistencias entre documentos. El acta de octubre fija el capital de la sociedad en cuarenta y seis mil millones de guaraníes, mientras que el acuerdo de suscripción habla de treinta y un mil millones. Como referencia aproximada, serían unos seis millones y medio y unos cuatro millones y medio de dólares, frente a un objetivo de diez millones. Hay que conciliar esas cifras. También hay un error de referencia cruzada en la cláusula sobre mora, y el plazo de siete más dos años no coincide con lo firmado.
+
+PARTE CINCO. EL EJEMPLO CON DOSCIENTOS CINCUENTA MIL DÓLARES
+
+Este es un ejemplo ilustrativo, no una proyección ni una promesa. Usa los flujos mensuales del modelo, escalados a un compromiso de doscientos cincuenta mil dólares, que es el monto estándar de análisis. Ese monto es la mitad del mínimo de quinientos mil dólares que menciona el teaser.
+
+Primero, el caso con la cascada del modelo. La ganancia bruta de los proyectos es de unos cuatrocientos trece mil dólares. Los gastos del vehículo se llevan unos treinta y cuatro mil. La participación de Peninsula en las ganancias se lleva unos setenta y cuatro mil, y el impuesto sobre esa participación otros siete mil. Te quedan unos doscientos noventa y ocho mil dólares de ganancia neta. El retorno neto es de casi veintiuno por ciento anual, poco más de dos veces el capital. En total, veintiocho por ciento de la ganancia bruta se va en gastos del vehículo y participación de Peninsula.
+
+Segundo, el caso con la lectura literal del acuerdo firmado. La participación de Peninsula sube a unos ciento once mil dólares, y su impuesto a unos once mil. Te quedan unos doscientos cincuenta y ocho mil dólares de ganancia neta. El retorno neto baja a casi diecinueve por ciento anual, y el múltiplo a dos veces el capital. En este caso, treinta y ocho por ciento de la ganancia bruta se consume. La diferencia entre las dos lecturas es de unos cuarenta mil dólares de ganancia para ti, y unos dos puntos de retorno anual.
+
+Ahora, algunas sensibilidades. Si las distribuciones se retrasan un año, el retorno neto baja a unos dieciséis por ciento con la cascada del modelo, y a unos quince con la lectura literal. Si se retrasan dos años, baja a unos catorce y a unos doce. Si el múltiplo bruto cae a dos veces el capital, el retorno neto baja a unos doce por ciento con el modelo, y a unos nueve con la lectura literal. Si cae a una vez y media, el retorno neto es de unos siete por ciento, y las dos lecturas coinciden, porque Peninsula ya no completa su participación. Si cae a una vez y una quinta parte, el retorno neto es de apenas uno por ciento, porque los gastos del vehículo dominan.
+
+La lectura general es que la cascada protege razonablemente en escenarios mediocres, pero los gastos del vehículo son un costo fijo que pesa más cuanto menor es el retorno bruto. Cada año de retraso cuesta entre tres y cuatro puntos de retorno anual.
+
+PARTE SEIS. LOS HONORARIOS Y SU COMPARACIÓN CON EL MERCADO
+
+Sin cambios en las tasas, pero con más detalle. El honorario de gestión es de dos por ciento anual del capital comprometido durante el período de inversión, y después de dos por ciento del valor en libros de la inversión, con un tope. Se paga por trimestre adelantado, más impuesto al valor agregado. Eso está en línea con fondos de capital privado, pero por encima de lo habitual en fondos inmobiliarios. El retorno preferente de ocho por ciento es lo más común. La cascada europea, que mide sobre todo el vehículo y no proyecto por proyecto, es mejor que el estándar en bienes raíces. Peninsula aporta diez por ciento del capital, en las mismas condiciones, lo cual es una buena alineación. En cambio, el gobierno es débil frente a los fondos institucionales, que suelen tener comité de inversionistas y remoción sin causa. Y los nuevos inversionistas, como tú, pagan el capital llamado desde el primer llamado, más ocho por ciento anual, como ingreso de la sociedad; es un costo de entrada modesto mientras los llamados acumulados sean bajos.
+
+PARTE SIETE. VEREDICTO
+
+La calidad documental sube de media baja a media. La confiabilidad del emisor sigue en alta, con salvedades. El riesgo de sector y geografía sigue alto. La seriedad sigue siendo seria. El atractivo sigue siendo neutro, ahora con un retorno neto esperado menos claro, entre casi diecinueve y casi veintiuno por ciento. El riesgo global sigue alto.
+
+El riesgo más probable no es perder todo, sino un alargamiento del calendario con un retorno neto muy inferior al objetivo. Y como prefieres evitar estrategias que dependan demasiado de una sola parte, el control casi total de Peninsula y Altius pesa más aquí que en un fondo con comité de inversionistas.
+
+PARTE OCHO. QUÉ HAY QUE OBTENER ANTES DE COMPROMETER CAPITAL
+
+Primero, una aclaración escrita de la cláusula ocho, punto uno, sobre la participación de Peninsula en las ganancias, con un ejemplo numérico, y una corrección o carta lateral si no coincide con el modelo. Es la mayor diferencia económica del cuarto de datos.
+
+Segundo, la estructura y la fiscalidad para un inversionista ecuatoriano, con el cálculo del retorno neto desde Ecuador y desde Uruguay, y una opinión escrita del asesor fiscal.
+
+Tercero, negociar la cláusula diecisiete punto cinco, la de compra a valor nominal. Limitarla a sanciones firmes y a la persona sancionada, con un precio de mercado o de costo más retorno. Y pedir las políticas de prevención de lavado de activos del vehículo, de Altius y del broker.
+
+Cuarto, mejoras de gobierno: un comité de inversionistas, remoción de Peninsula o del director sin causa con una mayoría reforzada de la Clase B, que la extensión de dos años requiera aprobación de la Clase B, y reglas frente a otros fondos de Peninsula, porque hoy no hay exclusividad.
+
+Quinto, identificar el cuarto proyecto, o limitar el uso del capital y devolver lo que no se invierta.
+
+Sexto, los contratos finales con Altius y el contrato de administración, comparables de terceros para los honorarios y si el impuesto al valor agregado es recuperable.
+
+Séptimo, el estado de los tres proyectos: títulos, permisos, preventas, contratos de construcción, créditos bancarios y exposición a Ueno Bank, y la comparación entre lo real y lo del modelo, que parte del primero de agosto de dos mil veintiséis.
+
+Octavo, conciliar los documentos: el capital social, el plazo, y la referencia cruzada errónea.
+
+Noveno, la composición de compradores por nacionalidad, crédito, efectivo y alquiler turístico, y una prueba de estrés del emisor, con Colman incluido.
+
+Décimo, aspectos operativos: confirmar el mínimo, la cuenta de pago y si está segregada, y cómo cumplir los llamados de veinte días desde Ecuador. Y una revisión legal local independiente, incluida la validez de acciones sin voto.
+
+PARTE NUEVE. LO QUE SIGUE PENDIENTE
+
+En resumen, está pendiente: el texto de la cláusula de reparto de ganancias; el cuarto proyecto; la opinión fiscal sobre Ecuador y Uruguay; los contratos de Altius y de administración; el memorando de oferta y los estados auditados; los soportes de los tres proyectos y su deuda; la política de prevención de lavado de activos de Altius y del broker; la conciliación del capital social y del plazo; la composición de compradores y la exposición a Ueno; y la confirmación del mínimo de inversión.
+
+Fin del resumen de novedades de la versión tres.
