@@ -1,0 +1,19 @@
+Google lands MIT as its first on-site quantum computing customer
+
+2026-12-09
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/google-lands-mit-as-its-first-on-site-quantum-computing-customer-125504447.html
+
+Google (GOOG) has spent more than a decade building quantum computers. Now the Massachusetts Institute of Technology is paying to put one on campus.
+
+The company said Wednesday that MIT will be its first customer for a dedicated, on-site quantum computer. Google will build and operate the machine under a multiyear deal. Installation is set to begin in 2027, and MIT expects researchers to start using it in 2028. Google didn't disclose the price.
+
+The deal gives Google a way to make money from years of quantum research by charging for dedicated access to a machine while scientists are still figuring out what it can do.
+
+Google, Amazon (AMZN), and Microsoft (MSFT) have all developed their own quantum chips. Much of that work is still experimental. One of the biggest challenges is getting chips to make fewer errors as they get larger, so they can handle calculations useful outside the lab. At MIT, researchers will be able to use the machine to test methods for correcting quantum computing errors and to model new chemical systems.
+
+There's already a small market for these machines. IBM (IBM) installed one at Cleveland Clinic in 2023, and Amazon Web Services charges for remote access to machines from companies including IonQ (IONQ) and Rigetti (RGTI). The MIT deal shows what Google can charge for while the technology is still largely a research tool: dedicated access to a machine researchers can use on campus.
+
+Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.
