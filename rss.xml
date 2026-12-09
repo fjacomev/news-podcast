@@ -7,7 +7,7 @@
     <link>https://fjacomev.github.io/news-podcast</link>
     <description>Podcast personal de noticias, leido en voz local</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:48:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:53:18 GMT</lastBuildDate>
     <image>
       <url>https://fjacomev.github.io/news-podcast/cover.jpg</url>
       <title>Fernando AI News</title>
@@ -18,6 +18,228 @@
     <itunes:summary>Podcast personal de noticias, leido en voz local</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
+
+    <item>
+      <title>Spending Keeps Growing</title>
+      <author>Texto propio</author>
+      <description>Spending Keeps Growing
+
+2026-12-09
+
+Por Texto propio
+
+Enterprise AI: Spending Keeps Growing
+
+morganstanley.com
+
+Key Takeaways
+
+Token spending by U.S. companies with at least $500 million in annual revenue is expected to see accelerating growth in 2027, according Morgan Stanley Research’s first U.S. Enterprise AI Survey.
+
+AI use is expanding beyond coding, with companies using it for data analytics and internal IT operations.
+
+U.S.-China tensions are unlikely to significantly affect the dominance of open-weight models among U.S enterprises.
+
+Hyperscalers are well positioned to benefit from AI diffusion as they offer more security, ease of integration and centralized monitoring.
+
+Demand for hardware could get a boost from large companies’ interest in having AI infrastructure on their own premises.
+
+Recent swings in equity markets reflect investors’ concerns about how much and how fast corporations are spending on artificial intelligence: The S&amp;P 500 fell 3.1% in November, the biggest monthly loss since 2008, led by technology and semiconductor shares.
+
+But Morgan Stanley’s first U.S. Enterprise AI Survey shows that adoption remains on track. Even as large companies keep a close watch on costs, they are spending more on AI tokens, the units of data that models process and generate. AI use is expanding beyond coding. And adoption of open-weight models, whose trained parameters are available for others to use, is higher than expected.
+
+Morgan Stanley Research surveyed 103 executives involved in AI spending decisions at U.S.-based organizations with at least $500 million in annual revenue. Respondents included C-suite executives, vice presidents and directors of AI and machine learning.
+
+The findings indicate that AI should create value across more parts of the economy as adoption broadens, with potential upside for shares of hyperscalers, or large cloud providers, as well as infrastructure software, cybersecurity and data center colocation companies. Colocation providers supply space, power, cooling, physical security and network connectivity for companies that install their own servers and other IT equipment.
+
+The survey addressed four key debates:
+
+1. Are Companies Spending Enough to Justify AI Capex?
+
+Yes. Adoption remains uneven among large U.S. companies, but their spending on AI tokens could grow by as much as 100% 2027 in the best-case scenario. Companies are looking to get more value from their AI investments, rather than restricting AI usage. That’s a healthy dynamic.
+
+AI use is expanding beyond coding into data analytics and internal IT operations. Adoption in areas such as sales and human resources could take longer. Respondents cited security and trust as the biggest barrier to higher AI spending.
+
+2. How Could U.S.-China Tensions Shape Open-Weight AI Adoption?
+
+More than 80% of respondents already use open-weight models, with about 75% of respondents using only U.S. or European open-weight models; companies that use Chinese models pair them with alternatives developed elsewhere. Although recent U.S. chip export restrictions and requests for companies to disclose their use of Chinese models could make it harder for developers in China to compete and prompt some U.S. companies to move away from those models, U.S. adoption of open-weight models overall is likely to continue.
+
+That being said, pricing could influence which models companies choose. Developers of closed-weight models focus on efficiency, customization and lower-priced offerings to compete with open-weight models.
+
+Given the role open-weight models play in enterprise adoption, broad U.S. restrictions or a ban on Chinese open-weight models is unlikely in the near term. There could be limited steps to monitor their use, potentially including voluntary reporting.
+
+3. Will the Hyperscalers Benefit from AI Adoption?
+
+Investors are questioning whether broader use of open-weight models and further declines in token prices could squeeze margins for model developers a
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>Spending Keeps Growing</p><p>2026-12-09</p><p>Por Texto propio</p><p>Enterprise AI: Spending Keeps Growing</p><p>morganstanley.com</p><p>Key Takeaways</p><p>Token spending by U.S. companies with at least $500 million in annual revenue is expected to see accelerating growth in 2027, according Morgan Stanley Research’s first U.S. Enterprise AI Survey.</p><p>AI use is expanding beyond coding, with companies using it for data analytics and internal IT operations.</p><p>U.S.-China tensions are unlikely to significantly affect the dominance of open-weight models among U.S enterprises.</p><p>Hyperscalers are well positioned to benefit from AI diffusion as they offer more security, ease of integration and centralized monitoring.</p><p>Demand for hardware could get a boost from large companies’ interest in having AI infrastructure on their own premises.</p><p>Recent swings in equity markets reflect investors’ concerns about how much and how fast corporations are spending on artificial intelligence: The S&amp;P 500 fell 3.1% in November, the biggest monthly loss since 2008, led by technology and semiconductor shares.</p><p>But Morgan Stanley’s first U.S. Enterprise AI Survey shows that adoption remains on track. Even as large companies keep a close watch on costs, they are spending more on AI tokens, the units of data that models process and generate. AI use is expanding beyond coding. And adoption of open-weight models, whose trained parameters are available for others to use, is higher than expected.</p><p>Morgan Stanley Research surveyed 103 executives involved in AI spending decisions at U.S.-based organizations with at least $500 million in annual revenue. Respondents included C-suite executives, vice presidents and directors of AI and machine learning.</p><p>The findings indicate that AI should create value across more parts of the economy as adoption broadens, with potential upside for shares of hyperscalers, or large cloud providers, as well as infrastructure software, cybersecurity and data center colocation companies. Colocation providers supply space, power, cooling, physical security and network connectivity for companies that install their own servers and other IT equipment.</p><p>The survey addressed four key debates:</p><p>1. Are Companies Spending Enough to Justify AI Capex?</p><p>Yes. Adoption remains uneven among large U.S. companies, but their spending on AI tokens could grow by as much as 100% 2027 in the best-case scenario. Companies are looking to get more value from their AI investments, rather than restricting AI usage. That’s a healthy dynamic.</p><p>AI use is expanding beyond coding into data analytics and internal IT operations. Adoption in areas such as sales and human resources could take longer. Respondents cited security and trust as the biggest barrier to higher AI spending.</p><p>2. How Could U.S.-China Tensions Shape Open-Weight AI Adoption?</p><p>More than 80% of respondents already use open-weight models, with about 75% of respondents using only U.S. or European open-weight models; companies that use Chinese models pair them with alternatives developed elsewhere. Although recent U.S. chip export restrictions and requests for companies to disclose their use of Chinese models could make it harder for developers in China to compete and prompt some U.S. companies to move away from those models, U.S. adoption of open-weight models overall is likely to continue.</p><p>That being said, pricing could influence which models companies choose. Developers of closed-weight models focus on efficiency, customization and lower-priced offerings to compete with open-weight models.</p><p>Given the role open-weight models play in enterprise adoption, broad U.S. restrictions or a ban on Chinese open-weight models is unlikely in the near term. There could be limited steps to monitor their use, potentially including voluntary reporting.</p><p>3. Will the Hyperscalers Benefit from AI Adoption?</p><p>Investors are questioning whether broader use of open-weight models and further declines in token prices could squeeze margins for model developers a</p>]]></content:encoded>
+      <pubDate>Wed, 09 Dec 2026 21:53:18 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-09_Spending_Keeps_Growing.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-09_Spending_Keeps_Growing.mp3" length="2991865" type="audio/mpeg"/>
+      <itunes:duration>00:05:34</itunes:duration>
+      <itunes:author>Texto propio</itunes:author>
+      <itunes:summary>Spending Keeps Growing
+
+2026-12-09
+
+Por Texto propio
+
+Enterprise AI: Spending Keeps Growing
+
+morganstanley.com
+
+Key Takeaways
+
+Token spending by U.S. companies with at least $500 million in annual revenue is expected to see accelerating growth in 2027, according Morgan Stanley Research’s first U.S. Enterprise AI Survey.
+
+AI use is expanding beyond coding, with companies using it for data analytics and internal IT operations.
+
+U.S.-China tensions are unlikely to significantly affect the dominance of open-weight models among U.S enterprises.
+
+Hyperscalers are well positioned to benefit from AI diffusion as they offer more security, ease of integration and centralized monitoring.
+
+Demand for hardware could get a boost from large companies’ interest in having AI infrastructure on their own premises.
+
+Recent swings in equity markets reflect investors’ concerns about how much and how fast corporations are spending on artificial intelligence: The S&amp;P 500 fell 3.1% in November, the biggest monthly loss since 2008, led by technology and semiconductor shares.
+
+But Morgan Stanley’s first U.S. Enterprise AI Survey shows that adoption remains on track. Even as large companies keep a close watch on costs, they are spending more on AI tokens, the units of data that models process and generate. AI use is expanding beyond coding. And adoption of open-weight models, whose trained parameters are available for others to use, is higher than expected.
+
+Morgan Stanley Research surveyed 103 executives involved in AI spending decisions at U.S.-based organizations with at least $500 million in annual revenue. Respondents included C-suite executives, vice presidents and directors of AI and machine learning.
+
+The findings indicate that AI should create value across more parts of the economy as adoption broadens, with potential upside for shares of hyperscalers, or large cloud providers, as well as infrastructure software, cybersecurity and data center colocation companies. Colocation providers supply space, power, cooling, physical security and network connectivity for companies that install their own servers and other IT equipment.
+
+The survey addressed four key debates:
+
+1. Are Companies Spending Enough to Justify AI Capex?
+
+Yes. Adoption remains uneven among large U.S. companies, but their spending on AI tokens could grow by as much as 100% 2027 in the best-case scenario. Companies are looking to get more value from their AI investments, rather than restricting AI usage. That’s a healthy dynamic.
+
+AI use is expanding beyond coding into data analytics and internal IT operations. Adoption in areas such as sales and human resources could take longer. Respondents cited security and trust as the biggest barrier to higher AI spending.
+
+2. How Could U.S.-China Tensions Shape Open-Weight AI Adoption?
+
+More than 80% of respondents already use open-weight models, with about 75% of respondents using only U.S. or European open-weight models; companies that use Chinese models pair them with alternatives developed elsewhere. Although recent U.S. chip export restrictions and requests for companies to disclose their use of Chinese models could make it harder for developers in China to compete and prompt some U.S. companies to move away from those models, U.S. adoption of open-weight models overall is likely to continue.
+
+That being said, pricing could influence which models companies choose. Developers of closed-weight models focus on efficiency, customization and lower-priced offerings to compete with open-weight models.
+
+Given the role open-weight models play in enterprise adoption, broad U.S. restrictions or a ban on Chinese open-weight models is unlikely in the near term. There could be limited steps to monitor their use, potentially including voluntary reporting.
+
+3. Will the Hyperscalers Benefit from AI Adoption?
+
+Investors are questioning whether broader use of open-weight models and further declines in token prices could squeeze margins for model developers a
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
+
+    <item>
+      <title>Retail Sees Resilient Consumer in 2027</title>
+      <author>Texto propio</author>
+      <description>Retail Sees Resilient Consumer in 2027
+
+2026-12-09
+
+Por Texto propio
+
+Retail Sees Resilient Consumer in 2027
+
+morganstanley.com
+
+Key Takeaways
+
+U.S. consumer spending has exceeded expectations in 2026 and could continue to support consumer and retail companies in 2027.
+
+With persistent inflation squeezing purchasing power and raising costs, companies are competing for market share through value, differentiated products and better service.
+
+Consumer companies are expanding their premium offerings as higher-income shoppers remain willing to pay more for products that meet their needs and aspirations.
+
+Consumers are increasingly using agentic AI to discover products and explore options rather than complete purchases.
+
+Home improvement and furnishings retailers are exploring new ways to compete amid continued weakness in the housing market.
+
+Consumer companies are heading into 2027 with a favorable outlook, buoyed by stronger-than-expected consumer spending, even as inflation and geopolitical uncertainty complicate planning.
+
+Resilient household spending was a central theme at the Morgan Stanley Global Consumer &amp; Retail Conference, which drew more than 1,100 investors and corporate leaders.
+
+“CEOs seem surprised by how resilient the customer has been in the face of challenges such as elevated interest rates, high energy costs and geopolitical tension,” said Simeon Gutman, Morgan Stanley Research’s Hardline, Broadline and Food Retail Analyst. “The consumer just keeps coming back.”
+
+U.S. consumer spending is growing at a faster-than expected pace, averaging about 3% through the third quarter of 2026, Morgan Stanley Global Economist Arunima Sinha said at the conference. The two main drivers have been a labor market that has been holding up, with low unemployment and recent increases in payroll income, and more than $60 trillion in net wealth creation from a buoyant stock market and rising home values since 2020.
+
+“The labor market and the wealth factor are likely to continue supporting consumer spending,” Sinha said. “But we still think that sticky inflation is going to eat away at purchasing power. As a result, consumer real spending growth should be either moving slightly slower or sideways next year.”
+
+Inflation and Unexpected Events Are a ‘New Normal’
+
+Conference speakers cited rising costs in transportation, inputs and operations as challenges heading into 2027. Executives also emphasized the need to prepare for economic shocks that can quickly upend their plans.
+
+For instance, at the start of 2026, industry leaders had not anticipated several major developments that affected their businesses, including a war with Iran, the energy shock, a Democratic victory in the U.S. midterm elections and additional tariffs on trading partners. That uncertainty makes it harder for some consumer companies to provide near-term guidance.
+
+“Inflationary pressures, higher costs and exogenous events are now the new normal,” Gutman said. “Against this backdrop, companies are focused on driving growth through market share gains, supported by value, differentiated offerings and execution.”
+
+Premium Products Gain Ground as Spending Power Diverges
+
+Consumer companies are contending with uneven purchasing power. In the U.S., middle-income households have substantially less than they had in the past.
+
+Executives said companies can better connect with different groups of shoppers by tailoring their products, brands and prices. In most segments, companies are increasingly investing in premium products for shoppers who will pay more for higher quality.
+
+In such sectors as travel and leisure, those dynamics are more visible. Airlines are seeing stronger results as they offer more personalized travel experiences. Recent Morgan Stanley consumer surveys have consistently ranked travel third among major U.S. household spending categories, behind staples and housing. Strong household finances, particularly among wealthier consumers, have turned travel from a discr
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>Retail Sees Resilient Consumer in 2027</p><p>2026-12-09</p><p>Por Texto propio</p><p>Retail Sees Resilient Consumer in 2027</p><p>morganstanley.com</p><p>Key Takeaways</p><p>U.S. consumer spending has exceeded expectations in 2026 and could continue to support consumer and retail companies in 2027.</p><p>With persistent inflation squeezing purchasing power and raising costs, companies are competing for market share through value, differentiated products and better service.</p><p>Consumer companies are expanding their premium offerings as higher-income shoppers remain willing to pay more for products that meet their needs and aspirations.</p><p>Consumers are increasingly using agentic AI to discover products and explore options rather than complete purchases.</p><p>Home improvement and furnishings retailers are exploring new ways to compete amid continued weakness in the housing market.</p><p>Consumer companies are heading into 2027 with a favorable outlook, buoyed by stronger-than-expected consumer spending, even as inflation and geopolitical uncertainty complicate planning.</p><p>Resilient household spending was a central theme at the Morgan Stanley Global Consumer &amp; Retail Conference, which drew more than 1,100 investors and corporate leaders.</p><p>“CEOs seem surprised by how resilient the customer has been in the face of challenges such as elevated interest rates, high energy costs and geopolitical tension,” said Simeon Gutman, Morgan Stanley Research’s Hardline, Broadline and Food Retail Analyst. “The consumer just keeps coming back.”</p><p>U.S. consumer spending is growing at a faster-than expected pace, averaging about 3% through the third quarter of 2026, Morgan Stanley Global Economist Arunima Sinha said at the conference. The two main drivers have been a labor market that has been holding up, with low unemployment and recent increases in payroll income, and more than $60 trillion in net wealth creation from a buoyant stock market and rising home values since 2020.</p><p>“The labor market and the wealth factor are likely to continue supporting consumer spending,” Sinha said. “But we still think that sticky inflation is going to eat away at purchasing power. As a result, consumer real spending growth should be either moving slightly slower or sideways next year.”</p><p>Inflation and Unexpected Events Are a ‘New Normal’</p><p>Conference speakers cited rising costs in transportation, inputs and operations as challenges heading into 2027. Executives also emphasized the need to prepare for economic shocks that can quickly upend their plans.</p><p>For instance, at the start of 2026, industry leaders had not anticipated several major developments that affected their businesses, including a war with Iran, the energy shock, a Democratic victory in the U.S. midterm elections and additional tariffs on trading partners. That uncertainty makes it harder for some consumer companies to provide near-term guidance.</p><p>“Inflationary pressures, higher costs and exogenous events are now the new normal,” Gutman said. “Against this backdrop, companies are focused on driving growth through market share gains, supported by value, differentiated offerings and execution.”</p><p>Premium Products Gain Ground as Spending Power Diverges</p><p>Consumer companies are contending with uneven purchasing power. In the U.S., middle-income households have substantially less than they had in the past.</p><p>Executives said companies can better connect with different groups of shoppers by tailoring their products, brands and prices. In most segments, companies are increasingly investing in premium products for shoppers who will pay more for higher quality.</p><p>In such sectors as travel and leisure, those dynamics are more visible. Airlines are seeing stronger results as they offer more personalized travel experiences. Recent Morgan Stanley consumer surveys have consistently ranked travel third among major U.S. household spending categories, behind staples and housing. Strong household finances, particularly among wealthier consumers, have turned travel from a discr</p>]]></content:encoded>
+      <pubDate>Wed, 09 Dec 2026 21:51:55 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-09_Retail_Sees_Resilient_Consumer_in_2027.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-09_Retail_Sees_Resilient_Consumer_in_2027.mp3" length="3923628" type="audio/mpeg"/>
+      <itunes:duration>00:07:23</itunes:duration>
+      <itunes:author>Texto propio</itunes:author>
+      <itunes:summary>Retail Sees Resilient Consumer in 2027
+
+2026-12-09
+
+Por Texto propio
+
+Retail Sees Resilient Consumer in 2027
+
+morganstanley.com
+
+Key Takeaways
+
+U.S. consumer spending has exceeded expectations in 2026 and could continue to support consumer and retail companies in 2027.
+
+With persistent inflation squeezing purchasing power and raising costs, companies are competing for market share through value, differentiated products and better service.
+
+Consumer companies are expanding their premium offerings as higher-income shoppers remain willing to pay more for products that meet their needs and aspirations.
+
+Consumers are increasingly using agentic AI to discover products and explore options rather than complete purchases.
+
+Home improvement and furnishings retailers are exploring new ways to compete amid continued weakness in the housing market.
+
+Consumer companies are heading into 2027 with a favorable outlook, buoyed by stronger-than-expected consumer spending, even as inflation and geopolitical uncertainty complicate planning.
+
+Resilient household spending was a central theme at the Morgan Stanley Global Consumer &amp; Retail Conference, which drew more than 1,100 investors and corporate leaders.
+
+“CEOs seem surprised by how resilient the customer has been in the face of challenges such as elevated interest rates, high energy costs and geopolitical tension,” said Simeon Gutman, Morgan Stanley Research’s Hardline, Broadline and Food Retail Analyst. “The consumer just keeps coming back.”
+
+U.S. consumer spending is growing at a faster-than expected pace, averaging about 3% through the third quarter of 2026, Morgan Stanley Global Economist Arunima Sinha said at the conference. The two main drivers have been a labor market that has been holding up, with low unemployment and recent increases in payroll income, and more than $60 trillion in net wealth creation from a buoyant stock market and rising home values since 2020.
+
+“The labor market and the wealth factor are likely to continue supporting consumer spending,” Sinha said. “But we still think that sticky inflation is going to eat away at purchasing power. As a result, consumer real spending growth should be either moving slightly slower or sideways next year.”
+
+Inflation and Unexpected Events Are a ‘New Normal’
+
+Conference speakers cited rising costs in transportation, inputs and operations as challenges heading into 2027. Executives also emphasized the need to prepare for economic shocks that can quickly upend their plans.
+
+For instance, at the start of 2026, industry leaders had not anticipated several major developments that affected their businesses, including a war with Iran, the energy shock, a Democratic victory in the U.S. midterm elections and additional tariffs on trading partners. That uncertainty makes it harder for some consumer companies to provide near-term guidance.
+
+“Inflationary pressures, higher costs and exogenous events are now the new normal,” Gutman said. “Against this backdrop, companies are focused on driving growth through market share gains, supported by value, differentiated offerings and execution.”
+
+Premium Products Gain Ground as Spending Power Diverges
+
+Consumer companies are contending with uneven purchasing power. In the U.S., middle-income households have substantially less than they had in the past.
+
+Executives said companies can better connect with different groups of shoppers by tailoring their products, brands and prices. In most segments, companies are increasingly investing in premium products for shoppers who will pay more for higher quality.
+
+In such sectors as travel and leisure, those dynamics are more visible. Airlines are seeing stronger results as they offer more personalized travel experiences. Recent Morgan Stanley consumer surveys have consistently ranked travel third among major U.S. household spending categories, behind staples and housing. Strong household finances, particularly among wealthier consumers, have turned travel from a discr
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
 
     <item>
       <title>Google lands MIT as its first on-site quantum computing customer</title>
@@ -7331,148 +7553,6 @@ Many of November&#x27;s job gains came in the education and health services cate
 The ADP report, which is based on payroll data from private firms, comes out ahead of the Labor Department&#x27;s broader employment report surveying the public and private sectors. Economists expect Friday&#x27;s jobs report to show that the US added 88,000 jobs last month.
 
 Claire Boston is a senior reporter for Yahoo Finance covering housing, mortgages, and home insurance.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Amazon, Nvidia, and OpenAI can&#x27;t stay out of each other&#x27;s business: Chart</title>
-      <author>Rani Molla</author>
-      <description>Amazon, Nvidia, and OpenAI can&#x27;t stay out of each other&#x27;s business: Chart
-
-2026-12-02
-
-Por Rani Molla
-
-https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html
-
-Amazon (AMZN) unveiled a new AI model and chip system to power it on Tuesday, the same day Nvidia (NVDA) announced a new family of AI models. Also on Tuesday, Meta (META) began selling its $299 Muse Charm AI gadget, getting to market ahead of OpenAI&#x27;s planned device.
-
-This one day illustrates how suppliers and customers are increasingly becoming competitors.
-
-Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market. For companies spending billions on AI, what they earn back depends on which products customers will still pay a premium for as more places to buy them emerge.
-
-Amazon, for example, is trying to capture more of what businesses spend on AI. Running more of that work on its own chips reduces its dependence on third-party processors from Nvidia.
-
-Selling access to rival models alongside its own gives AWS a way to keep getting paid even when customers switch models, which is why OpenAI aims to release future cybersecurity models on Amazon Bedrock the same day it releases them on its own platform.
-
-SpaceX (SPCX), the company behind Grok, makes money renting computing power to two of its biggest AI rivals. Google (GOOG, GOOGL) agreed to pay $920 million a month, and Anthropic (ANT) expects to pay about $3.1 billion a month once SpaceX delivers all the computing power it agreed to supply. That gives SpaceX a way to cash in on demand for the same models it&#x27;s trying to beat.
-
-The AI boom already had companies bankrolling customers who then bought their products. Now they&#x27;re finding ways to get paid when a rival makes the sale too.
-
-Follow Rani Molla on X at @ranimolla or email her at rani.molla@yahooinc.com.</description>
-      <content:encoded><![CDATA[<p>Amazon, Nvidia, and OpenAI can&#x27;t stay out of each other&#x27;s business: Chart</p><p>2026-12-02</p><p>Por Rani Molla</p><p>https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html</p><p>Amazon (AMZN) unveiled a new AI model and chip system to power it on Tuesday, the same day Nvidia (NVDA) announced a new family of AI models. Also on Tuesday, Meta (META) began selling its $299 Muse Charm AI gadget, getting to market ahead of OpenAI&#x27;s planned device.</p><p>This one day illustrates how suppliers and customers are increasingly becoming competitors.</p><p>Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market. For companies spending billions on AI, what they earn back depends on which products customers will still pay a premium for as more places to buy them emerge.</p><p>Amazon, for example, is trying to capture more of what businesses spend on AI. Running more of that work on its own chips reduces its dependence on third-party processors from Nvidia.</p><p>Selling access to rival models alongside its own gives AWS a way to keep getting paid even when customers switch models, which is why OpenAI aims to release future cybersecurity models on Amazon Bedrock the same day it releases them on its own platform.</p><p>SpaceX (SPCX), the company behind Grok, makes money renting computing power to two of its biggest AI rivals. Google (GOOG, GOOGL) agreed to pay $920 million a month, and Anthropic (ANT) expects to pay about $3.1 billion a month once SpaceX delivers all the computing power it agreed to supply. That gives SpaceX a way to cash in on demand for the same models it&#x27;s trying to beat.</p><p>The AI boom already had companies bankrolling customers who then bought their products. Now they&#x27;re finding ways to get paid when a rival makes the sale too.</p><p>Follow Rani Molla on X at @ranimolla or email her at rani.molla@yahooinc.com.</p>]]></content:encoded>
-      <pubDate>Wed, 02 Dec 2026 23:09:48 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-02_Amazon_Nvidia_and_OpenAI_cant_stay_out_of_each_others_business_Chart.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-02_Amazon_Nvidia_and_OpenAI_cant_stay_out_of_each_others_business_Chart.mp3" length="1135800" type="audio/mpeg"/>
-      <itunes:duration>00:02:03</itunes:duration>
-      <itunes:author>Rani Molla</itunes:author>
-      <itunes:summary>Amazon, Nvidia, and OpenAI can&#x27;t stay out of each other&#x27;s business: Chart
-
-2026-12-02
-
-Por Rani Molla
-
-https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html
-
-Amazon (AMZN) unveiled a new AI model and chip system to power it on Tuesday, the same day Nvidia (NVDA) announced a new family of AI models. Also on Tuesday, Meta (META) began selling its $299 Muse Charm AI gadget, getting to market ahead of OpenAI&#x27;s planned device.
-
-This one day illustrates how suppliers and customers are increasingly becoming competitors.
-
-Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market. For companies spending billions on AI, what they earn back depends on which products customers will still pay a premium for as more places to buy them emerge.
-
-Amazon, for example, is trying to capture more of what businesses spend on AI. Running more of that work on its own chips reduces its dependence on third-party processors from Nvidia.
-
-Selling access to rival models alongside its own gives AWS a way to keep getting paid even when customers switch models, which is why OpenAI aims to release future cybersecurity models on Amazon Bedrock the same day it releases them on its own platform.
-
-SpaceX (SPCX), the company behind Grok, makes money renting computing power to two of its biggest AI rivals. Google (GOOG, GOOGL) agreed to pay $920 million a month, and Anthropic (ANT) expects to pay about $3.1 billion a month once SpaceX delivers all the computing power it agreed to supply. That gives SpaceX a way to cash in on demand for the same models it&#x27;s trying to beat.
-
-The AI boom already had companies bankrolling customers who then bought their products. Now they&#x27;re finding ways to get paid when a rival makes the sale too.
-
-Follow Rani Molla on X at @ranimolla or email her at rani.molla@yahooinc.com.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say</title>
-      <author>Reuters</author>
-      <description>Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say
-
-2026-12-02
-
-Por Reuters
-
-https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html
-
-Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say
-
-Dec 2 (Reuters) - Chinese tech giants Tencent (0700.HK), Alibaba (BABA) and ByteDance are redirecting part of their 2027 budgets for Nvidia (NVDA) chips and computing services to domestic alternatives after new US export restrictions, according to four people familiar with the matter.
-
-US scrutiny of Nvidia&#x27;s business in the world&#x27;s second-largest economy has grown in the wake of reports of CEO Jensen Huang&#x27;s affair with a suspected Chinese spy, and Washington last month tightened restrictions on Chinese companies&#x27; access to cutting-edge Nvidia computing at overseas data centres.
-
-Renting overseas computing capacity, mostly in Southeast Asia, had become a crucial workaround for Chinese AI developers seeking to train cutting-edge models, even as Washington sought to keep the most advanced chips out of mainland China. A black market for smuggling Nvidia semiconductors has also flourished.
-
-While shifting to domestic chips could advance Beijing&#x27;s drive for technological self-sufficiency, industry executives and analysts say relying on Chinese alternatives could slow AI model development and there are no assurances that domestic tech will be able to narrow the gap with Nvidia over time.
-
-Tencent is considering moving as much as half of its budget for renting and buying Nvidia chips and related hardware to domestic suppliers, two sources said. If it loses access to Nvidia chips altogether, most of that spending would shift locally, they added.
-
-The tech giant may direct more spending to Enflame, a chipmaker it backs, they said.
-
-Enflame shares shot 20% higher following publication of this report.
-
-Tencent had originally planned to spend at least 30 billion yuan ($4.2 billion) on Nvidia chips next year, one source said, adding that Huawei is expected to remain Tencent&#x27;s largest domestic chip supplier in 2027, as it was this year.
-
-Tencent did not respond to requests for comment. Nvidia declined to comment. Enflame and Huawei did not respond to requests for comment.
-
-ALIBABA AND BYTEDANCE
-
-Alibaba, whose planned overseas spending on Nvidia chips and related hardware exceeds Tencent&#x27;s, is also redirecting part of its budget to domestic chips, two sources said.
-
-Alibaba plans to increase spending on T-Head, its in-house AI chip unit, they added.
-
-ByteDance is making a similar shift, they said, adding that it plans to spend more on its own AI chips while continuing to buy from long-standing suppliers Huawei and Cambricon.
-
-Alibaba, ByteDance and Cambricon did not respond to requests for comment.</description>
-      <content:encoded><![CDATA[<p>Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say</p><p>2026-12-02</p><p>Por Reuters</p><p>https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html</p><p>Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say</p><p>Dec 2 (Reuters) - Chinese tech giants Tencent (0700.HK), Alibaba (BABA) and ByteDance are redirecting part of their 2027 budgets for Nvidia (NVDA) chips and computing services to domestic alternatives after new US export restrictions, according to four people familiar with the matter.</p><p>US scrutiny of Nvidia&#x27;s business in the world&#x27;s second-largest economy has grown in the wake of reports of CEO Jensen Huang&#x27;s affair with a suspected Chinese spy, and Washington last month tightened restrictions on Chinese companies&#x27; access to cutting-edge Nvidia computing at overseas data centres.</p><p>Renting overseas computing capacity, mostly in Southeast Asia, had become a crucial workaround for Chinese AI developers seeking to train cutting-edge models, even as Washington sought to keep the most advanced chips out of mainland China. A black market for smuggling Nvidia semiconductors has also flourished.</p><p>While shifting to domestic chips could advance Beijing&#x27;s drive for technological self-sufficiency, industry executives and analysts say relying on Chinese alternatives could slow AI model development and there are no assurances that domestic tech will be able to narrow the gap with Nvidia over time.</p><p>Tencent is considering moving as much as half of its budget for renting and buying Nvidia chips and related hardware to domestic suppliers, two sources said. If it loses access to Nvidia chips altogether, most of that spending would shift locally, they added.</p><p>The tech giant may direct more spending to Enflame, a chipmaker it backs, they said.</p><p>Enflame shares shot 20% higher following publication of this report.</p><p>Tencent had originally planned to spend at least 30 billion yuan ($4.2 billion) on Nvidia chips next year, one source said, adding that Huawei is expected to remain Tencent&#x27;s largest domestic chip supplier in 2027, as it was this year.</p><p>Tencent did not respond to requests for comment. Nvidia declined to comment. Enflame and Huawei did not respond to requests for comment.</p><p>ALIBABA AND BYTEDANCE</p><p>Alibaba, whose planned overseas spending on Nvidia chips and related hardware exceeds Tencent&#x27;s, is also redirecting part of its budget to domestic chips, two sources said.</p><p>Alibaba plans to increase spending on T-Head, its in-house AI chip unit, they added.</p><p>ByteDance is making a similar shift, they said, adding that it plans to spend more on its own AI chips while continuing to buy from long-standing suppliers Huawei and Cambricon.</p><p>Alibaba, ByteDance and Cambricon did not respond to requests for comment.</p>]]></content:encoded>
-      <pubDate>Wed, 02 Dec 2026 23:09:17 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-02_Exclusive-Tencent_Alibaba_and_ByteDance_shift_Nvidia_budgets_to_domestic_chips_after_US_curbs_sources_say.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-02_Exclusive-Tencent_Alibaba_and_ByteDance_shift_Nvidia_budgets_to_domestic_chips_after_US_curbs_sources_say.mp3" length="1695527" type="audio/mpeg"/>
-      <itunes:duration>00:03:05</itunes:duration>
-      <itunes:author>Reuters</itunes:author>
-      <itunes:summary>Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say
-
-2026-12-02
-
-Por Reuters
-
-https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html
-
-Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say
-
-Dec 2 (Reuters) - Chinese tech giants Tencent (0700.HK), Alibaba (BABA) and ByteDance are redirecting part of their 2027 budgets for Nvidia (NVDA) chips and computing services to domestic alternatives after new US export restrictions, according to four people familiar with the matter.
-
-US scrutiny of Nvidia&#x27;s business in the world&#x27;s second-largest economy has grown in the wake of reports of CEO Jensen Huang&#x27;s affair with a suspected Chinese spy, and Washington last month tightened restrictions on Chinese companies&#x27; access to cutting-edge Nvidia computing at overseas data centres.
-
-Renting overseas computing capacity, mostly in Southeast Asia, had become a crucial workaround for Chinese AI developers seeking to train cutting-edge models, even as Washington sought to keep the most advanced chips out of mainland China. A black market for smuggling Nvidia semiconductors has also flourished.
-
-While shifting to domestic chips could advance Beijing&#x27;s drive for technological self-sufficiency, industry executives and analysts say relying on Chinese alternatives could slow AI model development and there are no assurances that domestic tech will be able to narrow the gap with Nvidia over time.
-
-Tencent is considering moving as much as half of its budget for renting and buying Nvidia chips and related hardware to domestic suppliers, two sources said. If it loses access to Nvidia chips altogether, most of that spending would shift locally, they added.
-
-The tech giant may direct more spending to Enflame, a chipmaker it backs, they said.
-
-Enflame shares shot 20% higher following publication of this report.
-
-Tencent had originally planned to spend at least 30 billion yuan ($4.2 billion) on Nvidia chips next year, one source said, adding that Huawei is expected to remain Tencent&#x27;s largest domestic chip supplier in 2027, as it was this year.
-
-Tencent did not respond to requests for comment. Nvidia declined to comment. Enflame and Huawei did not respond to requests for comment.
-
-ALIBABA AND BYTEDANCE
-
-Alibaba, whose planned overseas spending on Nvidia chips and related hardware exceeds Tencent&#x27;s, is also redirecting part of its budget to domestic chips, two sources said.
-
-Alibaba plans to increase spending on T-Head, its in-house AI chip unit, they added.
-
-ByteDance is making a similar shift, they said, adding that it plans to spend more on its own AI chips while continuing to buy from long-standing suppliers Huawei and Cambricon.
-
-Alibaba, ByteDance and Cambricon did not respond to requests for comment.</itunes:summary>
     </item>
   </channel>
 </rss>
