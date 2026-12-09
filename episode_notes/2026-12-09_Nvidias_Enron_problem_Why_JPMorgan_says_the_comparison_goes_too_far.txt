@@ -1,0 +1,39 @@
+Nvidia's Enron problem: Why JPMorgan says the comparison goes too far
+
+2026-12-09
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/stocks/article/nvidias-enron-problem-why-jpmorgan-says-the-comparison-goes-too-far-101624681.html
+
+Many in the market are comparing the Nvidia (NVDA) financial debacle to the infamous Enron scandal. Slow down.
+
+The comparisons are getting louder as Nvidia faces scrutiny over related-party transactions, disclosure failures, a delayed 10-Q and a shareholder lawsuit involving CEO Jensen Huang's relationship with a former Megaspeed executive.
+
+But JPMorgan analyst Erica Spear says investors are getting ahead of the facts.
+
+"We understand why the comparison comes up, though it goes further than the facts available today, in our view," Spear said in a new note on Wednesday.
+
+Enron was an accounting disaster built on deception. The energy giant used complicated related-party structures and off-balance-sheet entities to inflate earnings and hide debt. The scheme unraveled in 2001, ending in bankruptcy and one of the biggest corporate scandals in American history.
+
+Nvidia stock fell more than 1% before the bell on Wednesday.
+
+Nvidia's situation, based on what's known today, is different.
+
+The company disclosed that failures to report executive relationships and escalate complaints left its finance team without information needed to assess potential related-party disclosures. But Nvidia says those weaknesses "did not cause misstatements in previously issued financials."
+
+That is not the same thing as Enron using related-party structures to inflate earnings and conceal debt.
+
+It certainly doesn't mean Nvidia gets a free pass, however.
+
+A proposed shareholder class action alleges Nvidia and Huang misled investors about his ties to a former Megaspeed executive and the company's dealings with Megaspeed. The litigation could reveal what management and the board knew — and when they knew it.
+
+Spear says the governance and disclosure failures warrant a wider credit spread on Nvidia's debt. "We would become materially more concerned about the underlying credit if the review uncovered problems with revenue recognition or cash collection," Spear added.
+
+Nvidia has serious governance questions to answer. But until evidence emerges of accounting problems, inflated revenue or concealed debt, calling it the next Enron is jumping several chapters ahead.
+
+There is one fact we can't ignore in this comparison, though, as Spear points out.
+
+"Coincidentally, Nvidia replaced Enron in the S&P 500 25 years ago on November 29, 2001, just days before Enron filed for bankruptcy on December 2," Spear adds.
+
+Brian Sozzi is Yahoo Finance's Executive Editor, host of the Sozzi Unleashed morning show, the 'Power Players With Brian Sozzi' podcast and a member of Yahoo Finance's editorial leadership team.
