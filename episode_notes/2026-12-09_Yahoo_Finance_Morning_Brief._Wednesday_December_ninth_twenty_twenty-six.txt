@@ -1,0 +1,77 @@
+Yahoo Finance Morning Brief. Wednesday, December ninth, twenty twenty-six.
+
+2026-12-09
+
+Por Texto propio
+
+Yahoo Finance Morning Brief. Wednesday, December ninth, twenty twenty-six.
+
+Article one.
+
+Nvidia's Megaspeed problem is exactly what Wall Street dislikes most.
+
+Nvidia now has espionage-thriller levels of risk, which is exactly what Wall Street hates most.
+
+The only thing worse for a company than a damaging news report is a steady drip of damaging news reports. A scandal is obviously bad for a company, but you can move on from a scandal. That is much harder to do when everyone is asking themselves when the next shoe is about to drop.
+
+To put a finer point on it, Wall Street often dreads dark clouds more than rain.
+
+On Tuesday, the latest revelations about Nvidia client Megaspeed came to light through an unsealed indictment, which alleges that an executive working on behalf of the company illegally diverted Nvidia's powerful A I chips to China. The charging documents were the first time that Megaspeed was singled out by federal prosecutors. It also added to Nvidia C E O Jensen Huang's public troubles about his dealings with that company and with an executive suspected of being a Chinese spy.
+
+The indictment landed on the same day that the New York Times reported other members of Megaspeed's staff communicated with Chinese intelligence. It was previously reported that Alice Huang, the person who had an affair with the Nvidia C E O, was in contact with the Ministry of State Security.
+
+But that's not all. Citing U S officials with direct knowledge of American intelligence, the report adds that Chinese intelligence had a broader level of engagement at Megaspeed with multiple other executives. This calls into question whether Megaspeed was simply a front company for Beijing to obtain cutting-edge A I chips, which the U S government and intelligence community are investigating.
+
+What started as an affair is now unfolding into a spy mystery. Huang's lack of candor and breach of trust are things that Wall Street appeared to get over briefly. But an expanding espionage thriller is something entirely different.
+
+As Nvidia bull Dan Ives wrote to clients: The stock is essentially in the penalty box till this situation clears up and there is more clarity on the complex spider web of the Blackwell, Megaspeed, Jensen, and Alice Huang saga.
+
+This is a problem for investors, as by definition, the standard for moving on from espionage thriller risk is outrageously high. That leaves the open-ended questions and investigations hanging over the company until it eventually gathers enough answers, or simply profits, to convince investors that the risk is gone.
+
+Article two.
+
+Anthropic bans using Claude to crack crypto as Microsoft calls for Congress to quickly regulate A I.
+
+Though next year's Congress, bipartisanly united against data centers, may succeed in regulating A I, we're still firmly in the self-regulation paradigm.
+
+But while we read the Wall Street Journal's very troubling report that Open A I ignored red flags ahead of a school shooting, Anthropic announced that it banned using A I to crack widely-used cryptography.
+
+With massive math breakthroughs, basic tenets of modern computing like encryption are now being questioned as safe, which sent bitcoin into a tailspin over the past few weeks.
+
+Crypto stocks reacted positively to the news, showing that investors and companies are in fact taking the threats from the misuse of Claude's massive capabilities very seriously.
+
+But viewed another way, these stocks, and bitcoin's sell-off pause, seemed to be existing simply at the pleasure, and mercy, of Dario Amodei and Anthropic.
+
+Which makes it not unsurprising that Microsoft joined Anthropic and Open A I in calling for governmental limits on A I, urging lawmakers to make it possible for regulators to block dangerous A I models.
+
+Microsoft president Brad Smith wrote that safety can't wait in a proposal, urging Congress to get something on the books in the first half of next year that included bans on encryption cracking and know-your-customer rules we often see in the financial services industry to combat money laundering.
+
+Article three.
+
+Even rich people are thinking twice about buying a house right now.
+
+The only good thing one could say about the housing market recently has been that the high-end market has been mostly chugging along.
+
+High interest rates hurt, but if you have deep pockets, you can probably just eat them if you really want to move. And homebuilders are building plenty of new high-end houses.
+
+But homebuilder Toll Brothers said that demand for high-end properties took a turn for the worse this fall, as the seven percent mortgages and dramatic stock market have made the top part of the K-shaped economy blink.
+
+With a chaotic stock market that saw a double-digit pullback, the uncertainty is giving people pause.
+
+What's especially interesting here is that new home sales have a lot going for them that the rest of the market doesn't. There isn't an incumbent homeowner getting in the way of transactions by clinging to a three percent mortgage, which keeps inventory low and prices high. Homebuilders have offered price cuts. And the stock market is still high enough that an investment in the S and P five hundred made before the end of April is likely still profitable.
+
+On the other hand, a bruised stock market and mortgage rates that won't budge make for easy math. With a simple sum that says: wait.
+
+Article four.
+
+As A I pushes the cost of game making toward zero, we expect a Cambrian explosion of games, much as short-form video did to traditional media, analysts wrote.
+
+Roblox stock jumped six percent on Tuesday as the company launched its A I powered tool, Build, that allows users to design games on mobile devices. It's a version of vibe coding. With a simple prompt, like make a cozy farming game, the tool will spin up a game that people can edit and share.
+
+The Bank of America analysts lifted their rating of the video game maker's stock to Buy from Neutral and nearly doubled their price target to eighty dollars from forty-eight dollars. Over eighty percent of Roblox's top one hundred games already use A I tools, according to the note. And the analysts describe Roblox as the only integrated platform that offers a one-stop shop for gaming: engine, hosting, safety, discovery, a social graph of millions of daily users, and payouts.
+
+But as with other forms of media where creatives are increasingly reliant on A I tools, the speed and volume of production don't always translate to quality. A I slop is now a pejorative term. It describes not just an aesthetic but the encroachment of A I tools into artistic endeavors in the worst way possible.
+
+If Roblox depends on the engagement of users and their eager spending, more A I crafted games won't necessarily translate to boosted revenue or satisfaction. As with Meta and Open A I's early efforts with user-generated A I content, a flood of low-quality or off-putting content could actually hurt the brand.
+
+End of the Morning Brief.

@@ -1,0 +1,37 @@
+One of Micron's biggest bulls just slashed his price target by 33%. Wall Street is losing faith in the AI chip star
+
+2026-12-09
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/stocks/article/one-of-microns-biggest-bulls-just-slashed-his-price-target-by-33-wall-street-is-losing-faith-in-the-ai-chip-star-110329281.html
+
+One of Micron's biggest bulls just slashed his price target by 33%. Wall Street is losing faith in the AI chip star
+
+Micron (MU) was supposed to be one of the biggest winners of the AI gold rush. Now some of Wall Street's biggest cheerleaders are starting to look for the exits.
+
+And it's only Tuesday.
+
+Stifel analyst Brian Chin slashed his Micron price target to $1,000 from $1,500 today — a 33% haircut. That's a striking reversal from an analyst who had been among the stock's most aggressive bulls, raising his target to $1,500 in June.
+
+Chin isn't throwing in the towel entirely. He maintained his Buy rating on the stock. But his new call comes as Micron faces a growing list of questions about whether the extraordinary memory chip boom can keep delivering.
+
+The warning signs are getting harder to ignore.
+
+Chin says NAND spot prices have come under increasing pressure over the past month, raising the prospect that contract prices could "roll over." He's also seeing softer memory demand from mobile customers and Chinese cloud service providers.
+
+That matters because weaker demand could force Micron to redirect supply and put additional pressure on NAND pricing.
+
+Meanwhile, Bernstein analyst Mark Li delivered an even harsher message Monday.
+
+He cut his target 41%, from $1,300 to $760, and downgraded Micron from Outperform to Market Perform.
+
+Li warned that conventional DRAM — a major part of Micron's business — could become a disadvantage as pricing and volumes weaken relative to high-bandwidth memory. He also pointed to Chinese cloud providers cutting orders.
+
+To be sure, Micron's AI opportunity is real, but investors are paying for a future that assumes tight supply, strong pricing and relentless data-center spending. Any crack in that story can hit the stock hard — and we have seen cracks emerge in the AI thesis.
+
+"Sentiment on rate of AI server growth and datacenter buildout in 2028 has worsened," Chin acknowledged.
+
+Two major Wall Street price target cuts in two days tell you something: Wall Street is no longer willing to give Micron the benefit of every doubt.
+
+Brian Sozzi is Yahoo Finance's Executive Editor, host of the Sozzi Unleashed morning show, the 'Power Players With Brian Sozzi' podcast and a member of Yahoo Finance's editorial leadership team.

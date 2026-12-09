@@ -1,0 +1,31 @@
+Justice Department indicts Chinese executive in Nvidia chip smuggling case
+
+2026-12-09
+
+Por Daniel Howley
+
+https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html
+
+The Department of Justice on Tuesday unsealed a superseding indictment in its chip smuggling investigation, charging Shuwei "Sam" Shao with working alongside Super Micro co-founder Yih-Shyan "Wally" Liaw, and Super Micro (SMCI) employee Ruei-Tsang "Steven" Chang to divert billions of dollars of Nvidia (NVDA) processors to China.
+
+According to the indictment, Shao worked with a Chinese electronics company affiliated with Megaspeed and the Chinese military.
+
+Nvidia has been subpoenaed as a witness in the chip smuggling investigation.
+
+In a statement the company said, "We are cooperating with the U.S. government and law enforcement to aid its work on this matter."
+
+The Tuesday filing follows a March 2026 indictment charging Liaw, Chang, and Ting-Wei "Willy" Sun with "conspiring to divert approximately $2.5 billion worth of … servers integrating Nvidia GPUs to China without a license to do so." Sun has since pleaded guilty to violating export control laws.
+
+Authorities allege that Liaw asked Sun if Megaspeed worked with Super Micro. When Sun told Liaw that Megaspeed couldn't pass the Super Micro's internal compliance checks, Liaw told Sun to use a separate Japanese company to place orders for more than 1,000 servers with Nvidia chips.
+
+Nvidia stock fell 1% before the bell on Wednesday.
+
+"This case demonstrates the lengths to which the Chinese government will go in its pursuit of cutting-edge American technology to develop weapons systems, advance its military, and undermine our economic and national security," Assistant Director Roman Rozhavsky of the FBI's Counterintelligence and Espionage Division said in a statement.
+
+"As highlighted in the superseding indictment, Megaspeed could not pass Supermicro's compliance process," Super Micro said in a statement.
+
+"Megaspeed was, in fact, blocked by Supermicro in February 2025 and was never a customer or end user of Supermicro equipment. The new filing also further details the extraordinary lengths the defendants went to in order to orchestrate their elaborate scheme to subvert our compliance process. We have supported, and will continue to fully support, the U.S. Government's investigations into this matter and are fully committed to protecting U.S. national security."
+
+Megaspeed is at the center of a firestorm that has led to intense scrutiny of Nvidia due to CEO Jensen Huang's affair with former Megaspeed executive Alice Huang, a suspected Chinese spy.
+
+Revelations about Jensen Huang's affair led to further reporting about relationships with Nvidia employees. The CEO subsequently resigned from Nvidia on Nov. 11, but was reinstated by the company's board, despite initial assurances that it had no interest in doing so, under pressure from President Trump and Vice President JD Vance.

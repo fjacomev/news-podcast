@@ -1,0 +1,19 @@
+Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember
+
+2026-12-09
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/meta-takes-on-openai-and-anthropic-with-a-smarter-cheaper-muse-ember-170710701.html
+
+Meta (META) released a more capable version of its smallest AI model on Tuesday and cut the price by 30%, stepping up competition with OpenAI and Anthropic (ANT) for developers building AI agents.
+
+Muse Ember 1.1 comes about a month after Meta introduced the original Ember as a low-cost rival to Anthropic's Claude Haiku and OpenAI's GPT-6 Luna. The new model scored 41 on the Artificial Analysis Intelligence Index, up from 36 for the original and ahead of Haiku's 37 and Luna's 28, according to figures published by Meta. On the same tests, Meta estimated the cost per task fell from about $0.14 to $0.08.
+
+The model is available in Muse Code, Meta's coding agent, through Meta's developer API, and on platforms including Google Cloud and OpenCode. It's free through Dec. 15. After that, Meta will charge $0.07 per million input tokens and $0.35 per million output tokens. It's also dropping the surcharge for long prompts.
+
+The cost of using AI is falling as models get better. Anthropic said its Claude Opus 5.5 cut customers' cost per task by about 40% compared with its predecessor. That's part of why analyst Dan Ives is bullish on Anthropic. He argues that as AI gets cheaper, customers will use it enough to more than offset the lower cost per task, spending more overall.
+
+Meta is also giving consumers more ways to reach its Muse AI agent. Last week, it began selling the $299 Muse Charm, a pocket-sized device that can order lunch or book a haircut. Meta is also considering a wider lineup of gadgets built around Muse, including a smartwatch and a smartphone-like device.
+
+Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.
