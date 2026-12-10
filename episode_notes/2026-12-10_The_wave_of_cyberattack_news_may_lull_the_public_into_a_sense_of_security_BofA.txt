@@ -1,0 +1,33 @@
+The wave of cyberattack news may lull the public into a sense of security: BofA
+
+2026-12-10
+
+Por Hamza Shaban
+
+https://finance.yahoo.com/technology/article/the-wave-of-cyberattack-news-may-lull-the-public-into-a-sense-of-security-bofa-110000309.html
+
+The recent wave of cyber outages, coupled with AI-enabled bad actors and future threats posed by quantum computing, has suddenly thrust cybersecurity into the center of financial news conversations.
+
+A recent warning from the federal government about hardening IT systems for a new, near-future security paradigm also sent executive teams and investors scrambling. Cybersecurity budgets were suddenly prioritized. And analysts pushed cyber names whose businesses are protecting us from hacks.
+
+But the newfound anxiety and seemingly endless headlines of cyber incidents have also inspired a counterintuitive take on Wall Street. What if the nonstop news of technical hiccups and hacks is numbing us to cyber threats? What if, like data breaches in the 2010s, investors and broader society accept these disruptions as the cost of living in the modern world?
+
+That's the question posed by Bank of America analysts, who wrote in a note published earlier this week, "We would argue public tolerance for cyber incidents has likely changed over the last couple of months."
+
+The analysts began by summarizing recent events around JPMorgan Chase (JPM). A seller on dark web forums began peddling what they claimed was a JPMorgan database that included nearly 40 million customer profiles. JPMorgan responded on X, saying that it found no evidence that the breach was true. But last month, a JPMorgan vendor was targeted in a cyberattack. And prior to that, a software bug led to an outage.
+
+Still, if no easily understandable, immediate damage occurs, the collective response can easily be "Who cares?"
+
+"If incidents like these remain manageable for the system and the banking industry, with no client funds misappropriated and limited financial impact, it could reset what investors accept as a cost of doing business," the BofA analysts wrote.
+
+If that reset happens, the obvious caveat is that it presents a massive risk.
+
+Suppose, for instance, that instead of a banking app being down for a few hours, there's a prolonged services disruption, shaking confidence in the system.
+
+After all, one key factor that separates the biggest banks and tech platforms from everyone else operating on the internet is customer trust. This trust is a significant competitive advantage, especially as cyber outages become more frequent. And that trust serves as the basis of the public tolerating such disruptions in the first place.
+
+As the analysts noted, bankers know this better than anyone, musing how KeyCorp CEO Chris Gorman said the company's security team gets an "unlimited budget" and then "exceeds it" as new threats require constant new upgrades.
+
+Customers and investors, it seems, are willing to let these brief outages slide, at least for the time being. But that tolerance will surely be tested if and when the incidents get worse.
+
+Follow Hamza Shaban on X @hshaban.

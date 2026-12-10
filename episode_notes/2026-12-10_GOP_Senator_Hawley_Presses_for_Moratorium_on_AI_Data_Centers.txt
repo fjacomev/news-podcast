@@ -1,0 +1,27 @@
+GOP Senator Hawley Presses for Moratorium on AI Data Centers
+
+2026-12-10
+
+Por Emily Birnbaum
+
+https://finance.yahoo.com/technology/ai/articles/gop-senator-hawley-presses-moratorium-183022517.html
+
+(Bloomberg) -- Republican Senator Josh Hawley, widely considered a likely 2028 presidential candidate, introduced legislation Wednesday to impose a one-year moratorium on AI data center development.
+
+Most Read from Bloomberg
+
+The bill, which is unlikely to pass this year, signals what to expect in the coming months from the increasingly important debate around data center construction in the US. Hawley has positioned himself as a populist Republican antagonistic to the biggest tech companies.
+
+"We have seen a massive buildout of AI data centers in communities across the nation. Yet American families bear the burden of high utility bills," the Missouri senator said in a statement. "We need a federal AI data center moratorium until Congress passes a bill of rights giving taxpayers guarantees of no rate increases."
+
+The bill would allow AI data centers to be constructed as long as the developers agree to five conditions, including ensuring data centers pay for their own electricity and water, compensate landowners, receive input from the community, publicly disclose any tax incentives the project received and have not made use of non-disclosure agreements.
+
+Congressional candidates on both sides of the aisle successfully campaigned against data center construction, highlighting voters' hostility toward the energy-hungry complexes. Chevron Corp. Chief Executive Officer Mike Wirth this week said Democrats' midterm election victories will likely slow data center construction across the US.
+
+Across the US, at least 106 data centers — representing about $198 billion in planned investments — have been blocked or delayed amid community opposition during the first half of 2026, according to Data Center Watch, a monitor run by AI intelligence firm 10a Labs.
+
+Senate Democrats earlier this year blocked a bill from Ohio Republican Senator Jon Husted to ensure data centers pay for their own energy costs, arguing the bill was "toothless" and pledging to pass legislation that is tougher on data centers when they take both chambers next year.
+
+Most Read from Bloomberg Businessweek
+
+2026 Bloomberg L.P.

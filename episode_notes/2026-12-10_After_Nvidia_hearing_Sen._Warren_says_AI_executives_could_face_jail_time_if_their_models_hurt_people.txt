@@ -1,0 +1,27 @@
+After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people
+
+2026-12-10
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html
+
+After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people
+
+Sen. Elizabeth Warren (D-Mass.) plans to call for possible jail time for executives who release dangerous AI models that end up hurting people, according to prepared remarks for a speech Wednesday at the Council on Foreign Relations.
+
+"We cannot accept the excuse that AI models did something unexpected," Warren says in the prepared remarks. "It's simple: the executives who set loose AI that puts people at risk should face serious consequences, even jail time, if someone gets hurt."
+
+Warren's remarks come less than a week after Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee about how restricted US AI chips ended up in China. Warren points to the hearing as evidence that tech companies can't police themselves.
+
+The scrutiny of Nvidia comes as House and Senate negotiators consider tighter restrictions on US chip sales to China in competing drafts of the annual defense bill. Warren is expected to chair the Banking Committee when Democrats take control of both chambers in January, giving her more power to call tech executives to testify and push for tougher AI rules.
+
+US data center construction spending reached an annualized pace of $105 billion in October, according to Census Bureau data. The midterms, in which voters favored restrictions in 46 of 47 local ballot measures, put new pressure on the data center build-out. Democrats, who won both chambers of Congress, are planning legislation to shield households from higher electricity bills tied to data centers.
+
+Warren, who called for a pause on such AI development in September, says she's updating a bill she introduced with the late Republican Sen. Lindsey Graham to create a federal Big Tech regulator. She wants mandatory safety standards for the most advanced models, the power to block models that fail to meet those standards, and government inspectors inside the companies that build them.
+
+Warren's speech comes a week after Sen. Bernie Sanders (I-Vt.) called AI a "national emergency" on the Senate floor. Sanders warned that AI could cost millions of jobs and disrupt critical infrastructure. He said he'd work with lawmakers to pause advanced AI development and ban artificial superintelligence, or AI that outperforms humans across a broad range of tasks.
+
+The push for limits is also coming from inside the industry. The CEOs of Anthropic and OpenAI, two companies building some of the most advanced AI models, have called for limits on how those systems are developed.
+
+"We don't accept self-certification of the safety of ground beef from meat-packing plants," Warren says. "Why would we apply a lesser standard to advanced artificial intelligence?"

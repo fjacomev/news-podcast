@@ -1,0 +1,35 @@
+How Nvidia's chips move across the world
+
+2026-12-10
+
+Por Daniel Howley
+
+https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html
+
+Nvidia (NVDA) is one of the most important chip companies in the world, but unlike, say, Intel (INTC), it doesn't build its own processors.
+
+Instead, Nvidia is what's known as a fabless chipmaker, meaning it designs processors, such as its Blackwell GPU, and shares those designs with its fabrication partner, TSMC, which manufactures them on Nvidia's behalf.
+
+At the most basic level, finished chips are shipped to partners such as Foxconn, HPE, Dell, and Wistron, which place the processors into compute trays, the individual blades that slide into server racks.
+
+Those compute trays are then shipped to server builders, who assemble them into large server cabinets that operate as massive computers. Servers are then transported to data center sites where they are connected to power and cooling systems and begin processing tokens.
+
+None of that takes into account the companies that supply the silicon for the chip wafers, the substrates the chips sit on, the advanced packaging that allows chips to connect to compute trays, or the high-bandwidth memory the processors need to handle massive AI models.
+
+It's all a part of a complex supply chain that crosses international borders multiple times. And it's that supply chain that members of Congress and investigators are poring over to determine how billions of dollars' worth of Nvidia processors ended up in China.
+
+Megaspeed, a Singapore-based cloud services provider, and Super Micro (SMCI) are at the center of the scandal.
+
+On Tuesday, the Justice Department unsealed an indictment charging Shuwei "Sam" Shao with working alongside Supermicro co-founder Yih-Shyan "Wally" Liaw and former Supermicro employee Ruei-Tsang "Steven" Chang to divert billions of dollars' worth of Nvidia processors to China via Supermicro servers.
+
+Nvidia stock was up 0.1% during premarket trading on Thursday.
+
+Adding to the drama, Nvidia CEO Jensen Huang had an affair with former Megaspeed executive Alice Huang, leading to revelations about his relationships with Nvidia employees and his resignation as chief executive. The company's board brought Jensen Huang back at the urging of President Trump and Vice President JD Vance.
+
+Last week, Jensen Huang faced a barrage of questions in a closed-door hearing before the chairs and ranking members of the House Select Committee on China and the House Foreign Affairs Committee, and during a public hearing before the Senate Banking Committee.
+
+Nvidia chief counsel Tim Teter also testified before the House Select Committee on China and the House Foreign Affairs Committee.
+
+On Thursday, Jensen Huang is scheduled to appear before a closed-door hearing of the House Intelligence Committee.
+
+Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.

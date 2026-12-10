@@ -1,0 +1,37 @@
+Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1
+
+2026-12-10
+
+Por Daniel Howley
+
+https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html
+
+Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1
+
+Nvidia (NVDA) filed its delayed third quarter 10-Q report with the Securities and Exchange Commission on Wednesday, days after missing its Friday deadline.
+
+According to the report, the company faces "multiple securities class action and shareholder derivative lawsuits" related to CEO Jensen Huang and his relationship with former Megaspeed executive and suspected Chinese spy Alice Huang.
+
+The company also laid out new risk factors including losing Jensen Huang as CEO.
+
+In a separate 8-K filing, Nvidia said Jensen Huang gave up all unvested equity awards worth $189 million when he resigned, and will now earn a base salary of $1, after deductions for employee benefit contributions.
+
+He also will not participate in the company's cash incentive plan or receive equity awards during fiscal 2028.
+
+Nvidia initially failed to file the paperwork on time due to the board's ongoing investigations into the CEO's affair with Alice Huang and Nvidia employees, as well as former executive vice president Ajay Puri's relationship with a former sales lead at Super Micro (SMCI).
+
+Nvidia said it found material weakness in its internal control over financial reporting (ICFR), specifically that "senior management failed to set an appropriate tone at the top," and that senior management "failed to report their relationships as required by Nvidia's Code of Conduct and Conflict of Interest Policy."
+
+Nvidia stock was flat in premarket trading on Thursday.
+
+The company revealed its Q3 results on Nov. 17, just days after Jensen Huang resigned as CEO following revelations about his affairs.
+
+The board subsequently appointed CFO Colette Kress as interim CEO before reinstating Jensen Huang on Nov. 23 under pressure from President Trump and Vice President JD Vance.
+
+The chief executive faced fierce questioning last week during both a closed-door hearing before the chairs and ranking members of the House Select Committee on China and the House Foreign Affairs Committee and during a public hearing before the Senate Banking Committee.
+
+Senators lambasted the CEO for failing to answer questions about how Nvidia chips ended up in China and the company's organizational structure.
+
+Jensen Huang is scheduled to testify before a separate closed-door hearing of the House Intelligence Committee Thursday.
+
+Separately, on Tuesday, the Justice Department unsealed an indictment charging Chinese electronics company executive Shuwei "Sam" Shao with conspiring with Super Micro co-founder Yih-Shyan "Wally" Liaw, and former Super Micro employee Ruei-Tsang "Steven" Chang to smuggle billions of dollars of Nvidia processors to China on behalf of Megaspeed and other customers in China.
