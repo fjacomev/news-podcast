@@ -1,0 +1,79 @@
+Yahoo Finance Morning Brief. Friday, December eleventh, twenty twenty-six.
+
+2026-12-11
+
+Por Texto propio
+
+Yahoo Finance Morning Brief. Friday, December eleventh, twenty twenty-six.
+
+Article one.
+
+Fed rate hike lands at the worst possible moment for the anxious A I trade.
+
+By one yardstick of corporate earnings, a key component of A I demand is going strong. Broadcom, the week's big A I quarterly result, reported revenue that nearly doubled since last year, showing how despite the renewed fears around A I doomerism, circular financing, and regulatory threats, companies are eager to buy into A I infrastructure.
+
+That's the good news. But it was a small umbrella in the market's big storm.
+
+Recent and forecast sales for semiconductors, while important, are far from the only factor investors are digesting. A I stocks including Nebius and CoreWeave plunged into the red Thursday after Nscale, the Nvidia-backed data center builder, paused construction at a West Virginia site that would supply computing power to Anthropic.
+
+For some neocloud providers, cash is getting harder to come by.
+
+That makes the Federal Reserve's decision to raise interest rates even more significant. Investors have renewed skepticism over the piles of debt financing the nation's data center build-out. It's a tough time for the A I trade, and the central bank has made borrowing more expensive.
+
+The one-two punch of growing A I anxiety and coming rate hikes has sent the broader market spiraling, with the major indexes each falling around three percent.
+
+Nvidia's ongoing scandal isn't helping.
+
+Article two.
+
+Nvidia announced more chip controls ahead of classified congressional hearing.
+
+Nvidia C E O Jensen Huang climbed Capitol Hill once again on Thursday for a closed-door meeting with the House Intelligence Committee.
+
+Closed-door, but also classified.
+
+This means that Huang's third barbecuing by lawmakers won't give us any more than drifting scents and vibes, since we don't have security clearance. To be clear, Huang doesn't either anymore.
+
+Since the last appearances, more information has come to light, handing lawmakers plenty of material to help pry answers out of the very forgetful executive who said I do not recall one hundred thirty-eight times and I don't know one hundred twenty-two times in the last one.
+
+And Nvidia's recent quarterly filing underscored fresh risk factors like losing Huang, government investigations, shareholder lawsuits, and more.
+
+We did, however, get Huang's opening statement, which announced new export controls to combat Chinese chip smuggling, which he recently admitted exists, as well as generally higher security and tracking of where chips go.
+
+The obvious question is whether all this proactive, sort of, given the Megaspeed situation, self-regulation will be enough for Congress.
+
+Article three.
+
+The C P I report just showed how critical the Iran war is to inflation.
+
+Falling energy prices were the primary driver of improved inflation figures published on Thursday, highlighting just how significant energy is to inflation, and how much the Iran war has influenced consumer prices.
+
+Even as overall pricing pressures remain stubborn, and well above the Federal Reserve's target, the cooling provided some promise of relief.
+
+And a reminder of how the inflation struggle might ease if the war with Iran gets resolved.
+
+The Consumer Price Index, or C P I, fell zero point one percent in November, marking a welcome cooling from October's zero point four percent rise. Gasoline prices dropped eight point six percent, fueling the monthly decline, and even in December, with a war outstanding, the trajectory is in the right direction.
+
+I N G chief international economist James Knightley wrote in a note on Thursday that the December C P I report should also see significant declines in the energy components given the drop in diesel and gasoline retail prices. This should also start to show up in lower freight rates and potentially some airline fares. Consequently, we look for another month-over-month drop in headline prices next month.
+
+Falling energy prices helped to offset the growth in other areas, including food and shelter. The Middle East conflict at the moment does not show signs of an imminent peace deal. But the market is anticipating a growing oil supply next year.
+
+After gas prices spent time over four dollars per gallon in October, prices at the pump averaged three dollars and eighty-two cents per gallon in November, according to Triple A.
+
+The power of energy prices to pull inflation down has its limits, however.
+
+Article four.
+
+Zohran versus Amazon could have big implications.
+
+A few days after New York City Mayor Zohran Mamdani proposed a tax hike on individuals earning over one million dollars and the corporate tax rate, starting with a two-percentage-point increase, Mamdani came to an agreement with City Council targeting Amazon's third-party delivery partners.
+
+The Delivery Protection Act, likely to pass, essentially creates new rules around how Amazon works with third-party delivery services, which the city says has been a very chaotic and unregulated industry, controlled by Amazon alone.
+
+That control, they say, has made streets chaotic and hurt workers. Should this pass, some of this control goes to the city, which would issue licenses to the third-party last-mile delivery providers and ensure compliance with laws.
+
+Amazon, naturally, has lobbied hard against this regulation and says it'll increase costs for customers.
+
+According to the Wall Street Journal, Amazon is worried that this bill may create copycat legislation in other markets, changing its delivery business, and that Chicago is considering something similar.
+
+End of the Morning Brief.

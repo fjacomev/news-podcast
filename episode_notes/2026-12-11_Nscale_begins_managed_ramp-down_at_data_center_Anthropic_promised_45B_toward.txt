@@ -1,0 +1,23 @@
+Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward
+
+2026-12-11
+
+Por Paige Oamek
+
+https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html
+
+Nscale has hit pause on its flagship West Virginia data center site, putting Anthropic's (ANT) $45 billion commitment to the company in question.
+
+On Thursday, the London-based company that builds and rents out computing power for artificial intelligence said it has a "managed ramp-down" of the Monarch Compute Campus. The snag shows just how thin finances have become in the world of AI build-out.
+
+Nscale is a neocloud company that leases AI-ready server capacity, often equipped with Nvidia (NVDA) chips, to large developers. CoreWeave (CRWV) and Nebius (NBIS) are the best-known members of that group.
+
+The facility is meant to serve Anthropic, which has committed to pay around $45 billion across six years for the site, a large part of Nscale's future revenue. But Anthropic is free to cancel if the compute capacity doesn't arrive on schedule.
+
+Nscale is hunting for more financing. It has been negotiating with Nvidia to back a bridge loan with credit guarantees, but those talks have run long and remain unresolved, according to Bloomberg.
+
+The barely two-year-old company has amassed roughly $103 billion of contracted future revenue. But as of August, according to an S-1 filing, only $2.6 billion of that was active.
+
+Nscale seems to be struggling. On Wednesday, Nscale and software startup Anyscale said they had dropped a planned $1.65 billion acquisition, opting instead to partner. That same day, Nvidia disclosed in a regulatory filing that some neocloud customers are struggling with delayed financing and late construction.
+
+In morning trading, fellow neoclouds CoreWeave (CRWV) fell 5% and Nebius (NBIS) dropped 6.5%. Nvidia was down 4%, while Anthropic continued to climb.

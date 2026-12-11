@@ -1,0 +1,41 @@
+AI stocks are getting hammered. Data center delays and power grid fears are why
+
+2026-12-11
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html
+
+The AI trade was supposed to be unstoppable. Build more data centers. Buy more Nvidia chips. Spend billions. Repeat.
+
+So much for that!
+
+Now some of those plans have hit a wall, and AI stocks and the broader market are getting hammered.
+
+A massive data center project tied to Anthropic (ANT) is on hold. Another developer has paused a 300-megawatt Texas project. Texas regulators have disqualified 18 proposed data centers from moving forward in the state's grid-connection process.
+
+Shares of once-hot AI trades such as Dell (DELL), AMD (AMD) and CoreWeave (CRWV) remain under major pressure this week.
+
+David Sacks, the venture capitalist and former Trump administration crypto czar, put it bluntly in an X post on Friday: "If compute is a national security issue and the goal is to beat China, why are most Democrats and some Republicans trying to impose a moratorium on the build-out of data centres in the U.S.?"
+
+Elon Musk's response? "Seriously."
+
+Here's a brief look at the rolling thunder of bad news on the AI front that began midweek.
+
+Nscale's Anthropic data center hits pause
+
+Nscale is temporarily halting work on its massive 8-gigawatt Monarch Compute Campus in West Virginia as it tries to secure financing. The pause could extend into 2027. The project was expected to provide about one-third of its initial 1.38-gigawatt capacity to Anthropic.
+
+-       Why investors should care: This is a fresh reality check that even enormous AI projects can be delayed by financing problems, potentially pushing out chip orders and the financial expectations built around them.
+
+Rowan Digital puts a Texas data center on ice
+
+Bloomberg reported that Rowan Digital Infrastructure is pausing work on its 300-megawatt Project Stampede in Temple, Texas, after delays in securing a grid connection. The project is part of a planned $4.2 billion complex.
+
+-       Why investors should care: A project can have financing, customers and construction underway and still get stuck waiting for power. That's a serious risk for developers and the companies counting on their infrastructure spending.
+
+Texas blocks 18 proposed data center projects
+
+Texas grid operator ERCOT disqualified 18 proposed projects seeking to connect to the state's electricity grid after a sweeping review, although 234 proposed data centers were deemed viable.
+
+-       Why investors should care: Texas is a major battleground for AI infrastructure, and the review shows that power availability, grid reliability and regulatory scrutiny could slow the industry's expansion.

@@ -1,0 +1,27 @@
+Wall Street WhatsApp Retention Rules to Get SEC Overhaul
+
+2026-12-11
+
+Por Lydia Beyoud
+
+https://finance.yahoo.com/economy/policy/articles/wall-street-whatsapp-retention-rules-185748411.html
+
+Most Read from Bloomberg
+
+The proposal issued Thursday would both narrow the type of communications some firms have to collect, and would create a new safe harbor for many roles overseen by the SEC, including brokers, advisers, swap dealers, municipal bond advisers and others.
+
+The changes would adapt to how technology has shifted communications for Wall Street, SEC Chairman Paul Atkins said in a statement.
+
+"In an era of electronic communications, our current rules are premised on paper," he said.
+
+Companies that have "reasonably designed" policies to detect and prevent off-channel communications, train personnel and periodically assess their program's effectiveness wouldn't violate SEC rules simply because an employee used an unapproved communications tool.
+
+"Record keeping rules predate the widespread use of smartphones, instant messaging, and AI," Jennifer Han, the chief legal officer of the Managed Funds Association, said in a statement. "Modernizing these rules is essential to maintaining effective oversight in today's markets."
+
+The proposal includes examples of when the use of artificial intelligence would generate records that need to be retained. One scenario might be when one AI creates an investment strategy and sends it to another AI to execute a trade.
+
+"Rules should adapt to technological change rather than forcing market participants to maintain compliance systems designed for a different era," Republican SEC Commissioner Mark Uyeda said in a statement.
+
+Regulators like the SEC use the retained records as important evidence in investigations. Off-channel record keeping failures were at the heart of multiple enforcement actions and billions of dollars in fines during the Biden Administration.
+
+Former SEC Chairman Gary Gensler sought to crack down on the proliferation of banks, traders and others using text messages and other applications that weren't being archived per regulatory requirements. The enforcement actions drew significant criticism from the industry for high fines for what many claimed were technical footfaults.

@@ -1,0 +1,35 @@
+What lawmakers may ask Jensen Huang at his classified hearing — starting with his security clearance
+
+2026-12-11
+
+Por Jared Blikre
+
+https://finance.yahoo.com/markets/article/jensen-huangs-house-intelligence-hearing-how-nvidia-got-here-and-the-security-clearance-question-lawmakers-may-ask-134708144.html
+
+What lawmakers may ask Jensen Huang at his classified hearing — starting with his security clearance
+
+For the third time in two weeks, Jensen Huang is headed to Capitol Hill. This time the doors close, and no transcript is expected.
+
+Nvidia stock was down as much as 5% on Thursday afternoon, nearing its lowest price since mid-2025 — shedding $150 billion in market value amid a broader market sell-off.
+
+The Nvidia (NVDA) CEO goes before the House Intelligence Committee at 2 p.m. ET Thursday, in rooms cleared for classified discussions. Chairman Rick Crawford (R-Ark.) has said he wants "to get to the bottom of some serious national security concerns."
+
+The concerns trace back to Alice Huang, a former executive at Singapore's Megaspeed whom US officials suspect of spying for China. Huang has admitted to an affair with her, resigned Nov. 11, and was back less than two weeks later.
+
+Nvidia's delayed quarterly report, filed Wednesday, shows the fallout. The SEC, the Justice and Commerce departments, and several states are investigating the company. It also dates a grand jury subpoena about Megaspeed to December 2025, which none of Nvidia's three earlier reports this year mentioned.
+
+The security clearance question
+
+One line in that filing reads like a briefing memo for Thursday's hearing. Nvidia said that "following recent congressional hearings," it's reviewing "current and historical compliance" with the reporting rules that come with US government security clearances. Lapses, it warned, could cost it classified contracts.
+
+Huang's own answers explain why. Asked last week whether he held an active clearance during the affair, he said, "I believe so." Asked whether he ever told the government about his contact with Alice Huang: "Not that I recall." His lawyers, he later told senators, said he didn't have to list her on his clearance form.
+
+The Energy Department granted him a high-level clearance in 2019, with access to nuclear secrets. Energy Secretary Chris Wright says it was revoked when he left Nvidia, and there are no plans to restore it, even with Huang back in charge.
+
+What it means for Nvidia shareholders
+
+The contracts themselves aren't the big risk. "We sell very little to the United States," Huang told House investigators.
+
+The bigger worry is Huang himself, and his standing in a city that decides where Nvidia can sell chips, China included. Through Wednesday, Nvidia stock was down nearly 30% this year, while the PHLX Semiconductor Index (^SOX) was up about 30%. Eight lawsuits are piling on.
+
+Behind closed doors, members will likely circle back to China. Last week, Rep. John Moolenaar (R-Mich.), who chairs the House China committee, asked whether Huang worried his hotel stays there with Alice Huang left him open to surveillance or blackmail. His reply took four words.

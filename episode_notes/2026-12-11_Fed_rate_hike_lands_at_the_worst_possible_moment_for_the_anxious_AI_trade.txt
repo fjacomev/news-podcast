@@ -1,0 +1,27 @@
+Fed rate hike lands at the worst possible moment for the anxious AI trade
+
+2026-12-11
+
+Por Hamza Shaban
+
+https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html
+
+By one yardstick of corporate earnings, a key component of AI demand is going strong. Broadcom (AVGO), the week's big AI quarterly result, reported revenue that nearly doubled since last year, showing how despite the renewed fears around AI doomerism, circular financing, and regulatory threats, companies are eager to buy into AI infrastructure.
+
+That's the good news. But it was a small umbrella in the market's big storm.
+
+Recent and forecast sales for semiconductors, while important, are far from the only factor investors are digesting. AI stocks including Nebius (NBIS) and CoreWeave (CRWV) plunged into the red Thursday after Nscale, the Nvidia-backed data center builder, paused construction at a West Virginia site that would supply computing power to Anthropic.
+
+For some neocloud providers, cash is getting harder to come by.
+
+That makes the Federal Reserve's decision to raise interest rates even more significant. Investors have renewed skepticism over the piles of debt financing the nation's data center build-out. It's a tough time for the AI trade, and the central bank has made borrowing more expensive.
+
+The one-two punch of growing AI anxiety and coming rate hikes has sent the broader market spiraling, with the major indexes each falling around 3%.
+
+Nvidia's (NVDA) ongoing scandal isn't helping.
+
+CEO Jensen Huang said the company is adopting new export controls to prevent its advanced chips from being smuggled to China. In its delayed 10-Q filing earlier this week, Nvidia also warned that funding constraints and other delays impacting neoclouds could slow the development of AI infrastructure and slow sales growth.
+
+The stock market was rocked by AI volatility even before Huang's resignation and return. Investors were questioning the debt financing and circular relationships of the AI ecosystem prior to the Fed's more hawkish turn. Now rates are higher, and AI uncertainty is peaking again. The AI trade is in trouble, and all of Wall Street is feeling it.
+
+Follow Hamza Shaban on X @hshaban.

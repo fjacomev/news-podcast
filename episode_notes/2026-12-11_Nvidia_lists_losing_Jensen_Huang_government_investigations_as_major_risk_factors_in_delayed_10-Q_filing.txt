@@ -1,0 +1,33 @@
+Nvidia lists losing Jensen Huang, government investigations as major risk factors in delayed 10-Q filing.
+
+2026-12-11
+
+Por Daniel Howley
+
+https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html
+
+Nvidia (NVDA) added losing talent, particularly CEO Jensen Huang, and ongoing government investigations as new risk factors to the company in its delayed 10-Q filing Wednesday.
+
+The chip giant added a new section to the report under its risk factors stating that its success depends on its employees, executives, and senior leadership.
+
+"We are particularly dependent on our executives to execute our business plan and strategic objectives, and their performance is critical to our continued success," the company stated.
+
+"The recent resignation and subsequent reinstatement of our chief executive officer have highlighted these risks and attracted media coverage and shareholder concerns. These events and the related attention may adversely affect employee morale, investor confidence and our ability to recruit and retain employees."
+
+Failure to address succession planning, Nvidia said, could hurt its planning and long-term success.
+
+Nvidia has a relatively flat organizational structure, with Huang saying he has as many as 60 direct reports, creating a kind of "key person" risk, in which a company is unable to operate without the knowledge and expertise of one individual.
+
+Sen. Bill Hagerty (R-Tenn.) took aim at Huang over Nvidia's structure during Huang's testimony before the Senate Banking Committee last week.
+
+Huang, however, said the company is serious about succession planning but doesn't use a traditional heir-apparent designation.
+
+Huang stepped down as CEO on Nov. 11 following revelations about his affairs with suspected Chinese spy Alice Huang and Nvidia employees. The company's board suspequently appointed CFO Colette Kress as interim CEO.
+
+Nvidia released its Q3 results on Nov. 17, and the board reinstated Jensen Huang as CEO on Nov. 22 with the backing of President Trump and Vice President J.D. Vance.
+
+The company, however, file its 10-Q by the Dec. 4 deadline citing the board's ongoing investigations into the Jensen Huang's relationships, as well as former executive vice president Ajay Puri's relationship with a former sales lead at Super Micro (SMCI).
+
+At the time, Nvidia said it found material weakness in its internal control over financial reporting (ICFR), specifically that "senior management failed to set an appropriate tone at the top," and that senior management "failed to report their relationships as required by Nvidia's Code of Conduct and Conflict of Interest Policy."
+
+Nvidia's 10-Q also included a new section on stock volatility. While it notes turbulence in the broader AI market, it also addresses shareholder lawsuits related to government investigations.

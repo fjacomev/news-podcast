@@ -1,0 +1,27 @@
+Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee
+
+2026-12-11
+
+Por Daniel Howley
+
+https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html
+
+Nvidia (NVDA) CEO Jensen Huang laid out the company's sweeping new export controls meant to prevent its chips from being smuggled to China, something he says has "regrettably" been confirmed by recent reporting.
+
+Huang who testified before the House Intelligence Committee Thursday, said in his opening statement that he takes responsibility for his affair with Alice Huang, a former executive at Megaspeed and suspected Chinese spy, as well as failing to protect his personal devices while overseas.
+
+"I am making sure these mistakes will not happen again, by me or by anyone at Nvidia," he said in his statement ahead of the closed-door hearing.
+
+Jensen Huang says that he has elevated the company's chief security officer to an executive role and is implementing "security best practices across the entire" organization.
+
+"This includes cybersecurity, physical security, and corporate intelligence operations, led by experienced former members of the intelligence community," he said. "These measures build on the steps we have already announced: a compliance and national security committee of the board, a chief compliance officer, and a global intelligence and national security team."
+
+Nvidia stock was little changed in premarket trading on Friday after closing down 5% in the previous session.
+
+Nvidia is also changing how it works with regional cloud providers. According to the CEO, the company will adopt an end-to-end compliance business model where Nvidia will "supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it."
+
+Thursday's hearing is Jensen Huang's latest before members of Congress, as lawmakers continue their scrutiny of the tech giant and of chip smuggling to China. Last week, he testified in a closed-door hearing before the chairs and ranking members of the House Select Committee on China and the House Foreign Affairs Committee, and at a public hearing of the Senate Banking Committee.
+
+Jensen Huang's testimony comes a day after Nvidia files its delayed 10-Q report with the Securities and Exchange Commission, outlining a number of new risk factors including losing key executives, such as Jensen Huang, fines, and shareholder lawsuits related to chip diversion to China and disclosures related to the CEO's relationships.
+
+In a separate 8-K filing, Nvidia said Jensen Huang gave up all unvested equity awards worth $189 million when he resigned on Nov. 11 and, after returning as CEO, will now earn a base salary of $1, after deductions for employee benefit contributions.
