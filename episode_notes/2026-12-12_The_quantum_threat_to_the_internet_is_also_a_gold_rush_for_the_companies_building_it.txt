@@ -1,0 +1,27 @@
+The quantum threat to the internet is also a gold rush for the companies building it
+
+2026-12-12
+
+Por Hamza Shaban
+
+https://finance.yahoo.com/technology/article/the-quantum-threat-to-the-internet-is-also-a-gold-rush-for-the-companies-building-it-110000782.html
+
+What's the difference between a security nightmare that will force a rethink of entire swaths of the internet and a double-digit revenue growth story? For companies that are messing in the quantum computing space, there isn't one.
+
+The flip side to the Q-day countdown, Corporate America's mad dash to harden their networks before AI and quantum machines rip bus-sized holes through our collective cybersecurity, is also a business opportunity for the tickers developing the technology.
+
+Take IBM (IBM). Executives presenting at the company's Quantum Day event earlier this week said they expect to generate $5 billion in annual quantum contracts by 2030, and $30 billion in annual revenue within the decade, according to Bank of America analysts who attended the summit.
+
+The BofA analysts are buying this argument and more, and said there is potential to reach $100 billion in revenue, driven by faster algorithms, capturing additional markets in post-quantum computing, and first-mover status, according to a report published Friday.
+
+The renewed investor interest in quantum was supercharged by a recent warning from the federal government, urging firms to accelerate the transition to quantum-resistant systems. The notice sent a shockwave through boardrooms and trading apps. Suddenly Wall Street saw cybersecurity budgets as a growth opportunity.
+
+"The quantum story went from a 2030s planning exercise to a 2027 budget line in the span of four days, and we think investors are still underestimating what that shift means for security spending," wrote Yorkville Ives's Dan Ives in a note earlier this week.
+
+And Google announced on Wednesday it will build and operate a dedicated quantum computer at the Massachusetts Institute of Technology, charging access to the cutting-edge machine while scientists figure out what it can do.
+
+In this new context, IBM's own projections of quantum expansion may prove conservative. The Bank of America report contemplated a scenario where up to three-quarters of the company's book of business converts into revenue and doubles every year. That estimate puts IBM's quantum revenue into triple-digit billions by 2035.
+
+The analysts said that IBM's competitive advantage comes from technology, manufacturing at scale, reliability, and more than $10 billion in investments.
+
+But other observers are more skeptical. After all, IBM missed the move to mobile computing, the transition to the cloud, and the growth of social media platforms. Even its AI Watson was left in the dust by the frontier labs that now dominate the space.
