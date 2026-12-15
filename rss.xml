@@ -7,7 +7,7 @@
     <link>https://fjacomev.github.io/news-podcast</link>
     <description>Podcast personal de noticias, leido en voz local</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:46:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:01:20 GMT</lastBuildDate>
     <image>
       <url>https://fjacomev.github.io/news-podcast/cover.jpg</url>
       <title>Fernando AI News</title>
@@ -18,6 +18,111 @@
     <itunes:summary>Podcast personal de noticias, leido en voz local</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
+
+    <item>
+      <title>AI upends mathematics</title>
+      <author>Texto propio</author>
+      <description>AI upends mathematics
+
+2026-12-15
+
+Por Texto propio
+
+AI upends mathematics as machines tackle problems once reserved for humans
+
+Helen Coster · December 12, 2026
+
+NEW YORK, Dec 12 (Reuters) - In May, an OpenAI model solved an 80-year-old mathematical puzzle known as the planar unit distance problem. In September, another model cracked the Navier-Stokes existence and smoothness problem, one of seven Millennium Prize Problems carrying $1 million rewards.
+
+More milestones followed. In October, OpenAI released more than 300 new mathematical findings in a single day. The following month, a mathematician at Anthropic, working with the company&#x27;s Claude chatbot, announced a proof of the Riemann hypothesis, one of the field&#x27;s most celebrated problems concerning the distribution of prime numbers.
+
+The advances have stunned mathematicians, raising the prospect ‌of unprecedented progress in a field defined by human ingenuity. But they have also stirred anxiety about what might be lost, how the profession will change and whether young mathematicians will have a place in it.
+
+&quot;It has fundamentally changed the field in all aspects,” said Bryna Kra, a math professor at Northwestern University. “The field of mathematics has changed more in the last couple of months than in the last hundred years.&quot;
+
+For younger mathematicians, the stakes may be especially high. AI is already solving problems that researchers once expected to spend years tackling, prompting questions about how they can build careers in academia.
+
+&quot;A potential Ph.D. student asked me the other day what sort of project she&#x27;d be working on,&quot; said Tristan Buckmaster, a math professor at New York University. &quot;I said I have no idea what the world will look like in six ⁠months.&quot;
+
+Early- and mid-career mathematicians may feel the greatest impact because AI can now tackle some of the problems on which they hoped to build their careers. Unlike tenured faculty, they have less freedom to take professional risks.
+
+&quot;The way to build up your CV as an early career mathematician is probably going to change, but we don&#x27;t know how,&quot; said Jacopo Borga, a math professor at the Massachusetts Institute of Technology.
+
+&quot;There is a general sense of fear that it&#x27;s not easy to understand what will help you to find your path in academia or how to establish yourself, what is your way to contribute.&quot;
+
+Compounding that uncertainty, the most powerful mathematical AI tools remain largely inaccessible to university researchers. The strongest models are controlled by technology companies and have not been released publicly, giving commercial firms an advantage over universities.
+
+At the very least, academics said, AI will change how mathematicians are trained. Traditionally, professors have assigned many of their students problems with known solutions. Now, AI lets them explore unsolved questions, too.
+
+Even so, some academics fear the technology could discourage scientists from entering mathematics, push others out or provide a rationale to cut funding for basic science.
+
+That anxiety has surfaced in online conversations between math scholars, including a recent Reddit thread asking whether mathematical research was dead and aspiring mathematicians should consider other careers.
+
+&quot;I don&#x27;t think mathematical research will end, ‌but not ⁠a single grad student I know is interested in doing research with AI and all of them just say they will keep ignoring it until it becomes impossible,” one user responded. “At this point, they will just change areas.&quot;
+
+&quot;I think all the brightest people who would solve these problems and create more math on the way are demoralized at the moment,&quot; wrote another. &quot;The fun is gone, now all that&#x27;s left is a machine you ask questions from.&quot;
+
+HUMAN DISCOVERY
+
+AI&#x27;s mathematical capabilities have advanced swiftly. Earlier this year, AI models became adept at solving smaller problems, then accelerated toward solving ever-more complex ones.
+
+&quot;Whenever there&#x27;s a big change there&#x27;s the feeling y
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>AI upends mathematics</p><p>2026-12-15</p><p>Por Texto propio</p><p>AI upends mathematics as machines tackle problems once reserved for humans</p><p>Helen Coster · December 12, 2026</p><p>NEW YORK, Dec 12 (Reuters) - In May, an OpenAI model solved an 80-year-old mathematical puzzle known as the planar unit distance problem. In September, another model cracked the Navier-Stokes existence and smoothness problem, one of seven Millennium Prize Problems carrying $1 million rewards.</p><p>More milestones followed. In October, OpenAI released more than 300 new mathematical findings in a single day. The following month, a mathematician at Anthropic, working with the company&#x27;s Claude chatbot, announced a proof of the Riemann hypothesis, one of the field&#x27;s most celebrated problems concerning the distribution of prime numbers.</p><p>The advances have stunned mathematicians, raising the prospect ‌of unprecedented progress in a field defined by human ingenuity. But they have also stirred anxiety about what might be lost, how the profession will change and whether young mathematicians will have a place in it.</p><p>&quot;It has fundamentally changed the field in all aspects,” said Bryna Kra, a math professor at Northwestern University. “The field of mathematics has changed more in the last couple of months than in the last hundred years.&quot;</p><p>For younger mathematicians, the stakes may be especially high. AI is already solving problems that researchers once expected to spend years tackling, prompting questions about how they can build careers in academia.</p><p>&quot;A potential Ph.D. student asked me the other day what sort of project she&#x27;d be working on,&quot; said Tristan Buckmaster, a math professor at New York University. &quot;I said I have no idea what the world will look like in six ⁠months.&quot;</p><p>Early- and mid-career mathematicians may feel the greatest impact because AI can now tackle some of the problems on which they hoped to build their careers. Unlike tenured faculty, they have less freedom to take professional risks.</p><p>&quot;The way to build up your CV as an early career mathematician is probably going to change, but we don&#x27;t know how,&quot; said Jacopo Borga, a math professor at the Massachusetts Institute of Technology.</p><p>&quot;There is a general sense of fear that it&#x27;s not easy to understand what will help you to find your path in academia or how to establish yourself, what is your way to contribute.&quot;</p><p>Compounding that uncertainty, the most powerful mathematical AI tools remain largely inaccessible to university researchers. The strongest models are controlled by technology companies and have not been released publicly, giving commercial firms an advantage over universities.</p><p>At the very least, academics said, AI will change how mathematicians are trained. Traditionally, professors have assigned many of their students problems with known solutions. Now, AI lets them explore unsolved questions, too.</p><p>Even so, some academics fear the technology could discourage scientists from entering mathematics, push others out or provide a rationale to cut funding for basic science.</p><p>That anxiety has surfaced in online conversations between math scholars, including a recent Reddit thread asking whether mathematical research was dead and aspiring mathematicians should consider other careers.</p><p>&quot;I don&#x27;t think mathematical research will end, ‌but not ⁠a single grad student I know is interested in doing research with AI and all of them just say they will keep ignoring it until it becomes impossible,” one user responded. “At this point, they will just change areas.&quot;</p><p>&quot;I think all the brightest people who would solve these problems and create more math on the way are demoralized at the moment,&quot; wrote another. &quot;The fun is gone, now all that&#x27;s left is a machine you ask questions from.&quot;</p><p>HUMAN DISCOVERY</p><p>AI&#x27;s mathematical capabilities have advanced swiftly. Earlier this year, AI models became adept at solving smaller problems, then accelerated toward solving ever-more complex ones.</p><p>&quot;Whenever there&#x27;s a big change there&#x27;s the feeling y</p>]]></content:encoded>
+      <pubDate>Tue, 15 Dec 2026 16:01:20 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-15_AI_upends_mathematics.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-15_AI_upends_mathematics.mp3" length="3113392" type="audio/mpeg"/>
+      <itunes:duration>00:05:49</itunes:duration>
+      <itunes:author>Texto propio</itunes:author>
+      <itunes:summary>AI upends mathematics
+
+2026-12-15
+
+Por Texto propio
+
+AI upends mathematics as machines tackle problems once reserved for humans
+
+Helen Coster · December 12, 2026
+
+NEW YORK, Dec 12 (Reuters) - In May, an OpenAI model solved an 80-year-old mathematical puzzle known as the planar unit distance problem. In September, another model cracked the Navier-Stokes existence and smoothness problem, one of seven Millennium Prize Problems carrying $1 million rewards.
+
+More milestones followed. In October, OpenAI released more than 300 new mathematical findings in a single day. The following month, a mathematician at Anthropic, working with the company&#x27;s Claude chatbot, announced a proof of the Riemann hypothesis, one of the field&#x27;s most celebrated problems concerning the distribution of prime numbers.
+
+The advances have stunned mathematicians, raising the prospect ‌of unprecedented progress in a field defined by human ingenuity. But they have also stirred anxiety about what might be lost, how the profession will change and whether young mathematicians will have a place in it.
+
+&quot;It has fundamentally changed the field in all aspects,” said Bryna Kra, a math professor at Northwestern University. “The field of mathematics has changed more in the last couple of months than in the last hundred years.&quot;
+
+For younger mathematicians, the stakes may be especially high. AI is already solving problems that researchers once expected to spend years tackling, prompting questions about how they can build careers in academia.
+
+&quot;A potential Ph.D. student asked me the other day what sort of project she&#x27;d be working on,&quot; said Tristan Buckmaster, a math professor at New York University. &quot;I said I have no idea what the world will look like in six ⁠months.&quot;
+
+Early- and mid-career mathematicians may feel the greatest impact because AI can now tackle some of the problems on which they hoped to build their careers. Unlike tenured faculty, they have less freedom to take professional risks.
+
+&quot;The way to build up your CV as an early career mathematician is probably going to change, but we don&#x27;t know how,&quot; said Jacopo Borga, a math professor at the Massachusetts Institute of Technology.
+
+&quot;There is a general sense of fear that it&#x27;s not easy to understand what will help you to find your path in academia or how to establish yourself, what is your way to contribute.&quot;
+
+Compounding that uncertainty, the most powerful mathematical AI tools remain largely inaccessible to university researchers. The strongest models are controlled by technology companies and have not been released publicly, giving commercial firms an advantage over universities.
+
+At the very least, academics said, AI will change how mathematicians are trained. Traditionally, professors have assigned many of their students problems with known solutions. Now, AI lets them explore unsolved questions, too.
+
+Even so, some academics fear the technology could discourage scientists from entering mathematics, push others out or provide a rationale to cut funding for basic science.
+
+That anxiety has surfaced in online conversations between math scholars, including a recent Reddit thread asking whether mathematical research was dead and aspiring mathematicians should consider other careers.
+
+&quot;I don&#x27;t think mathematical research will end, ‌but not ⁠a single grad student I know is interested in doing research with AI and all of them just say they will keep ignoring it until it becomes impossible,” one user responded. “At this point, they will just change areas.&quot;
+
+&quot;I think all the brightest people who would solve these problems and create more math on the way are demoralized at the moment,&quot; wrote another. &quot;The fun is gone, now all that&#x27;s left is a machine you ask questions from.&quot;
+
+HUMAN DISCOVERY
+
+AI&#x27;s mathematical capabilities have advanced swiftly. Earlier this year, AI models became adept at solving smaller problems, then accelerated toward solving ever-more complex ones.
+
+&quot;Whenever there&#x27;s a big change there&#x27;s the feeling y
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
 
     <item>
       <title>Alibaba Executive&#x27;s Firm Was a Client of Alleged Nvidia Smuggler</title>
@@ -7688,91 +7793,6 @@ Rival SK Hynix (SKHY) also extended declines from Friday&#x27;s session, sinking
 Storage and memory players Seagate (STX), Western Digital (WDC), and Sandisk (SNDK) all sank as the AI trade came under pressure.
 
 The iShares Semiconductor ETF (SOXX) declined 4%, extending losses of 7% in the prior session. The index is down nearly 40% from its all-time high in June.</itunes:summary>
-    </item>
-
-    <item>
-      <title>23/5 trading&#x27;s first night: Nvidia&#x27;s overnight traders won back nearly $80 billion</title>
-      <author>Jared Blikre</author>
-      <description>23/5 trading&#x27;s first night: Nvidia&#x27;s overnight traders won back nearly $80 billion
-
-2026-12-08
-
-Por Jared Blikre
-
-https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html
-
-The stock market&#x27;s new night shift clocked in at 9 p.m. ET Sunday with a mess waiting: Nvidia&#x27;s (NVDA) late-filing notice and congressional hearing transcript had knocked more than $120 billion off its market value after Friday&#x27;s close.
-
-By 4 a.m., the night shift had bought much of the dip.
-
-That was the debut of 23/5 trading. Nasdaq, NYSE Arca, and three other exchanges now run a 9 p.m.-4 a.m. ET session Sunday through Thursday nights, so news that breaks after the closing bell no longer waits for morning. Wall Street&#x27;s graveyard shift runs right through Asia&#x27;s regular trading day.
-
-Nvidia was the session&#x27;s most-traded stock, according to South Korea&#x27;s SBS. It had ended Friday&#x27;s after-hours trading down nearly 4% after delaying its quarterly report over a board investigation tied to CEO Jensen Huang. When the session ended, it was down about 1% from Friday&#x27;s close, a comeback worth nearly $80 billion.
-
-It wasn&#x27;t alone. Alphabet (GOOG, GOOGL) and Microsoft (MSFT) ended the night above Friday&#x27;s close, and the SPDR S&amp;P 500 ETF (SPY) erased its after-hours drop. Asia&#x27;s chip names were the exception. Taiwan&#x27;s market fell about 5% after Nvidia said it&#x27;s reviewing chip shipments there, and TSMC (TSM) sank further overnight.
-
-A thin crowd at first
-
-The crowd was small, though. Nearly a third of S&amp;P 500 (^GSPC) stocks didn&#x27;t trade once overnight, by Yahoo Finance&#x27;s count, and Bloomberg reported that the gap between Nvidia&#x27;s buy and sell prices ran about four times wider than usual.
-
-That can make a quote look scarier than it is. A single small trade in Church &amp; Dwight (CHD) around 2 a.m. printed 8% below Friday&#x27;s close, its only trade all night. It&#x27;s one reason the session takes only limit orders, which let traders name their price.
-
-The busiest names also included Micron (MU), SanDisk (SNDK), Anthropic (ANT), Strategy (MSTR), SpaceX (SPCX), and Tesla (TSLA). Strategy jumped about 11% overnight as bitcoin bounced back from last week&#x27;s crash.
-
-Then the morning crowd showed up
-
-The rebound faded once regular early trading opened at 4 a.m. Within two hours, Nvidia slipped back below its Friday after-hours price as Citi cut its price target on governance worries. Tesla fell as much as 12% after calling off merger talks with SpaceX shortly before 7 a.m.
-
-Night one showed that the overnight market is real and reacts to news, but it&#x27;s still a small room.
-
-&quot;News that breaks at night,&quot; Allstarcharts wrote in a Sunday note, &quot;moves prices at night.&quot;
-
-Internal AI tools helped analyze interview transcripts, research, and draft this post. Humans reviewed, edited, and fact-checked this post before publication.
-
-Jared Blikre is the global markets and data editor for Yahoo Finance. Follow him on X at @SPYJared or email him at jaredblikre@yahooinc.com.</description>
-      <content:encoded><![CDATA[<p>23/5 trading&#x27;s first night: Nvidia&#x27;s overnight traders won back nearly $80 billion</p><p>2026-12-08</p><p>Por Jared Blikre</p><p>https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html</p><p>The stock market&#x27;s new night shift clocked in at 9 p.m. ET Sunday with a mess waiting: Nvidia&#x27;s (NVDA) late-filing notice and congressional hearing transcript had knocked more than $120 billion off its market value after Friday&#x27;s close.</p><p>By 4 a.m., the night shift had bought much of the dip.</p><p>That was the debut of 23/5 trading. Nasdaq, NYSE Arca, and three other exchanges now run a 9 p.m.-4 a.m. ET session Sunday through Thursday nights, so news that breaks after the closing bell no longer waits for morning. Wall Street&#x27;s graveyard shift runs right through Asia&#x27;s regular trading day.</p><p>Nvidia was the session&#x27;s most-traded stock, according to South Korea&#x27;s SBS. It had ended Friday&#x27;s after-hours trading down nearly 4% after delaying its quarterly report over a board investigation tied to CEO Jensen Huang. When the session ended, it was down about 1% from Friday&#x27;s close, a comeback worth nearly $80 billion.</p><p>It wasn&#x27;t alone. Alphabet (GOOG, GOOGL) and Microsoft (MSFT) ended the night above Friday&#x27;s close, and the SPDR S&amp;P 500 ETF (SPY) erased its after-hours drop. Asia&#x27;s chip names were the exception. Taiwan&#x27;s market fell about 5% after Nvidia said it&#x27;s reviewing chip shipments there, and TSMC (TSM) sank further overnight.</p><p>A thin crowd at first</p><p>The crowd was small, though. Nearly a third of S&amp;P 500 (^GSPC) stocks didn&#x27;t trade once overnight, by Yahoo Finance&#x27;s count, and Bloomberg reported that the gap between Nvidia&#x27;s buy and sell prices ran about four times wider than usual.</p><p>That can make a quote look scarier than it is. A single small trade in Church &amp; Dwight (CHD) around 2 a.m. printed 8% below Friday&#x27;s close, its only trade all night. It&#x27;s one reason the session takes only limit orders, which let traders name their price.</p><p>The busiest names also included Micron (MU), SanDisk (SNDK), Anthropic (ANT), Strategy (MSTR), SpaceX (SPCX), and Tesla (TSLA). Strategy jumped about 11% overnight as bitcoin bounced back from last week&#x27;s crash.</p><p>Then the morning crowd showed up</p><p>The rebound faded once regular early trading opened at 4 a.m. Within two hours, Nvidia slipped back below its Friday after-hours price as Citi cut its price target on governance worries. Tesla fell as much as 12% after calling off merger talks with SpaceX shortly before 7 a.m.</p><p>Night one showed that the overnight market is real and reacts to news, but it&#x27;s still a small room.</p><p>&quot;News that breaks at night,&quot; Allstarcharts wrote in a Sunday note, &quot;moves prices at night.&quot;</p><p>Internal AI tools helped analyze interview transcripts, research, and draft this post. Humans reviewed, edited, and fact-checked this post before publication.</p><p>Jared Blikre is the global markets and data editor for Yahoo Finance. Follow him on X at @SPYJared or email him at jaredblikre@yahooinc.com.</p>]]></content:encoded>
-      <pubDate>Tue, 08 Dec 2026 12:39:20 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-08_235_tradings_first_night_Nvidias_overnight_traders_won_back_nearly_80_billion.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-08_235_tradings_first_night_Nvidias_overnight_traders_won_back_nearly_80_billion.mp3" length="1759531" type="audio/mpeg"/>
-      <itunes:duration>00:03:15</itunes:duration>
-      <itunes:author>Jared Blikre</itunes:author>
-      <itunes:summary>23/5 trading&#x27;s first night: Nvidia&#x27;s overnight traders won back nearly $80 billion
-
-2026-12-08
-
-Por Jared Blikre
-
-https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html
-
-The stock market&#x27;s new night shift clocked in at 9 p.m. ET Sunday with a mess waiting: Nvidia&#x27;s (NVDA) late-filing notice and congressional hearing transcript had knocked more than $120 billion off its market value after Friday&#x27;s close.
-
-By 4 a.m., the night shift had bought much of the dip.
-
-That was the debut of 23/5 trading. Nasdaq, NYSE Arca, and three other exchanges now run a 9 p.m.-4 a.m. ET session Sunday through Thursday nights, so news that breaks after the closing bell no longer waits for morning. Wall Street&#x27;s graveyard shift runs right through Asia&#x27;s regular trading day.
-
-Nvidia was the session&#x27;s most-traded stock, according to South Korea&#x27;s SBS. It had ended Friday&#x27;s after-hours trading down nearly 4% after delaying its quarterly report over a board investigation tied to CEO Jensen Huang. When the session ended, it was down about 1% from Friday&#x27;s close, a comeback worth nearly $80 billion.
-
-It wasn&#x27;t alone. Alphabet (GOOG, GOOGL) and Microsoft (MSFT) ended the night above Friday&#x27;s close, and the SPDR S&amp;P 500 ETF (SPY) erased its after-hours drop. Asia&#x27;s chip names were the exception. Taiwan&#x27;s market fell about 5% after Nvidia said it&#x27;s reviewing chip shipments there, and TSMC (TSM) sank further overnight.
-
-A thin crowd at first
-
-The crowd was small, though. Nearly a third of S&amp;P 500 (^GSPC) stocks didn&#x27;t trade once overnight, by Yahoo Finance&#x27;s count, and Bloomberg reported that the gap between Nvidia&#x27;s buy and sell prices ran about four times wider than usual.
-
-That can make a quote look scarier than it is. A single small trade in Church &amp; Dwight (CHD) around 2 a.m. printed 8% below Friday&#x27;s close, its only trade all night. It&#x27;s one reason the session takes only limit orders, which let traders name their price.
-
-The busiest names also included Micron (MU), SanDisk (SNDK), Anthropic (ANT), Strategy (MSTR), SpaceX (SPCX), and Tesla (TSLA). Strategy jumped about 11% overnight as bitcoin bounced back from last week&#x27;s crash.
-
-Then the morning crowd showed up
-
-The rebound faded once regular early trading opened at 4 a.m. Within two hours, Nvidia slipped back below its Friday after-hours price as Citi cut its price target on governance worries. Tesla fell as much as 12% after calling off merger talks with SpaceX shortly before 7 a.m.
-
-Night one showed that the overnight market is real and reacts to news, but it&#x27;s still a small room.
-
-&quot;News that breaks at night,&quot; Allstarcharts wrote in a Sunday note, &quot;moves prices at night.&quot;
-
-Internal AI tools helped analyze interview transcripts, research, and draft this post. Humans reviewed, edited, and fact-checked this post before publication.
-
-Jared Blikre is the global markets and data editor for Yahoo Finance. Follow him on X at @SPYJared or email him at jaredblikre@yahooinc.com.</itunes:summary>
     </item>
   </channel>
 </rss>
