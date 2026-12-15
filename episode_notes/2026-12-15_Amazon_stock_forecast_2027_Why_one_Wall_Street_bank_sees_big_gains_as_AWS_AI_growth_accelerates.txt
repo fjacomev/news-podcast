@@ -1,0 +1,33 @@
+Amazon stock forecast 2027: Why one Wall Street bank sees big gains as AWS AI growth accelerates
+
+2026-12-15
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/stocks/article/amazon-stock-forecast-2027-why-one-wall-street-bank-sees-big-gains-as-aws-ai-growth-accelerates-170225637.html
+
+Amazon's (AMZN) stock is getting a retail-store valuation. That looks pretty absurd given the makeup of the business headed into 2027.
+
+Amazon trades at just 10 times estimated 2027 enterprise value to EBITDA (earnings before interest, taxes, depreciation, and amortization), according to Jefferies analyst Brent Thill. That's well below its 10-year average of 18 times and Walmart's (WMT) roughly 20 times.
+
+Thill argues the market is effectively "pricing AMZN as a mature retailer, while assigning no premium to AWS's AI inflection."
+
+That's the opportunity he believes investors are missing.
+
+AWS is moving into a meaningful acceleration as new capacity comes online and the company pushes deeper into making its own chips. Thill points to a "widening gap between backlog and revenue growth" as evidence that AWS has substantial room to expand. His forecast calls for "sustained 40%+ AWS growth through FY28," with operating margins remaining in the mid-30% range.
+
+"We hear pretty regularly from customers they're capacity constrained. There's really no question about it: There is far more demand than there is supply," AWS CEO Matt Garman said on Sozzi Unleashed earlier this month.
+
+The AI opportunity is also changing for companies like Amazon. The market has spent years obsessing over the infrastructure required to train models. The next phase is about running AI applications in production, and Thill believes AWS is positioned to capture that spending through its cloud platform and products including Bedrock, Trainium, and SageMaker.
+
+Thill added Amazon's retail business remains healthy, with resilient consumer demand and improving margins from logistics automation, robotics and a shift toward higher-margin businesses. Advertising adds another growth engine.
+
+Investors have been fixated on the cash-flow hit from Amazon's massive AI capital spending. Thill believes that concern is obscuring the underlying opportunity. As he puts it, "cloud backlog growth is surging and anchors long-term AI demand visibility."
+
+Thill's price target is $330, based on 14 times estimated 2027 EV/EBITDA. He calls the setup "attractive given the asymmetric risk/reward."
+
+The price target assumes about 30% upside from current levels.
+
+To be sure, Amazon doesn't need to become a completely different company to justify a higher multiple. AWS needs to convert its backlog into revenue, AI needs to become a bigger contributor, and retail needs to keep widening margins.
+
+The market is treating Amazon like a mature retailer. Thill thinks investors are overlooking a much bigger technology growth story.

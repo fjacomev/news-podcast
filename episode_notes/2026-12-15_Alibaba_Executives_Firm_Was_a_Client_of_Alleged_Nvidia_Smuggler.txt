@@ -1,0 +1,63 @@
+Alibaba Executive's Firm Was a Client of Alleged Nvidia Smuggler
+
+2026-12-15
+
+Por Andy Lin
+
+https://finance.yahoo.com/technology/ai/articles/alibaba-executive-firm-client-alleged-063600520.html
+
+(Bloomberg) -- A Shanghai firm controlled by an Alibaba Group Holding Ltd. (BABA) executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei "Sam" Shao, central figures of investigations into diversion of Nvidia Corp. (NVDA) chips to China.
+
+Most Read from Bloomberg
+
+Previously unreported corporate data and government filings illustrate how Alibaba is connected within China to a network of companies associated with Huang and Shao, the Chinese executive charged by the Department of Justice for allegedly funneling restricted chips to the country. They show a company half-owned by Jiang Jiangwei — an Alibaba executive and one of 18 company partners who determine the board — rented servers from Shao's Jiangsu Lettall Electronic Co. and installed hardware at a giant data center linked to Megaspeed.
+
+The partner's firm — Shanghai Chengxin Network Technology Co. — managed to secure access to machines containing Nvidia's older-generation Hopper AI chips at a time those components were restricted from China, filings show.
+
+Alibaba (BABA) — one of Megaspeed's biggest customers — has come under scrutiny for overseas dealings. The US blacklisted a Singapore subsidiary called Apex Enterprise Solutions last month along with Megaspeed, citing risks of chip diversion. The Chinese e-commerce leader has spent billions of dollars on data centers, which support training of its Qwen models and supply computing power to startups. It's also one of two unidentified conglomerates to which US prosecutors alleged Shao sent export-controlled servers, according to a person familiar with the matter. Alibaba wasn't accused of wrongdoing.
+
+The relationships between the Alibaba executive and companies in the orbits of Shao and Huang, the alleged Chinese spy with whom Nvidia boss Jensen Huang had an affair, shed new light on the complex web of business ties by which Nvidia chips found their way to China.
+
+Shanghai Chengxin, founded in September 2023, is wholly owned by Hangzhou Chengxi Network Technology Co., an entity set up around the same time. That latter firm's legal representative is Jiang Jiangwei, according to corporate database Qichacha, which showed he owned 50% of the company. Bloomberg News could not identify who owns the other half.
+
+Jiang was described as general manager of infrastructure products at Alibaba's cloud intelligence group, and Hangzhou Chengxi's board member and general manager in the 2023 annual report of ASR Microelectronics Co., where Jiang also served on the board from 2020 to 2023.
+
+Alibaba's website identifies Jiang as vice president of the cloud intelligence group and one of 18 members of the Chinese e-commerce leader's so-called partnership, which helps set strategic direction.
+
+Shanghai Chengxin and Hangzhou Chengxi's contact email on Qizhidao is the same one used by multiple subsidiaries of Alibaba Cloud.
+
+Jiang's Shanghai Chengxin secured access to restricted Nvidia chips from Shanghai Century Litong Data Service Co., a subsidiary of Shao's Jiangsu Lettall, documents showed. The Alibaba partner's firm was among Century Litong's largest customers at one point, according to corporate filings.
+
+In December 2024, Century Litong obtained 60 "G593-SD1" servers made by Taiwan's Gigabyte Technology Co., installed them at the Yangtze River Delta Project and then leased them on to Shanghai Chengxin, according to corporate filings and documents submitted to a database maintained by the People's Bank of China. Bloomberg News previously reported that the Yangtze site was linked to Alice Huang and housed restricted Nvidia Blackwell technology in the form of a server also made by Gigabyte. The Taiwanese firm said the machine in that latter case was sold to a Malaysian customer and complied with export control rules.
+
+Server models bearing the prefix "G593-SD1" are equipped with Nvidia's older-generation Hopper AI chips — either H100 or H200 — according to Gigabyte's website. Those chips were restricted from China before President Donald Trump granted Nvidia permission to ship H200s to China in December 2025. Gigabyte said it was fully compliant with applicable laws and regulations in effect at the time of shipment.
+
+Century Litong, renamed Hanlin Wisdom (Shanghai) Data Service Co. in November, was co-founded in June 2023 by Jiangsu Lettall and an affiliate of Shanghai Longteng Intelligent Computing Data Group Co., which was founded by Alice Huang in 2016. Ownership of Shanghai Longteng at one point transferred to Huang Yu, who is Alice Huang's sister, according to several outlets including The Information. Century Litong is now wholly owned by Jiangsu Lettall — where Shao is chairman.
+
+Shanghai Longteng also offered shares of another subsidiary to Shanghai Chengxin as an equity pledge in 2024, according to Qichacha. Bloomberg didn't find documents showing Shanghai Chengxin transferred computing resources to Alibaba, nor relied on hardware Megaspeed diverted into China.
+
+Century Litong secured coveted preferred cloud-partner status from Nvidia in October 2023, gaining priority access to chips only four months after its founding, Jiangsu Lettall said in online responses to investors' questions that month. In its 2025 annual report, Lettall also said it forged a strategic partnership with Nvidia. The US company listed Century Litong as a partner on its website until late November, according to the New York Times. It wasn't on the list when Bloomberg checked in December.
+
+Apart from the deal involving restricted Hopper chips in December 2024, Shanghai Chengxin, Century Litong and Wuhu Century Longteng — a Shanghai Longteng subsidiary — engaged in a series of chip transactions over about two years, documented in filings to a central bank database as required by law when securing financing.
+
+In January 2025, Shanghai Chengxin signed a computing service agreement with Wuhu Century Longteng, which used 401 million yuan ($60 million) in accounts receivable as collateral for financing, according to documents submitted a month later. The documents didn't specify what hardware Shanghai Chengxin rented, or where they got deployed.
+
+The earliest contract between Shanghai Chengxin and Century Litong was signed in July 2024, according to Bloomberg's review of the financing documents. That contract included service payments from Shanghai Chengxin for another batch of 128 servers installed at the Yangtze River Delta Project, according to filings. But it was unclear what chips those servers contained.
+
+Century Litong used part of the 1.6 billion yuan in accounts receivable, including services for the 128 servers, from the agreement as collateral for financing, the documents show.
+
+Alibaba representatives and Jiang, contacted via the e-commerce leader, had no comment when Bloomberg News reached out. Shanghai Chengxin, Century Litong, Shanghai Longteng, Wuhu Century Longteng, and Jiangsu Lettall did not respond to requests for comment.
+
+An Nvidia spokesperson didn't address questions about Shanghai Chengxin's access to restricted AI chips. Instead, the representative referred Bloomberg News to Jensen Huang's previous testimony that the US company is changing its business model and prepared to own the AI systems it supplies.
+
+Elsewhere, Shanghai Chengxin rented 68 H200 servers manufactured by Lenovo Group Ltd. and 188 H200 servers manufactured by Super Micro Computer Inc. at a data center in the southern Chinese city of Huizhou, according to a financing document dated July 2025. H200 chips were restricted from shipment to China at the time.
+
+"Lenovo has no evidence that any Lenovo products containing controlled GPUs were sold to Shanghai Chengxin Network Technology Co.," Lenovo said in an emailed statement. "We take any suggestion of unauthorized diversion seriously, are reviewing this matter, and will take appropriate action should we identify any non-compliance."
+
+Super Micro also said it does not have a customer or end-user relationship with Shanghai Chengxin and said it is committed to safeguarding advanced US technologies.
+
+--With assistance from Luz Ding, Chris Strohm, Mark Anderson and Maggie Eastland.
+
+Most Read from Bloomberg Businessweek
+
+2026 Bloomberg L.P.

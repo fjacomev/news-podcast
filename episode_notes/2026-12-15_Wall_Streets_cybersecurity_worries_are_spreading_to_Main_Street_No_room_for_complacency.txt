@@ -1,0 +1,59 @@
+Wall Street's cybersecurity worries are spreading to Main Street: 'No room for complacency'
+
+2026-12-15
+
+Por David Hollerith
+
+https://finance.yahoo.com/markets/article/wall-streets-cybersecurity-worries-are-spreading-to-main-street-no-room-for-complacency-164150137.html
+
+Rapid advancements in artificial intelligence are forcing American financial institutions to accelerate upgrades to their cybersecurity defenses, raising new questions about the industry's ability to protect customers while controlling costs.
+
+That race is becoming even more urgent as a series of cyber incidents and other technology outages across a financial institutions and other companies continues to pile up.
+
+Apollo Global Management's (APO) insurance unit Athene said Monday that it detected unauthorized activity in its technology systems last Wednesday. Regional lender Huntington Bancshares (HBAN) said Sunday evening it was investigating a case of "social engineering." Meanwhile, for over a week, Principal Financial Group (PFG), one of the country's largest retirement plan providers, has left customers unable to access their online accounts. (Disclosure: Yahoo is a portfolio company of funds managed by affiliates of Apollo Global Management.)
+
+Athene said in a regulatory filing this morning that while the investigation is ongoing, the insurer anticipates the "threat actor" has gained unauthorized access to personal information for a substantial number of individuals. It has found no evidence of losses to customer funds or the company.
+
+"Agentic artificial intelligence is changing the cybersecurity landscape for every financial institution, and as an industry we are seeing first-hand that attacks can now move with unprecedented speed and scale," Athene CEO Grant Kvalheim said in a statement. Parent company Apollo disclosed a data breach in August where hackers gained unauthorized access to its cloud platforms.
+
+Meanwhile, Huntington's disclosure came after a local news station reported that a hacking group sent a letter to the Columbus, Ohio-based lender's executives claiming to have stolen "more than 1 terabyte" of internal data, including commercial loan agreements and other customer transaction data. The bank has not confirmed the hackers' claims of data theft.
+
+"While our investigation is ongoing, we have seen no disruption to our systems and operations related to this incident and no impacts to customer accounts," the bank said in a statement.
+
+At the same time, one of America's largest retirement plan providers, Principal Financial Group (PFG), said Monday it was beginning to restore customer access after taking systems offline 12 days ago following detection of suspicious activity in its technology environment.
+
+The disruption has forced companies including McCormick and Fidelity National Financial to temporarily restrict employees' ability to make changes to their retirement accounts.
+
+"We are working to restore full functionality as soon as possible," Principal CEO Deanna Strable said in a statement.
+
+Shares of Athene parent Apollo fell more than 1% Monday, while Huntington and Principal Financial both rose 1.5% and 5%, respectively.
+
+None of the three companies has called out artificial intelligence in their incidents so far. They have also all given assurances about funds in customer accounts; investigations into the scope of the incidents remain ongoing.
+
+The growing financial burden of defend against cyberattacks has extended well beyond Wall Street.
+
+In a quarterly survey released Monday by the Business Roundtable, a Washington, DC basedlobbying group that represents chief executives for some of America's biggest companies, 29% of CEOs identified technology and cybersecurity as the greatest cost pressure facing their companies followed by labor (18%) and material costs (14%).
+
+Executives at some of the nation's largest banks weighed in on how they are approaching the rising cost of defending against mounting cyber threats, including those posed by advances in artificial intelligence.
+
+Wells Fargo CEO Charles Scharf said spending on AI compute tokens alone is costing "hundreds of millions of dollars" but has yet to become an "outlier" in the lender's broader expense base.
+
+"When it comes to the cyber conversation, it's how much can we spend, can we spend more?" Scharf said last Wednesday.
+
+Just two days before reports of a cyber incident at Huntington emerged, CEO Steve Steinour told investors at the same conference that his bank was pulling forward investments in AI and quantum cybersecurity defenses from 2028 to 2027, describing the move as "a massive acceleration."
+
+Huntington also plans to fund those investments without raising its overall budget by deferring other technology investments, Steinour said.
+
+Climbing cybersecurity costs may not dent the earnings of the nation's largest and most profitable lenders, but it could widen their competitive advantage over smaller rivals.
+
+For Huntington, the country's ninth-largest bank, rising costs, along with a history of stock underperformance, warrant a "fresh look" at whether the bank should remain independent, Wells Fargo analyst Mike Mayo told clients in a Sunday note.
+
+Mayo estimated that every additional $100 million in unbudgeted cybersecurity or AI spending would reduce Huntington's annual earnings per share by roughly $0.04.
+
+Morgan Stanley analysts also named cybersecurity threats among the reasons they anticipate a "gradual pickup" in US bank mergers in 2027.
+
+"For sellers, cyber concerns, AI, and core system modernization are raising the stakes as independence becomes more costly," Morgan Stanley analysts said in a note to clients Sunday.
+
+Bigger banks aren't necessarily better defended against emerging cyber threats so much as those with the most up-to-date technology infrastructure, Bank of America analyst Ebrahim Poonawala said.
+
+There is "no room for complacency," Poonawala added.

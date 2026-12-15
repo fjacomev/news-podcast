@@ -1,0 +1,25 @@
+Anthropic's IPO banks are bullish despite a $60 billion cash burn forecast
+
+2026-12-15
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/anthropics-ipo-banks-are-bullish-despite-a-60-billion-cash-burn-forecast-155328566.html
+
+The banks that took Anthropic (ANT) public think the stock has room to run. They also forecast that the Claude maker will burn through about $60 billion next year.
+
+Citi, Morgan Stanley, Barclays, TD Cowen, and Bank of America were among the IPO underwriters that started coverage Monday after the post-IPO research quiet period ended, according to notes viewed by Yahoo Finance. All five issued bullish ratings, as did Goldman Sachs, JPMorgan, and Jefferies.
+
+The stock is up nearly 5% in early trading.
+
+Citi called Anthropic "the most compelling long-term investment in the AI Ecosystem," giving it a Buy rating and a $185 price target. It also projected $64 billion in "peak free cash flow burn (FCF)" in 2027, the biggest shortfall among the notes we viewed. Citi attributed much of that to the upfront cost of expanding Anthropic's computing capacity, including $41 billion in capital spending and lease prepayments and $18 billion in finance lease principal payments. Citi's note gives no year for when free cash flow turns positive.
+
+The other four banks expect a similar shortfall next year. They differ on how long it will take Anthropic to generate positive annual free cash flow. Morgan Stanley, which rates the stock Overweight with a $175 target, sees that happening in 2029. TD Cowen, which rates it a Buy with the same target, expects the shortfall to grow nearly tenfold from 2026 to $61 billion in 2027. It sees "FCF losses steepening in FY27 before beginning to improve in FY28 and reach positive levels in FY30."
+
+Barclays, which started at Overweight with a $148 target, expects Anthropic to use about three-quarters of its post-IPO cash by the end of 2029. "We forecast FCF turning positive in FY31E as operating cash generation begins to exceed these infrastructure-related cash requirements," analysts wrote.
+
+Bank of America Securities, which started coverage with a Buy rating and a $148 price target, expects Anthropic's free cash flow shortfall to narrow from $60 billion in 2027 to $12 billion in 2029. It forecasts positive free cash flow in 2030, the same year as TD Cowen.
+
+"Execution delays or softer demand could extend elevated cash burn and postpone the transition toward positive FCF," BofA analysts wrote.
+
+Evercore ISI and Clear Street, which were outside the underwriting group, project smaller 2027 shortfalls. Evercore sees $33 billion after finance lease principal payments and before lease prepayments. Clear Street sees $14 billion after both. Yorkville Ives' Dan Ives, whose Outperform rating and $120 target Yahoo Finance covered earlier this month, sees no cash burn. His case for the stock is that cheaper AI will get customers to use Claude more and spend more overall.
