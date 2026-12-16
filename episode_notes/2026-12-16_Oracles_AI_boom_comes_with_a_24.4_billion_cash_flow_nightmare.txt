@@ -1,0 +1,33 @@
+Oracle's AI boom comes with a $24.4 billion cash flow nightmare
+
+2026-12-16
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/article/oracles-ai-boom-comes-with-a-244-billion-cash-flow-nightmare-105808723.html
+
+Oracle (ORCL) is growing fast. Its cash is disappearing faster.
+
+Execs obviously tried to channel investor focus to the AI boom on the earnings call late Monday. The company delivered 80% cloud revenue growth, a 146% jump in cloud infrastructure revenue, and a strong quarterly revenue beat. Management also forecast another quarter of blistering cloud growth.
+
+But there is one number that threatens to hijack the celebration, and it helps explain why the stock isn't doing much in early trading today.
+
+Oracle generated negative $24.4 billion in free cash flow in its latest quarter. That was dramatically worse than expected, and worse than the $5.4 billion burned in the fiscal first quarter. KeyBanc Capital Markets estimated free cash flow would come in at negative $13.2 billion. Citi's estimate was negative $5 billion, with consensus at negative $14 billion.
+
+Oracle stock rose 6% before the bell on Tuesday.
+
+That is a staggering amount of cash consumed in a single quarter to build AI infrastructure. Capital expenditures reached $30.8 billion, up 156% from a year earlier and far above the roughly $20 billion analysts expected.
+
+Oracle is effectively asking investors to finance an enormous bet on future AI demand at a time when the entire industry build-out is under heavy scrutiny. The company is building data centers and buying the infrastructure needed to serve customers such as OpenAI (OPAI.PVT), Google (GOOG) and Meta (META). The opportunity is enormous. So is the bill.
+
+Management is trying to calm the concerns.
+
+Oracle maintained its full-year capital spending outlook of $90 billion to $95 billion and expects second-half free cash flow to be negative by only about $5 billion. The company also points to more than $110 billion in committed customer prepayments and vendor financing to help offset its spending.
+
+Those reassurances don't, however, make the free cash flow problem disappear.
+
+The market is no longer impressed by AI spending announcements alone. Investors want evidence that the spending will eventually produce cash, not just bigger revenue forecasts and increasingly expensive data centers.
+
+Oracle's cloud business is clearly surging. The question is how much financial strain the company must absorb to keep that growth going.
+
+Brian Sozzi is Yahoo Finance's Executive Editor, host of the Sozzi Unleashed morning show, the 'Power Players With Brian Sozzi' podcast and a member of Yahoo Finance's editorial leadership team.

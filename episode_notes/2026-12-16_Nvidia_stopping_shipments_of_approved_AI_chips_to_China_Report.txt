@@ -1,0 +1,33 @@
+Nvidia stopping shipments of approved AI chips to China: Report
+
+2026-12-16
+
+Por Daniel Howley
+
+https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html
+
+Nvidia (NVDA) is reportedly holding shipments of AI processors destined for China that are approved for sale to the country.
+
+According to Reuters, citing two people familiar with the matter, the company has suspended shipments of its L20, RTX Pro 5000, and RTX Pro 6000D. The chips are less powerful than Nvidia's cutting-edge Vera Rubin systems.
+
+The move marks a major reversal for the company, which has pushed to ship processors to China for years. CEO Jensen Huang has previously argued it is better for the country to depend on US technology rather than develop its own rival chips.
+
+It also comes after members of the Senate Banking Committee, Sen. Elizabeth Warren (D-Mass.), Sen. John Kennedy (R-La.), Sen. Jim Banks (R-Ind.), and Sen. Andy Kim (D-N.J.) sent a letter to Commerce Secretary Howard Lutnick requesting that the Commerce Department suspend all active export licenses for Nvidia chips and servers "destined for China, as well as for intermediaries in Southeast Asia, including Malaysia, Thailand, Vietnam, and Singapore."
+
+The senators also called on the department to "close loopholes that may allow Nvidia's export of high-performance RTX chips that may be later adapted for high-performance computing and AI development, but may not be 'designed or marketed for use in data centers.' "
+
+Lutnick will appear before the Senate Banking Committee for a public hearing on alleged Nvidia chip smuggling on Dec. 17.
+
+All of this leads back to Nvidia CEO Jensen Huang's affair with Alice Huang, a suspected Chinese spy and former Megaspeed executive. Megaspeed is suspected of smuggling chips to China.
+
+Huang appeared before the Senate Banking Committee on Dec. 3, where lawmakers questioned his knowledge of chip diversions and of how Nvidia operates.
+
+The CEO also testified before a closed-door hearing of the House Intelligence Committee and the chairs and ranking members of the House Select Committee on China and the House Foreign Affairs Committee.
+
+In his opening remarks to the Intelligence Committee, Huang laid out the company's new approach to selling chips to certain regional cloud providers.
+
+According to the CEO, the company will adopt an end-to-end compliance business model where Nvidia will "supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it."
+
+During the third quarter, Nvidia reported $11 billion in revenue from China, including Hong Kong, up from $2.9 billion in the same period last year.
+
+Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.
