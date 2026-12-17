@@ -1,0 +1,99 @@
+Europes Next Phase of AI Investment
+
+2026-12-16
+
+Por Texto propio
+
+Europe’s Next Phase of AI Investment
+
+Key Takeaways
+
+Europe’s push for greater AI sovereignty is putting new focus on access to compute, infrastructure and the capital needed to support them.
+
+As AI investment grows, companies are weighing where ownership can provide an advantage and where M&A or partnerships can accelerate access to critical capabilities.
+
+New AI pricing models are changing revenue and margin dynamics.
+
+Physical AI could extend investment into mobility, defense and other infrastructure.
+
+More than 1,000 participants, including about 150 companies and 470 investors, gathered in Barcelona for Morgan Stanley’s 26th annual European Technology, Media & Telecom Conference. Executives from AI developers, chip and network suppliers, software platforms, telecom operators, and mobility and defense companies shared what they are building to put AI to work at scale, and how Europe’s push for greater control over AI is turning into investment.
+
+For companies, the question is increasingly where they need to own critical capabilities, where partnerships can accelerate growth and where M&A can help them access technology and expertise faster.
+
+Enrique Pérez-Hernández
+
+Global Co-Head of Technology Investment Banking
+
+The tone in the room was one of momentum. A global consulting and technology services firm said sovereignty has become the defining topic for its European clients, who are focused on keeping sensitive data and AI under their own control, whether through local providers or on their own premises. Meanwhile, networking and semiconductor suppliers described strong demand tied to data centers, and a data and AI platform argued that context-rich companies in markets such as continental Europe could see outsized gains from using AI effectively.
+
+“Europe’s ambitions in AI are creating significant investment needs across the technology ecosystem. For companies, the question is increasingly where they need to own critical capabilities, where partnerships can accelerate growth and where M&A can help them access technology and expertise faster,” says Enrique Pérez-Hernández, Global Co-Head of Technology Investment Banking at Morgan Stanley.
+
+Four themes emerged from discussions at the conference:
+
+Europe’s push for greater AI sovereignty
+
+Build, buy or partner decisions
+
+Evolving revenue and margin models
+
+The investment required as AI moves further into the physical world
+
+Europe Turns AI Sovereignty Into an Investment Agenda
+
+An executive at a European frontier AI lab framed AI sovereignty around a key question: if the worst happened, could a foreign government or company switch off AI that the business depends on? Answering that question is turning sovereignty into a spending priority. The consulting firm said more than 60% of its European clients plan to invest in sovereign AI in the coming fiscal year.
+
+The lab executive said sovereign solutions have emerged in the past six to 12 months, as open-source models have become capable enough to rival closed ones. Companies can now customize those models, train them on their own data and run them on their own premises, keeping confidential and leading-edge R&D work in-house. The consulting firm said it is working more with neocloud and local providers to serve regulated industries.
+
+The lab sees sovereignty as an opening for Europe's own AI providers. Much of Europe’s software spending went abroad during the internet era, but now, demand for sovereign AI gives European providers an advantage. A constraint, however, is compute: building European AI champions will take the balance sheets and political commitment to secure it at scale.
+
+Build, Buy or Partner Decisions
+
+Many of the companies presenting in Barcelona supply the chips, networks, data platforms, models and services that sit underneath enterprise AI. In a market constrained by compute, power and supply, they described products designed to help customers get more from each AI investment.
+
+A chip architecture company said performance per watt is becoming more critical as data centers run up against power limits, favoring more efficient designs. A network equipment maker said its new optical signal processors can deliver energy savings of up to 70%, and a semiconductor manufacturer pointed to data centers as a growth driver for its silicon photonics business. A data and AI platform said it procures and manages compute on customers’ behalf and negotiates better terms for them.
+
+These suppliers are also shaping how buyers assemble their technology stacks. An enterprise software provider said customers want a small, federated set of key vendors whose tools work together rather than a single provider for everything, and that its scale positions it to absorb smaller players. The consulting firm described acquisitions as a way to add specialized expertise, while a telecom operator said it would partner with other European operators on satellite services rather than build its own.
+
+As companies look to secure critical capabilities and supply, the question of whether to build, buy or partner is becoming an increasingly important part of their long-term strategy.
+
+Xavier Nieto Gandia
+
+Head of EMEA Semiconductors & AI Infrastructure Investment Banking
+
+The suppliers face build, buy or partner choices of their own. The frontier AI lab chose to build its own compute stack, while the data and AI platform prefers to stay focused on software rather than become a compute provider. The network equipment maker is pairing acquisitions with investment in its own fabrication and testing capacity, while still relying on partners to manufacture the chips it designs. And the chip architecture company, which has expanded into compute subsystems and custom silicon work, said it would consider alternative manufacturing sources if it could not get everything it needs from its primary foundry.
+
+“AI is increasing the strategic importance of semiconductor technology across compute, connectivity, power and advanced packaging,” says Xavier Nieto Gandia, Head of EMEA Semiconductors & AI Infrastructure Investment Banking at Morgan Stanley. “As companies look to secure critical capabilities and supply, the question of whether to build, buy or partner is becoming an increasingly important part of their long-term strategy.”
+
+In making those choices, companies must consider:
+
+where ownership can provide a competitive advantage or greater supply certainty
+
+where M&A could accelerate access to technology and talent, and
+
+where partnerships can provide needed capabilities without committing significant capital to assets outside their core businesses.
+
+AI Growth Comes With New Revenue and Margin Models
+
+Companies are rethinking how they charge customers and manage the cost of delivering AI capabilities. Executives discussed a shift toward consumption-based pricing, committed usage and outcome-based models, while the compute required to run AI is adding a more variable cost component to some businesses.
+
+That is putting a premium on matching the right technology to the right task. An enterprise software provider described using different models depending on the complexity of the workload and the relative cost, with implications for gross margins. A marketing services company is similarly experimenting with agents that can route work to the most cost-effective model, while a data and AI platform noted that customer spending increasingly depends on how much computing capacity they use.
+
+Companies have to think about both sides of the equation: the new revenue opportunities AI can create and the cost of delivering those capabilities.
+
+Kamal Chebaklo
+
+Co-Head of EMEA Media and Communications Investment Banking
+
+At the same time, companies across software and services are experimenting with charging for the value AI helps create rather than solely for traditional inputs such as software seats or employee hours. Executives discussed approaches including committed consumption credits, output-based pricing and contracts tied to outcomes such as cost savings or revenue growth.
+
+“Companies have to think about both sides of the equation: the new revenue opportunities AI can create and the cost of delivering those capabilities,” says Kamal Chebaklo, Co-Head of EMEA Media and Communications Investment Banking at Morgan Stanley. “That puts greater focus on pricing models, margins and demonstrating a clear return on AI investment.”
+
+Physical AI Extends the Investment Cycle Beyond Data Centers
+
+Autonomous vehicles, robotics and unmanned systems require a mix of infrastructure, including connectivity, power, sensors and manufacturing capacity, while also creating safety, regulatory and supply-chain considerations.
+
+In mobility, for example, scaling autonomous vehicles requires more than advances in the underlying technology. An executive pointed to the need for utility infrastructure and regulatory approvals, alongside significant investment in fleets and fleet management. In defense technology, executives described a similar convergence of hardware, software and AI, with investment needed to expand manufacturing capacity, strengthen supply chains and integrate autonomous systems across air, land and sea.
+
+These applications may also change where computing infrastructure is needed. An infrastructure executive said some physical AI applications will require computing close to the workload to minimize latency, potentially creating new demand for infrastructure at the edge. For companies, the growth of physical AI could therefore broaden investment opportunities across infrastructure, manufacturing and supply chains, while increasing the importance of partnerships and financing to bring capital-intensive technologies to scale.
+
+End

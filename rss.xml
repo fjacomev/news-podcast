@@ -7,7 +7,7 @@
     <link>https://fjacomev.github.io/news-podcast</link>
     <description>Podcast personal de noticias, leido en voz local</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:12:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:27:48 GMT</lastBuildDate>
     <image>
       <url>https://fjacomev.github.io/news-podcast/cover.jpg</url>
       <title>Fernando AI News</title>
@@ -18,6 +18,236 @@
     <itunes:summary>Podcast personal de noticias, leido en voz local</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
+
+    <item>
+      <title>Europes Next Phase of AI Investment</title>
+      <author>Texto propio</author>
+      <description>Europes Next Phase of AI Investment
+
+2026-12-16
+
+Por Texto propio
+
+Europe’s Next Phase of AI Investment
+
+Key Takeaways
+
+Europe’s push for greater AI sovereignty is putting new focus on access to compute, infrastructure and the capital needed to support them.
+
+As AI investment grows, companies are weighing where ownership can provide an advantage and where M&amp;A or partnerships can accelerate access to critical capabilities.
+
+New AI pricing models are changing revenue and margin dynamics.
+
+Physical AI could extend investment into mobility, defense and other infrastructure.
+
+More than 1,000 participants, including about 150 companies and 470 investors, gathered in Barcelona for Morgan Stanley’s 26th annual European Technology, Media &amp; Telecom Conference. Executives from AI developers, chip and network suppliers, software platforms, telecom operators, and mobility and defense companies shared what they are building to put AI to work at scale, and how Europe’s push for greater control over AI is turning into investment.
+
+For companies, the question is increasingly where they need to own critical capabilities, where partnerships can accelerate growth and where M&amp;A can help them access technology and expertise faster.
+
+Enrique Pérez-Hernández
+
+Global Co-Head of Technology Investment Banking
+
+The tone in the room was one of momentum. A global consulting and technology services firm said sovereignty has become the defining topic for its European clients, who are focused on keeping sensitive data and AI under their own control, whether through local providers or on their own premises. Meanwhile, networking and semiconductor suppliers described strong demand tied to data centers, and a data and AI platform argued that context-rich companies in markets such as continental Europe could see outsized gains from using AI effectively.
+
+“Europe’s ambitions in AI are creating significant investment needs across the technology ecosystem. For companies, the question is increasingly where they need to own critical capabilities, where partnerships can accelerate growth and where M&amp;A can help them access technology and expertise faster,” says Enrique Pérez-Hernández, Global Co-Head of Technology Investment Banking at Morgan Stanley.
+
+Four themes emerged from discussions at the conference:
+
+Europe’s push for greater AI sovereignty
+
+Build, buy or partner decisions
+
+Evolving revenue and margin models
+
+The investment required as AI moves further into the physical world
+
+Europe Turns AI Sovereignty Into an Investment Agenda
+
+An executive at a European frontier AI lab framed AI sovereignty around a key question: if the worst happened, could a foreign government or company switch off AI that the business depends on? Answering that question is turning sovereignty into a spending priority. The consulting firm said more than 60% of its European clients plan to invest in sovereign AI in the coming fiscal year.
+
+The lab executive said sovereign solutions have emerged in the past six to 12 months, as open-source models have become capable enough to rival closed ones. Companies can now customize those models, train them on their own data and run them on their own premises, keeping confidential and leading-edge R&amp;D work in-house. The consulting firm said it is working more with neocloud and local providers to serve regulated industries.
+
+The lab sees sovereignty as an opening for Europe&#x27;s own AI providers. Much of Europe’s software spending went abroad during the internet era, but now, demand for sovereign AI gives European providers an advantage. A constraint, however, is compute: building European AI champions will take the balance sheets and political commitment to secure it at scale.
+
+Build, Buy or Partner Decisions
+
+Many of the companies presenting in Barcelona supply the chips, networks, data platforms, models and services that sit underneath enterprise AI. In a market constrained by compute, power and supply, they described products designed to help customers
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>Europes Next Phase of AI Investment</p><p>2026-12-16</p><p>Por Texto propio</p><p>Europe’s Next Phase of AI Investment</p><p>Key Takeaways</p><p>Europe’s push for greater AI sovereignty is putting new focus on access to compute, infrastructure and the capital needed to support them.</p><p>As AI investment grows, companies are weighing where ownership can provide an advantage and where M&amp;A or partnerships can accelerate access to critical capabilities.</p><p>New AI pricing models are changing revenue and margin dynamics.</p><p>Physical AI could extend investment into mobility, defense and other infrastructure.</p><p>More than 1,000 participants, including about 150 companies and 470 investors, gathered in Barcelona for Morgan Stanley’s 26th annual European Technology, Media &amp; Telecom Conference. Executives from AI developers, chip and network suppliers, software platforms, telecom operators, and mobility and defense companies shared what they are building to put AI to work at scale, and how Europe’s push for greater control over AI is turning into investment.</p><p>For companies, the question is increasingly where they need to own critical capabilities, where partnerships can accelerate growth and where M&amp;A can help them access technology and expertise faster.</p><p>Enrique Pérez-Hernández</p><p>Global Co-Head of Technology Investment Banking</p><p>The tone in the room was one of momentum. A global consulting and technology services firm said sovereignty has become the defining topic for its European clients, who are focused on keeping sensitive data and AI under their own control, whether through local providers or on their own premises. Meanwhile, networking and semiconductor suppliers described strong demand tied to data centers, and a data and AI platform argued that context-rich companies in markets such as continental Europe could see outsized gains from using AI effectively.</p><p>“Europe’s ambitions in AI are creating significant investment needs across the technology ecosystem. For companies, the question is increasingly where they need to own critical capabilities, where partnerships can accelerate growth and where M&amp;A can help them access technology and expertise faster,” says Enrique Pérez-Hernández, Global Co-Head of Technology Investment Banking at Morgan Stanley.</p><p>Four themes emerged from discussions at the conference:</p><p>Europe’s push for greater AI sovereignty</p><p>Build, buy or partner decisions</p><p>Evolving revenue and margin models</p><p>The investment required as AI moves further into the physical world</p><p>Europe Turns AI Sovereignty Into an Investment Agenda</p><p>An executive at a European frontier AI lab framed AI sovereignty around a key question: if the worst happened, could a foreign government or company switch off AI that the business depends on? Answering that question is turning sovereignty into a spending priority. The consulting firm said more than 60% of its European clients plan to invest in sovereign AI in the coming fiscal year.</p><p>The lab executive said sovereign solutions have emerged in the past six to 12 months, as open-source models have become capable enough to rival closed ones. Companies can now customize those models, train them on their own data and run them on their own premises, keeping confidential and leading-edge R&amp;D work in-house. The consulting firm said it is working more with neocloud and local providers to serve regulated industries.</p><p>The lab sees sovereignty as an opening for Europe&#x27;s own AI providers. Much of Europe’s software spending went abroad during the internet era, but now, demand for sovereign AI gives European providers an advantage. A constraint, however, is compute: building European AI champions will take the balance sheets and political commitment to secure it at scale.</p><p>Build, Buy or Partner Decisions</p><p>Many of the companies presenting in Barcelona supply the chips, networks, data platforms, models and services that sit underneath enterprise AI. In a market constrained by compute, power and supply, they described products designed to help customers</p>]]></content:encoded>
+      <pubDate>Thu, 17 Dec 2026 01:27:48 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-16_Europes_Next_Phase_of_AI_Investment.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-16_Europes_Next_Phase_of_AI_Investment.mp3" length="5407497" type="audio/mpeg"/>
+      <itunes:duration>00:10:10</itunes:duration>
+      <itunes:author>Texto propio</itunes:author>
+      <itunes:summary>Europes Next Phase of AI Investment
+
+2026-12-16
+
+Por Texto propio
+
+Europe’s Next Phase of AI Investment
+
+Key Takeaways
+
+Europe’s push for greater AI sovereignty is putting new focus on access to compute, infrastructure and the capital needed to support them.
+
+As AI investment grows, companies are weighing where ownership can provide an advantage and where M&amp;A or partnerships can accelerate access to critical capabilities.
+
+New AI pricing models are changing revenue and margin dynamics.
+
+Physical AI could extend investment into mobility, defense and other infrastructure.
+
+More than 1,000 participants, including about 150 companies and 470 investors, gathered in Barcelona for Morgan Stanley’s 26th annual European Technology, Media &amp; Telecom Conference. Executives from AI developers, chip and network suppliers, software platforms, telecom operators, and mobility and defense companies shared what they are building to put AI to work at scale, and how Europe’s push for greater control over AI is turning into investment.
+
+For companies, the question is increasingly where they need to own critical capabilities, where partnerships can accelerate growth and where M&amp;A can help them access technology and expertise faster.
+
+Enrique Pérez-Hernández
+
+Global Co-Head of Technology Investment Banking
+
+The tone in the room was one of momentum. A global consulting and technology services firm said sovereignty has become the defining topic for its European clients, who are focused on keeping sensitive data and AI under their own control, whether through local providers or on their own premises. Meanwhile, networking and semiconductor suppliers described strong demand tied to data centers, and a data and AI platform argued that context-rich companies in markets such as continental Europe could see outsized gains from using AI effectively.
+
+“Europe’s ambitions in AI are creating significant investment needs across the technology ecosystem. For companies, the question is increasingly where they need to own critical capabilities, where partnerships can accelerate growth and where M&amp;A can help them access technology and expertise faster,” says Enrique Pérez-Hernández, Global Co-Head of Technology Investment Banking at Morgan Stanley.
+
+Four themes emerged from discussions at the conference:
+
+Europe’s push for greater AI sovereignty
+
+Build, buy or partner decisions
+
+Evolving revenue and margin models
+
+The investment required as AI moves further into the physical world
+
+Europe Turns AI Sovereignty Into an Investment Agenda
+
+An executive at a European frontier AI lab framed AI sovereignty around a key question: if the worst happened, could a foreign government or company switch off AI that the business depends on? Answering that question is turning sovereignty into a spending priority. The consulting firm said more than 60% of its European clients plan to invest in sovereign AI in the coming fiscal year.
+
+The lab executive said sovereign solutions have emerged in the past six to 12 months, as open-source models have become capable enough to rival closed ones. Companies can now customize those models, train them on their own data and run them on their own premises, keeping confidential and leading-edge R&amp;D work in-house. The consulting firm said it is working more with neocloud and local providers to serve regulated industries.
+
+The lab sees sovereignty as an opening for Europe&#x27;s own AI providers. Much of Europe’s software spending went abroad during the internet era, but now, demand for sovereign AI gives European providers an advantage. A constraint, however, is compute: building European AI champions will take the balance sheets and political commitment to secure it at scale.
+
+Build, Buy or Partner Decisions
+
+Many of the companies presenting in Barcelona supply the chips, networks, data platforms, models and services that sit underneath enterprise AI. In a market constrained by compute, power and supply, they described products designed to help customers
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
+
+    <item>
+      <title>Consumer Companies 2027 Playbook</title>
+      <author>Texto propio</author>
+      <description>Consumer Companies 2027 Playbook
+
+2026-12-16
+
+Por Texto propio
+
+Consumer Companies’ 2027 Playbook
+
+Key Takeaways
+
+Consumer companies are pulling cost levers from product design and sourcing to their own supply chains, and treating price as the last lever for efficiencies.
+
+With shoppers reacting to the price increases they see on the shelf, executives are pairing pricing with product innovation and fine-tuning prices item by item.
+
+Authenticity, scale and strong reviews may decide which brands AI shopping agents recommend.
+
+Some purchases may stay hard to hand off to AI, and executives say trust and security, including protecting shopper data and capping what an agent can spend, will shape adoption.
+
+Fresh off a strong Black Friday, the CEO of a consumer appliance maker told the Morgan Stanley Global Consumer &amp; Retail Conference that social commerce has scaled tremendously since last holiday season, and that its growth may foreshadow the impact agentic commerce could have on results as soon as next season.
+
+That forward-looking stance set the tone for the two-day gathering of top consumer and retail executives and investors in New York. The year brought plenty of puts and takes, from tariffs and tariff refunds to higher fuel costs, commodity swings and currency moves, and executives said they are still working through tariff policy. A global beverage executive described consumers as “uneven,” with some segments better off than others, and said staying relevant means getting closer to each one through price-pack options, brands and engagement.
+
+Management teams are pairing relentless cost discipline with sustained innovation and a clear strategy for how AI will reshape consumer discovery and purchasing decisions.
+
+Carmen Molinos
+
+Global Head of Consumer &amp; Retail Investment Banking, Morgan Stanley
+
+Without waiting for clarity on tariffs, executives described strategies built on the fundamentals of the business: innovation, value and how companies engage with consumers.
+
+“What stood out at this year’s conference was a new growth playbook taking shape,” said Carmen Molinos, Global Head of Consumer &amp; Retail Investment Banking at Morgan Stanley. “Pricing power alone won’t win in this rapidly evolving environment. Management teams are pairing relentless cost discipline with sustained innovation and a clear strategy for how AI will reshape consumer discovery and purchasing decisions. The companies best positioned for sustained growth will be those that create value today while building the capabilities that shape tomorrow.”
+
+Here’s how companies are putting those priorities to work heading into 2027.
+
+Engineer Costs First, Price Last
+
+Several companies said cost levers they strengthened through 2026 could become tailwinds in 2027. A home furniture retailer laid out a sequence: offset higher diesel costs through efficiencies across the entire P&amp;L, not just gross margin, then negotiate cost-sharing with suppliers and engineer costs out of products overseas. Price is the “last lever,” the retailer said. Here’s what other consumer companies are doing for cost efficiency:
+
+An appliance maker designs for cost at the outset of product development, then negotiates with factories. It’s moved from manufacturing in one country to five, which reduces its exposure to tariffs in any single market.
+
+An energy drink company bought its own flavor company to reduce costs, and a beverage brand sees room to tighten manufacturing and delivery costs per case beyond fuel.
+
+A global coffee chain is testing smaller store formats built around drive-through, mobile pickup and delivery, which cost less to build.
+
+Companies are also directing AI investments toward efficiencies that offset costs and holding marketing dollars to a higher return standard. But spending smarter doesn&#x27;t always mean spending less: one executive called R&amp;D the company&#x27;s “flywheel” and said it is not an area for cuts.
+
+Pricing With Innovation
+
+Some problems can&#x27;t be fixed with a better pr
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>Consumer Companies 2027 Playbook</p><p>2026-12-16</p><p>Por Texto propio</p><p>Consumer Companies’ 2027 Playbook</p><p>Key Takeaways</p><p>Consumer companies are pulling cost levers from product design and sourcing to their own supply chains, and treating price as the last lever for efficiencies.</p><p>With shoppers reacting to the price increases they see on the shelf, executives are pairing pricing with product innovation and fine-tuning prices item by item.</p><p>Authenticity, scale and strong reviews may decide which brands AI shopping agents recommend.</p><p>Some purchases may stay hard to hand off to AI, and executives say trust and security, including protecting shopper data and capping what an agent can spend, will shape adoption.</p><p>Fresh off a strong Black Friday, the CEO of a consumer appliance maker told the Morgan Stanley Global Consumer &amp; Retail Conference that social commerce has scaled tremendously since last holiday season, and that its growth may foreshadow the impact agentic commerce could have on results as soon as next season.</p><p>That forward-looking stance set the tone for the two-day gathering of top consumer and retail executives and investors in New York. The year brought plenty of puts and takes, from tariffs and tariff refunds to higher fuel costs, commodity swings and currency moves, and executives said they are still working through tariff policy. A global beverage executive described consumers as “uneven,” with some segments better off than others, and said staying relevant means getting closer to each one through price-pack options, brands and engagement.</p><p>Management teams are pairing relentless cost discipline with sustained innovation and a clear strategy for how AI will reshape consumer discovery and purchasing decisions.</p><p>Carmen Molinos</p><p>Global Head of Consumer &amp; Retail Investment Banking, Morgan Stanley</p><p>Without waiting for clarity on tariffs, executives described strategies built on the fundamentals of the business: innovation, value and how companies engage with consumers.</p><p>“What stood out at this year’s conference was a new growth playbook taking shape,” said Carmen Molinos, Global Head of Consumer &amp; Retail Investment Banking at Morgan Stanley. “Pricing power alone won’t win in this rapidly evolving environment. Management teams are pairing relentless cost discipline with sustained innovation and a clear strategy for how AI will reshape consumer discovery and purchasing decisions. The companies best positioned for sustained growth will be those that create value today while building the capabilities that shape tomorrow.”</p><p>Here’s how companies are putting those priorities to work heading into 2027.</p><p>Engineer Costs First, Price Last</p><p>Several companies said cost levers they strengthened through 2026 could become tailwinds in 2027. A home furniture retailer laid out a sequence: offset higher diesel costs through efficiencies across the entire P&amp;L, not just gross margin, then negotiate cost-sharing with suppliers and engineer costs out of products overseas. Price is the “last lever,” the retailer said. Here’s what other consumer companies are doing for cost efficiency:</p><p>An appliance maker designs for cost at the outset of product development, then negotiates with factories. It’s moved from manufacturing in one country to five, which reduces its exposure to tariffs in any single market.</p><p>An energy drink company bought its own flavor company to reduce costs, and a beverage brand sees room to tighten manufacturing and delivery costs per case beyond fuel.</p><p>A global coffee chain is testing smaller store formats built around drive-through, mobile pickup and delivery, which cost less to build.</p><p>Companies are also directing AI investments toward efficiencies that offset costs and holding marketing dollars to a higher return standard. But spending smarter doesn&#x27;t always mean spending less: one executive called R&amp;D the company&#x27;s “flywheel” and said it is not an area for cuts.</p><p>Pricing With Innovation</p><p>Some problems can&#x27;t be fixed with a better pr</p>]]></content:encoded>
+      <pubDate>Thu, 17 Dec 2026 01:25:18 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-16_Consumer_Companies_2027_Playbook.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-16_Consumer_Companies_2027_Playbook.mp3" length="4144561" type="audio/mpeg"/>
+      <itunes:duration>00:07:49</itunes:duration>
+      <itunes:author>Texto propio</itunes:author>
+      <itunes:summary>Consumer Companies 2027 Playbook
+
+2026-12-16
+
+Por Texto propio
+
+Consumer Companies’ 2027 Playbook
+
+Key Takeaways
+
+Consumer companies are pulling cost levers from product design and sourcing to their own supply chains, and treating price as the last lever for efficiencies.
+
+With shoppers reacting to the price increases they see on the shelf, executives are pairing pricing with product innovation and fine-tuning prices item by item.
+
+Authenticity, scale and strong reviews may decide which brands AI shopping agents recommend.
+
+Some purchases may stay hard to hand off to AI, and executives say trust and security, including protecting shopper data and capping what an agent can spend, will shape adoption.
+
+Fresh off a strong Black Friday, the CEO of a consumer appliance maker told the Morgan Stanley Global Consumer &amp; Retail Conference that social commerce has scaled tremendously since last holiday season, and that its growth may foreshadow the impact agentic commerce could have on results as soon as next season.
+
+That forward-looking stance set the tone for the two-day gathering of top consumer and retail executives and investors in New York. The year brought plenty of puts and takes, from tariffs and tariff refunds to higher fuel costs, commodity swings and currency moves, and executives said they are still working through tariff policy. A global beverage executive described consumers as “uneven,” with some segments better off than others, and said staying relevant means getting closer to each one through price-pack options, brands and engagement.
+
+Management teams are pairing relentless cost discipline with sustained innovation and a clear strategy for how AI will reshape consumer discovery and purchasing decisions.
+
+Carmen Molinos
+
+Global Head of Consumer &amp; Retail Investment Banking, Morgan Stanley
+
+Without waiting for clarity on tariffs, executives described strategies built on the fundamentals of the business: innovation, value and how companies engage with consumers.
+
+“What stood out at this year’s conference was a new growth playbook taking shape,” said Carmen Molinos, Global Head of Consumer &amp; Retail Investment Banking at Morgan Stanley. “Pricing power alone won’t win in this rapidly evolving environment. Management teams are pairing relentless cost discipline with sustained innovation and a clear strategy for how AI will reshape consumer discovery and purchasing decisions. The companies best positioned for sustained growth will be those that create value today while building the capabilities that shape tomorrow.”
+
+Here’s how companies are putting those priorities to work heading into 2027.
+
+Engineer Costs First, Price Last
+
+Several companies said cost levers they strengthened through 2026 could become tailwinds in 2027. A home furniture retailer laid out a sequence: offset higher diesel costs through efficiencies across the entire P&amp;L, not just gross margin, then negotiate cost-sharing with suppliers and engineer costs out of products overseas. Price is the “last lever,” the retailer said. Here’s what other consumer companies are doing for cost efficiency:
+
+An appliance maker designs for cost at the outset of product development, then negotiates with factories. It’s moved from manufacturing in one country to five, which reduces its exposure to tariffs in any single market.
+
+An energy drink company bought its own flavor company to reduce costs, and a beverage brand sees room to tighten manufacturing and delivery costs per case beyond fuel.
+
+A global coffee chain is testing smaller store formats built around drive-through, mobile pickup and delivery, which cost less to build.
+
+Companies are also directing AI investments toward efficiencies that offset costs and holding marketing dollars to a higher return standard. But spending smarter doesn&#x27;t always mean spending less: one executive called R&amp;D the company&#x27;s “flywheel” and said it is not an area for cuts.
+
+Pricing With Innovation
+
+Some problems can&#x27;t be fixed with a better pr
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
 
     <item>
       <title>Semiconductor stocks rise after China says Trump vowed to &#x27;cooperate&#x27; in chip sector</title>
@@ -7659,156 +7889,6 @@ Evercore ISI&#x27;s Maheny sees an even bigger opportunity, estimating Muse coul
 There are plenty of hurdles to making Muse dreams a financial reality. Users must stick around, advertisers must pay up, and Meta has to prove it can turn AI engagement into actual dollars.
 
 But here&#x27;s the point: Investors have been looking for reasons to punish Big Tech&#x27;s AI spending. Meta may be giving them a reason to look at what that spending could actually produce.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY&#x27;s Rich</title>
-      <author>Laura Nahmias</author>
-      <description>Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY&#x27;s Rich
-
-2026-12-09
-
-Por Laura Nahmias
-
-https://finance.yahoo.com/economy/policy/articles/mamdani-seeks-8-billion-tax-090000871.html
-
-(Bloomberg) -- New York City Mayor Zohran Mamdani is calling for more than $8 billion a year in new taxes on the city&#x27;s highest earners and most profitable companies, escalating his plan to target the wealthy a day after Governor Kathy Hochul proposed levies to fund universal childcare.
-
-Most Read from Bloomberg
-
-Mamdani&#x27;s proposal would raise the personal income tax rate by 2 percentage points for people earning $1 million to $2.5 million and by 3 points above that, taking the top rate to 6.876% from 3.876%.
-
-The mayor also wants to lift the top Business Corporation Tax rate to 10.85% from 8.85%, and to 11% from 9% for financial firms. He&#x27;s also pitching adding a percentage point to the Unincorporated Business Tax for partnerships, such as law firms and hedge funds, earning more than $1 million.
-
-&quot;It&#x27;s time to tax the rich, cut the costs of working New Yorkers, and end the cost of living crisis,&quot; Mamdani said in a statement.
-
-The proposal sets up a confrontation with New York&#x27;s business community, which has long warned that the state&#x27;s already high taxes are driving away companies and wealthy residents and undermining its competitiveness. Business leaders have already pushed back against Hochul&#x27;s proposed tax increases, with one prominent group saying corporate executives were &quot;blindsided&quot; by her plans.
-
-Mamdani&#x27;s plan goes beyond the flat 2% income tax hike for people earning more than $1 million that the mayor, a democratic socialist, proposed during his victorious mayoral campaign. It drops the 11.5% statewide corporate tax rate he proposed when he ran for mayor, substituting an increase in the city&#x27;s business tax rates instead.
-
-If enacted, the combined New York City and state income tax rate on the city&#x27;s highest earners would rise to 17.8%, making it one of the highest in the nation. His proposal also goes much further than the $3 billion worth of tax increases Hochul said she would seek in the coming legislative year.
-
-Hochul pitched a one-percentage-point increase in the corporate tax rate for businesses with more than $10 million in taxable income, and a 10% withholding on the pass-through entity tax for people earning at least $2 million a year.
-
-The tax hikes would generate &quot;recurring, sustainable&quot; state aid, would go to fund free childcare, higher pay for city workers, housing, free buses and better city services, Mamdani said.</description>
-      <content:encoded><![CDATA[<p>Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY&#x27;s Rich</p><p>2026-12-09</p><p>Por Laura Nahmias</p><p>https://finance.yahoo.com/economy/policy/articles/mamdani-seeks-8-billion-tax-090000871.html</p><p>(Bloomberg) -- New York City Mayor Zohran Mamdani is calling for more than $8 billion a year in new taxes on the city&#x27;s highest earners and most profitable companies, escalating his plan to target the wealthy a day after Governor Kathy Hochul proposed levies to fund universal childcare.</p><p>Most Read from Bloomberg</p><p>Mamdani&#x27;s proposal would raise the personal income tax rate by 2 percentage points for people earning $1 million to $2.5 million and by 3 points above that, taking the top rate to 6.876% from 3.876%.</p><p>The mayor also wants to lift the top Business Corporation Tax rate to 10.85% from 8.85%, and to 11% from 9% for financial firms. He&#x27;s also pitching adding a percentage point to the Unincorporated Business Tax for partnerships, such as law firms and hedge funds, earning more than $1 million.</p><p>&quot;It&#x27;s time to tax the rich, cut the costs of working New Yorkers, and end the cost of living crisis,&quot; Mamdani said in a statement.</p><p>The proposal sets up a confrontation with New York&#x27;s business community, which has long warned that the state&#x27;s already high taxes are driving away companies and wealthy residents and undermining its competitiveness. Business leaders have already pushed back against Hochul&#x27;s proposed tax increases, with one prominent group saying corporate executives were &quot;blindsided&quot; by her plans.</p><p>Mamdani&#x27;s plan goes beyond the flat 2% income tax hike for people earning more than $1 million that the mayor, a democratic socialist, proposed during his victorious mayoral campaign. It drops the 11.5% statewide corporate tax rate he proposed when he ran for mayor, substituting an increase in the city&#x27;s business tax rates instead.</p><p>If enacted, the combined New York City and state income tax rate on the city&#x27;s highest earners would rise to 17.8%, making it one of the highest in the nation. His proposal also goes much further than the $3 billion worth of tax increases Hochul said she would seek in the coming legislative year.</p><p>Hochul pitched a one-percentage-point increase in the corporate tax rate for businesses with more than $10 million in taxable income, and a 10% withholding on the pass-through entity tax for people earning at least $2 million a year.</p><p>The tax hikes would generate &quot;recurring, sustainable&quot; state aid, would go to fund free childcare, higher pay for city workers, housing, free buses and better city services, Mamdani said.</p>]]></content:encoded>
-      <pubDate>Wed, 09 Dec 2026 12:10:16 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-09_Mamdani_Seeks_8_Billion_Tax_Hike_on_Wall_Street_and_NYs_Rich.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-09_Mamdani_Seeks_8_Billion_Tax_Hike_on_Wall_Street_and_NYs_Rich.mp3" length="1494503" type="audio/mpeg"/>
-      <itunes:duration>00:02:42</itunes:duration>
-      <itunes:author>Laura Nahmias</itunes:author>
-      <itunes:summary>Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY&#x27;s Rich
-
-2026-12-09
-
-Por Laura Nahmias
-
-https://finance.yahoo.com/economy/policy/articles/mamdani-seeks-8-billion-tax-090000871.html
-
-(Bloomberg) -- New York City Mayor Zohran Mamdani is calling for more than $8 billion a year in new taxes on the city&#x27;s highest earners and most profitable companies, escalating his plan to target the wealthy a day after Governor Kathy Hochul proposed levies to fund universal childcare.
-
-Most Read from Bloomberg
-
-Mamdani&#x27;s proposal would raise the personal income tax rate by 2 percentage points for people earning $1 million to $2.5 million and by 3 points above that, taking the top rate to 6.876% from 3.876%.
-
-The mayor also wants to lift the top Business Corporation Tax rate to 10.85% from 8.85%, and to 11% from 9% for financial firms. He&#x27;s also pitching adding a percentage point to the Unincorporated Business Tax for partnerships, such as law firms and hedge funds, earning more than $1 million.
-
-&quot;It&#x27;s time to tax the rich, cut the costs of working New Yorkers, and end the cost of living crisis,&quot; Mamdani said in a statement.
-
-The proposal sets up a confrontation with New York&#x27;s business community, which has long warned that the state&#x27;s already high taxes are driving away companies and wealthy residents and undermining its competitiveness. Business leaders have already pushed back against Hochul&#x27;s proposed tax increases, with one prominent group saying corporate executives were &quot;blindsided&quot; by her plans.
-
-Mamdani&#x27;s plan goes beyond the flat 2% income tax hike for people earning more than $1 million that the mayor, a democratic socialist, proposed during his victorious mayoral campaign. It drops the 11.5% statewide corporate tax rate he proposed when he ran for mayor, substituting an increase in the city&#x27;s business tax rates instead.
-
-If enacted, the combined New York City and state income tax rate on the city&#x27;s highest earners would rise to 17.8%, making it one of the highest in the nation. His proposal also goes much further than the $3 billion worth of tax increases Hochul said she would seek in the coming legislative year.
-
-Hochul pitched a one-percentage-point increase in the corporate tax rate for businesses with more than $10 million in taxable income, and a 10% withholding on the pass-through entity tax for people earning at least $2 million a year.
-
-The tax hikes would generate &quot;recurring, sustainable&quot; state aid, would go to fund free childcare, higher pay for city workers, housing, free buses and better city services, Mamdani said.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Trump administration moves to cut military ties with Canada as 50% auto tariffs loom</title>
-      <author>Ben Werschkul</author>
-      <description>Trump administration moves to cut military ties with Canada as 50% auto tariffs loom
-
-2026-12-09
-
-Por Ben Werschkul
-
-https://finance.yahoo.com/markets/article/trump-administration-moves-to-cut-military-ties-with-canada-as-50-auto-tariffs-loom-140658964.html
-
-The US Department of Defense has reportedly drafted new plans to remove the Canadian Armed Forces from US-led military exercises, a significant escalation of tensions just as trade talks between the nations to avert new end-of-year tariffs appear to have stalled.
-
-New reporting from the New York Times on Tuesday reveals plans to reverse decades of close cooperation with Canada on military matters and comes as President Trump has threatened new 50% tariffs on Canadian autos and auto parts at the end of this year.
-
-&quot;We have to take seriously everything President Trump says, including the mention of a possible increase in tariffs on autos and auto parts, in particular, on January 1,&quot; Janice Charette, Canada&#x27;s top trade negotiator, said at a recent conference in New York.
-
-Read more: 5 ways to tariff-proof your finances
-
-But the talks between Charette and her US counterparts have made little public progress, even after Trump and Canadian Prime Minister Mark Carney sat down together last month in China.
-
-The two discussed trade issues but made no other apparent progress beyond a pledge from Carney to continue talking.
-
-The trade relationship between the US and Canada has often seemed headed in the wrong direction since this summer, when Trump banned imports of Canadian dairy products, motorcycles, and some alcoholic beverages and raised tariffs on other goods — moves immediately matched by retaliatory Canadian tariffs.
-
-Trump also announced his plans in August for 50% tariffs on autos and auto parts in a threat that, for now, the president has only made on Truth Social and without formal government action.
-
-Trump has also mused about ending &quot;all trade with Canada&quot; and taken punitive actions, including an effort to rename Lake Ontario.
-
-The breakdown has spurred quiet talks to repair the economic relationship between the two top trading partners. There were some signs of progress in October, but there has been less evidence in recent weeks that the standoff can be averted before the end of the year.
-
-Charette and other negotiators are looking toward next week, when Trump and Carney could cross paths again at a G20 Leaders&#x27; Summit in Miami.
-
-Carney previously promised that Canada &quot;will do whatever it takes for as long as it takes&quot; to avoid what he called a bad deal with the US. He previously told the New York Times he had braced for military action by the US against Canada.
-
-In Tuesday&#x27;s story, the Trump administration charges that Canada is underinvested in defense. Canada is expected to decide between US and European companies soon on a major fighter jet order.
-
-US goods exports to Canada in 2025 totaled $333.6 billion, while US imports from Canada totaled $381.9 billion, according to Trump&#x27;s trade representative.
-
-Ben Werschkul is a Washington correspondent for Yahoo Finance.</description>
-      <content:encoded><![CDATA[<p>Trump administration moves to cut military ties with Canada as 50% auto tariffs loom</p><p>2026-12-09</p><p>Por Ben Werschkul</p><p>https://finance.yahoo.com/markets/article/trump-administration-moves-to-cut-military-ties-with-canada-as-50-auto-tariffs-loom-140658964.html</p><p>The US Department of Defense has reportedly drafted new plans to remove the Canadian Armed Forces from US-led military exercises, a significant escalation of tensions just as trade talks between the nations to avert new end-of-year tariffs appear to have stalled.</p><p>New reporting from the New York Times on Tuesday reveals plans to reverse decades of close cooperation with Canada on military matters and comes as President Trump has threatened new 50% tariffs on Canadian autos and auto parts at the end of this year.</p><p>&quot;We have to take seriously everything President Trump says, including the mention of a possible increase in tariffs on autos and auto parts, in particular, on January 1,&quot; Janice Charette, Canada&#x27;s top trade negotiator, said at a recent conference in New York.</p><p>Read more: 5 ways to tariff-proof your finances</p><p>But the talks between Charette and her US counterparts have made little public progress, even after Trump and Canadian Prime Minister Mark Carney sat down together last month in China.</p><p>The two discussed trade issues but made no other apparent progress beyond a pledge from Carney to continue talking.</p><p>The trade relationship between the US and Canada has often seemed headed in the wrong direction since this summer, when Trump banned imports of Canadian dairy products, motorcycles, and some alcoholic beverages and raised tariffs on other goods — moves immediately matched by retaliatory Canadian tariffs.</p><p>Trump also announced his plans in August for 50% tariffs on autos and auto parts in a threat that, for now, the president has only made on Truth Social and without formal government action.</p><p>Trump has also mused about ending &quot;all trade with Canada&quot; and taken punitive actions, including an effort to rename Lake Ontario.</p><p>The breakdown has spurred quiet talks to repair the economic relationship between the two top trading partners. There were some signs of progress in October, but there has been less evidence in recent weeks that the standoff can be averted before the end of the year.</p><p>Charette and other negotiators are looking toward next week, when Trump and Carney could cross paths again at a G20 Leaders&#x27; Summit in Miami.</p><p>Carney previously promised that Canada &quot;will do whatever it takes for as long as it takes&quot; to avoid what he called a bad deal with the US. He previously told the New York Times he had braced for military action by the US against Canada.</p><p>In Tuesday&#x27;s story, the Trump administration charges that Canada is underinvested in defense. Canada is expected to decide between US and European companies soon on a major fighter jet order.</p><p>US goods exports to Canada in 2025 totaled $333.6 billion, while US imports from Canada totaled $381.9 billion, according to Trump&#x27;s trade representative.</p><p>Ben Werschkul is a Washington correspondent for Yahoo Finance.</p>]]></content:encoded>
-      <pubDate>Wed, 09 Dec 2026 12:09:33 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-09_Trump_administration_moves_to_cut_military_ties_with_Canada_as_50_auto_tariffs_loom.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-09_Trump_administration_moves_to_cut_military_ties_with_Canada_as_50_auto_tariffs_loom.mp3" length="1735830" type="audio/mpeg"/>
-      <itunes:duration>00:03:09</itunes:duration>
-      <itunes:author>Ben Werschkul</itunes:author>
-      <itunes:summary>Trump administration moves to cut military ties with Canada as 50% auto tariffs loom
-
-2026-12-09
-
-Por Ben Werschkul
-
-https://finance.yahoo.com/markets/article/trump-administration-moves-to-cut-military-ties-with-canada-as-50-auto-tariffs-loom-140658964.html
-
-The US Department of Defense has reportedly drafted new plans to remove the Canadian Armed Forces from US-led military exercises, a significant escalation of tensions just as trade talks between the nations to avert new end-of-year tariffs appear to have stalled.
-
-New reporting from the New York Times on Tuesday reveals plans to reverse decades of close cooperation with Canada on military matters and comes as President Trump has threatened new 50% tariffs on Canadian autos and auto parts at the end of this year.
-
-&quot;We have to take seriously everything President Trump says, including the mention of a possible increase in tariffs on autos and auto parts, in particular, on January 1,&quot; Janice Charette, Canada&#x27;s top trade negotiator, said at a recent conference in New York.
-
-Read more: 5 ways to tariff-proof your finances
-
-But the talks between Charette and her US counterparts have made little public progress, even after Trump and Canadian Prime Minister Mark Carney sat down together last month in China.
-
-The two discussed trade issues but made no other apparent progress beyond a pledge from Carney to continue talking.
-
-The trade relationship between the US and Canada has often seemed headed in the wrong direction since this summer, when Trump banned imports of Canadian dairy products, motorcycles, and some alcoholic beverages and raised tariffs on other goods — moves immediately matched by retaliatory Canadian tariffs.
-
-Trump also announced his plans in August for 50% tariffs on autos and auto parts in a threat that, for now, the president has only made on Truth Social and without formal government action.
-
-Trump has also mused about ending &quot;all trade with Canada&quot; and taken punitive actions, including an effort to rename Lake Ontario.
-
-The breakdown has spurred quiet talks to repair the economic relationship between the two top trading partners. There were some signs of progress in October, but there has been less evidence in recent weeks that the standoff can be averted before the end of the year.
-
-Charette and other negotiators are looking toward next week, when Trump and Carney could cross paths again at a G20 Leaders&#x27; Summit in Miami.
-
-Carney previously promised that Canada &quot;will do whatever it takes for as long as it takes&quot; to avoid what he called a bad deal with the US. He previously told the New York Times he had braced for military action by the US against Canada.
-
-In Tuesday&#x27;s story, the Trump administration charges that Canada is underinvested in defense. Canada is expected to decide between US and European companies soon on a major fighter jet order.
-
-US goods exports to Canada in 2025 totaled $333.6 billion, while US imports from Canada totaled $381.9 billion, according to Trump&#x27;s trade representative.
-
-Ben Werschkul is a Washington correspondent for Yahoo Finance.</itunes:summary>
     </item>
   </channel>
 </rss>
