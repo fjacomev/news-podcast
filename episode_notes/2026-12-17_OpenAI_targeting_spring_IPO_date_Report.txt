@@ -1,0 +1,33 @@
+OpenAI targeting spring IPO date: Report
+
+2026-12-17
+
+Por Daniel Howley
+
+https://finance.yahoo.com/technology/article/openai-targeting-spring-ipo-date-report-180520455.html
+
+OpenAI (OPAI.PVT) is targeting a spring 2027 initial public offering, months after rival Anthropic went public in November.
+
+According to The Information, OpenAI executives have discussed filing IPO documents in late February, setting up the potential spring debut, though timing could change depending on market factors.
+
+OpenAI filed its confidential paperwork to go public in June, just days after Anthropic (ANT) filed its own documents.
+
+The ChatGPT developer is widely expected to begin trading with a market valuation north of $1 trillion, making it the third such IPO in a year, following Anthropic and SpaceX (SPCX).
+
+All eyes, however, will be on OpenAI's S-1 paperwork, which will provide deeper insights into the company's financials.
+
+In November, CFO Sarah Friar told Deirdre Bosa that third quarter sales rose 50% quarter over quarter to $10 billion, giving the company an annualized revenue run rate of $50 billion.
+
+Earlier this month, however, the Wall Street Journal reported that OpenAI was trailing internal revenue targets for the fourth quarter after its previous model, GPT-6.2, failed to meet performance expectations. The company has since released GPT-6.3 to address those issues.
+
+The product has received rave reviews so far, providing the company with a needed win after GPT-6.2.
+
+The Sam Altman-led OpenAI initially made a heavy push into the consumer market with the launch of ChatGPT, aiming to use advertising to scale its business.
+
+But after Anthropic's success in the enterprise space, OpenAI pivoted, expanding its own enterprise offerings to better stack up against its chief competitor.
+
+And while business sales have quickly caught up with consumer sales, the Journal says the company fell 42% short of its targets.
+
+On Monday, OpenAI launched its new Skydive software, which allows users to control their computers primarily with voice.
+
+Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.

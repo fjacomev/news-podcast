@@ -1,0 +1,25 @@
+DOJ Says ‘Legacy System’ Was Impacted in Cybersecurity Incident
+
+2026-12-17
+
+Por Jimmy Jenkins
+
+https://finance.yahoo.com/technology/ai/articles/doj-says-legacy-system-impacted-201352481.html
+
+(Bloomberg) -- The US Justice Department said one of its "legacy" systems was impacted in a recent cybersecurity incident but that there had been no significant service disruption.
+
+Most Read from Bloomberg
+
+A department spokesperson did not identify the system at issue but said it was being decommissioned and had been taken offline.
+
+Forbes reported earlier on Wednesday that the Justice Department had been hit by an artificial intelligence-powered cyberattack. The magazine cited cybersecurity researcher who said they alerted the government to the hack last week.
+
+The researchers told Forbes the attackers targeted the Justice Department's alerts system and stole data on federal law enforcement personnel.
+
+Concerns about hackers using AI to exploit vulnerabilities in older, widely used software systems have grown in recent weeks. A number of other US government agencies have also reportedly had their systems penetrated, and asset manager Principal Financial Group Inc. said it was the victim of a cyberattack that left employees of many companies unable to access their retirement accounts for days.
+
+--With assistance from Chris Strohm and Jake Bleiberg.
+
+Most Read from Bloomberg Businessweek
+
+2026 Bloomberg L.P.

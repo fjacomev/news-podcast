@@ -1,0 +1,29 @@
+Cybersecurity experts say don't panic about recent AI announcements
+
+2026-12-17
+
+Por Daniel Howley
+
+https://finance.yahoo.com/technology/article/cybersecurity-experts-say-dont-panic-about-recent-ai-announcements-185251349.html
+
+A string of AI-assisted hacks, including on NASA and the Department of Energy, coupled with a warning from the National Security Agency (NSA) urging companies and government agencies to upgrade to stronger data encryption standards, is raising fears of dangerous future cyberattacks.
+
+Last month's breakdown in the Federal Aviation Administration's communications system that led to a nationwide ground stop and Microsoft's (MSFT) Outlook outage, which were not caused by hacks, have nonetheless added to the confusion.
+
+But experts say there's no reason to panic and that, for now, the real danger is upgrading systems too quickly to deal with advanced cyberattacks, inadvertently breaking them in the process.
+
+Post-quantum push
+
+AI-powered hacks are a problem. The technology provides middling hackers with the extra boost needed to break into systems that they otherwise wouldn't be able to crack. That's because AI is able to quickly comb through code to find flaws that would previously take a person far longer.
+
+On Dec 2., the NSA released a warning calling on government agencies and companies that do work with the government to upgrade to what is known as post-quantum cryptography, a form of data encryption designed specifically to be protect against hacks from future high-powered quantum computers.
+
+Quantum computers are specialized machines that, while still in development, promise to perform tasks in hours or days that would take a standard computer hundreds or even thousands of years to complete.
+
+While quantum computers aren't readily available or capable of running any useful tasks yet, experts decided to get ahead of the day when they will be. That's where post-quantum encryption comes in. It's a form of cryptography designed to withstand attacks using even quantum computers.
+
+Shortly after the NSA's statement, Anthropic and OpenAI released their own notices saying that they independently found flaws in the encryption that protects the internet using their own unreleased AI models, which prompted the government's warning.
+
+"Because of advanced AI results, we need to move at some point soon to [post-quantum] cryptography," Ian Miers, assistant professor of computer science at the University of Maryland specializing in cryptography, told Yahoo Finance.
+
+Noah Stephens-Davidowitz, an associate professor of computer science at Cornell University, told Yahoo Finance that because the government, Anthropic (ANT), and OpenAI (OPAI.PVT) provided a vague explanation of the threat to current encryption standards, it's difficult to know exactly what the companies discovered, but it likely involved some kind of attack using AI and standard computers.

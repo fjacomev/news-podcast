@@ -1,0 +1,45 @@
+Nvidia's board faces growing scrutiny over the decision to reinstate Jensen Huang
+
+2026-12-17
+
+Por Jake Conley
+
+https://finance.yahoo.com/technology/article/nvidias-board-faces-growing-scrutiny-over-the-decision-to-reinstate-jensen-huang-193641996.html
+
+Nvidia's (NVDA) board of directors is facing mounting scrutiny as Congress bears down on the group's decision to reinstate CEO Jensen Huang only 11 days after accepting his resignation.
+
+While much of the congressional and media scrutiny surrounding Nvidia has focused on Huang's affair with suspected Chinese intelligence asset Alice Huang, lawmakers are increasingly turning their attention to the conduct of the board itself, including its communications with the Trump administration in the days preceding Huang's return.
+
+At issue is what changed for the board in those intervening 11 days, what prompted the board to reverse its publicly stated position, and what role the Trump administration played in that reversal.
+
+Harvey Jones, chairman of Nvidia's board, said on the company's third-quarter earnings call in November — which occurred between Huang's resignation and reinstatement — that the board of directors had accepted Huang's resignation after "disclosure of personal behavior inconsistent with the company's code of conduct, standards and cultural norms," and that the board "does not intend to reinstate Jensen as CEO."
+
+"While this was an unexpected transition, the Board acted deliberately and in the best interest of the company's employees, customers, partners and shareholders," Jones said.
+
+Several days later, Jones and the other 10 members of Nvidia's board reappointed Huang as chief executive of one of the world's most critical companies for both technological progress and national security.
+
+The board's acknowledgment of discussions with senior US government officials has become a focal point for lawmakers seeking to establish who within the administration weighed in on Huang's reinstatement, what assurances those officials provided, and how their involvement informed the board's decision.
+
+The board of directors said in a statement announcing Huang's reinstatement that after speaking with him, the board was "satisfied with respect to Mr. Huang's candor and ability to lead NVIDIA." Nvidia's board also noted that its members had "received input from senior levels of the United States government," which provided the board confidence that Huang's reinstatement posed "no national security risk."
+
+The circumstances surrounding that reversal have emerged as a separate line of inquiry on Capitol Hill, where lawmakers have expressed interest in questioning the directors responsible for the decision, rather than Huang himself.
+
+Senator Peter Ricketts (R-Ne.) called during Huang's hearing before the Senate Banking Committee for Congress to "subpoena the board members and bring them in to find out exactly what they said with regard to this whole deal." Senator Tim Scott (R-S.C.), chairman of the powerful committee, said he and ranking member Elizabeth Warren, the Democratic senator from Massachusetts, agreed with the idea.
+
+Lawmakers are also seeking a record of the board's deliberations and its communications with the Trump administration.
+
+Senator Cory Booker (D-N.J.) has set a deadline of Wednesday, Dec. 16, for the company to turn over all internal communications and records related to the board's decision to reinstate the embattled CEO, and to name all federal officials who spoke with the company about Huang's reinstatement.
+
+Huang said during his public testimony before the Senate Banking Committee that he spoke with both President Trump and Vice President JD Vance during the 11 days in which he wasn't serving as Nvidia's CEO. Huang told Senator Mark Warner (D-Va.) that Vance had offered to facilitate conversations between Nvidia's board and administration officials, who were prepared to reassure directors that Huang's reinstatement posed no national security risk.
+
+Director of National Intelligence Jay Clayton connected a lawyer representing Nvidia with Vance's national security adviser Cliff Sims during Huang's removal period, the New York Times reported. President Trump and Attorney General Todd Blanche have both maintained that Huang is not under investigation, and that they have no evidence of illegal actions by the Nvidia CEO.
+
+"The Administration's intervention to restore the leader of the dominant AI chipmaker raises serious competition and monopoly concerns," Booker, ranking member of the Senate subcommittee on antitrust, competition policy, and consumer rights, wrote in a letter on Nov. 25. "When a dominant firm's leadership decisions move markets this sharply, the firm gains leverage over the officials responsible for holding it accountable."
+
+The board is also facing scrutiny over its conduct prior to Huang's resignation, including when its members first became aware of his relationship with Alice Huang and how they responded to that information.
+
+New York Attorney General Letitia James on Wednesday opened an investigation into Nvidia, subpoenaing the company for information surrounding what the board knew of Huang's affair with Alice Huang, per the Wall Street Journal. The question of when the board became aware of the relationship has also surfaced in at least two of Huang's three congressional hearings.
+
+Nvidia didn't respond to questions about whether the company has yet complied with Booker's request. Booker's office also didn't respond to requests for comment or questions on whether Nvidia has contacted his office about the letter.
+
+Follow Jake Conley on X @byjakeconley or email him at jake.conley@yahooinc.com.

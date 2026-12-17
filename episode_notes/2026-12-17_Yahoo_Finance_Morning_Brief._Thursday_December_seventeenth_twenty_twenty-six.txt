@@ -1,0 +1,77 @@
+Yahoo Finance Morning Brief. Thursday, December seventeenth, twenty twenty-six.
+
+2026-12-17
+
+Por Texto propio
+
+Yahoo Finance Morning Brief. Thursday, December seventeenth, twenty twenty-six.
+
+Article one.
+
+The next chapter in Nvidia's scandal starts today.
+
+The Nvidia, Megaspeed, Huang scandal, after simmering a bit, is about to come to another boil as Commerce Secretary Howard Lutnick is set to answer questions about the Trump administration's role in the affair, including chip export controls and specifics regarding C E O Jensen Huang's reinstatement.
+
+It may get zesty: This is the guy who, when changing his mind to go before lawmakers, posted L F G. Things got interesting even with a cowed and polite Jensen Huang. Add Lutnick's pugilistic personality, and you have some appointment viewing. Follow along live with us at nine a.m. Eastern time.
+
+Congress has a lot of China hawks, and the past few weeks of admissions that chip smuggling was going on and Huang's more than one hundred I don't knows didn't improve their mood. The fact that we just learned that the C E O had more affairs with foreign nationals can't have helped.
+
+We're expecting a significant amount of finger-pointing at other Trump cabinet members like Treasury Secretary Scott Bessent, as well as Gina Raimondo, Lutnick's predecessor. And even Anthropic C E O Dario Amodei, who is a big target of Lutnick's tweets lately, as the Commerce Secretary suggested Amodei is trying to undermine him.
+
+Lutnick's tweets, which serve as a preview of sorts of his defense, have a lot of buck-passing of the problems and claiming of the victories. If this all sounds chaotic, yes, it is, even if the collective consciousness decides that he's in the right. It's not looking that way, so far, but we don't get to decide.
+
+At the same time, Nvidia's board is under growing pressure. Congress is interested in Lutnick and other White House officials' communications with the board, and while the answers may not look great for Lutnick, they may look worse for the board, which emerged from the Huang hearings as another ripe bipartisan target.
+
+As if all of this wasn't enough, New York's attorney general opened an investigation of the Nvidia and Megaspeed affair.
+
+As you digest all of this, consider the stakes of it all, made bare by President Trump in our quote of the day. President Trump said at the G twenty on Tuesday evening: Certainly Nvidia hurt the economy. I watched what happened with Lehman Brothers. I watched Lehman take down a stock market. I don't want to be Herbert Hoover. I don't want to preside over a depression.
+
+Article two.
+
+Google's new agent may cannibalize its business. But it has a good reason to not care.
+
+Google is launching a new Gemini personal agent, placing it in direct competition with Meta and Open A I, and giving its users another way to tackle tasks online by offloading some of the responsibility to a machine.
+
+In classic Google fashion, Gemini Agent is another tool among a suite of the company's productivity offerings. It will be able to connect to other Google apps, including Calendar, Gmail, and Drive, and will have the capacity to sort through email, research products on the Web, and place calls for users.
+
+Gemini Agent's broader importance is what it means for the transition away from Google's legacy search product.
+
+Since the release of Google's A I Mode and A I overviews, analysts and investors have questioned whether the search giant's substantial efforts to reorient itself around A I would cannibalize the business that made it into a tech giant in the first place.
+
+Google executives insist that its A I services have huge potential and enhance the user experience. And that, even in a new paradigm where A I powered conversations and agent takeovers supplant the traditional search engine, Google's core advertising business will thrive.
+
+Many analysts, including Bank of America, agree. For many reasons, but most of all, because Google knows what it's doing when the future of tech gets murky.
+
+Article three.
+
+Amazon's betting billions on laser chips.
+
+Everyone's constantly on the lookout for the next picks and shovels part of the boom du jour, especially if there are doubts or difficulties in investing in the new tech itself.
+
+The A I boom has dozens of versions of this trade, from land, power, and water to G P Us, C P Us, memory, and metals.
+
+The latest bottleneck Amazon's going after isn't about more computing muscle for A I but rather something more basic: better pipes.
+
+The internet, as the bit goes, is still essentially a series of tubes, and ultimately the A I era's astronomical data demands necessitate an Autobahn-like superhighway.
+
+Which is why Amazon has a new thing that sounds like an Austin Powers bit: laser chips. The company just did a multibillion-dollar deal with S T Microelectronics, in which its chips will integrate with lasers. The obvious parallel here is fiber optics versus more expensive metal, copper, wires, as lasers literally travel at the universe's speed limit, three hundred thousand kilometers per second.
+
+Other companies, Nvidia included, have been increasingly interested in connectivity in addition to processing power, but the Amazon deal underscores both the tech bottleneck and the broadening of the growth opportunities in the A I build-out, which still has considerable momentum, despite its recent turbulence.
+
+Article four.
+
+A springtime I P O for Open A I?
+
+Anthropic and Open A I both filed confidentially with the S E C over the summer.
+
+And while one is live trading on the Nasdaq, reports suggest that the other is now considering dropping its S one in February with an eye on a spring market debut.
+
+The tale of two frontier A Is, indeed.
+
+The A I trade may have its challenges, and Anthropic's wild first week was a dual reminder that you never really know the seas you're setting off into, and that while things are choppy, it's now had a pretty solid run that's seen its market cap grow over thirty percent to one point seven billion dollars.
+
+The companies' very different timelines to I P O are an open invitation to speculation about revenue challenges, investments, plans, and more.
+
+But Open A I might appreciate the extra time. If there's one thing that's obvious from this week's new products from Google and Open A I, it's just how frontier all of this really is, beyond the actual A I capabilities: How people might use this stuff. Who cares. Who doesn't care. Who can make it sell, and at what prices.
+
+End of the Morning Brief.

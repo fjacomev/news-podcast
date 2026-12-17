@@ -1,0 +1,27 @@
+Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement
+
+2026-12-17
+
+Por Jody Godoy
+
+https://finance.yahoo.com/technology/ai/articles/exclusive-google-pay-1-billion-154453529.html
+
+By Jody Godoy
+
+Dec 16 (Reuters) - Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed.
+
+Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. The settlement, first reported by Reuters, responds to a wave of criticism from parents and schools as the rise of AI has stoked concern that it will harm education and has shifted approaches to learning.
+
+The settlement, which is the largest to date under the Children's Online Privacy Protection Act, "highlights the high price companies will pay when they try to take control away from parents about their children's online interactions," said Christopher Mufarrige, who leads the FTC's consumer protection enforcement and was named to the commission by President Donald Trump.
+
+Google confirmed in a blog post on Wednesday that it will allow K-12 school administrators globally to choose a version of search that does not have AI overviews, AI mode, or lens. The version would still allow student access to web search, images, videos, news and Google books. Parents will be able to access the same controls for their children's accounts via Family Link, Google's parental controls app.
+
+"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students," Chris Phillips, an executive who oversees Google's education technology offerings, said in the post.
+
+Google did not admit to the allegations as part of the settlement.
+
+GOOGLE QUIETLY LAUNCHED GEMINI FOR KIDS UNDER 13, FTC SAYS
+
+The settlement filed in California federal court on Wednesday resolves the FTC's claims that Google deceptively rolled out its Gemini chatbot to users under 13 without seeking parental consent and violated the law restricting how companies gather online data on children.
+
+In 2024, Google executives decided to roll out a version of Gemini meant for teens to users under 13, despite internal recognition that children's accounts would need more safeguards, the FTC said in court documents.
