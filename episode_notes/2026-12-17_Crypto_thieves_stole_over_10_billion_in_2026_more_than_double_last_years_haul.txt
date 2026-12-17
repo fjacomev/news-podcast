@@ -1,0 +1,31 @@
+Crypto thieves stole over $10 billion in 2026, more than double last year's haul
+
+2026-12-17
+
+Por David Hollerith
+
+https://finance.yahoo.com/markets/crypto/article/crypto-thieves-stole-over-10-billion-in-2026-more-than-double-last-years-haul-140000886.html
+
+Crypto thieves had their biggest year yet in 2026.
+
+From the beginning of January through the start of December, cyberattackers stole over $10 billion in total value, more than double the $4.34 billion they nabbed in all of 2025, according to the latest findings from blockchain analytics firm Chainalysis.
+
+While the majority of this year's stolen funds came down to the industry's largest hack ever when attackers stole $6.3 billion from Binance in late October, the sheer number of attacks is striking. It arrives as crypto protocols and firms are facing heightened urgency to safeguard digital assets ahead of the looming threat of AI-accelerated advances in quantum computing.
+
+"It's hard to argue with the numbers," Chainalysis head of research Eric Jardine said in an interview. "Vulnerabilities reached sort of an epic proportion during the course of the year."
+
+Read more: How to keep your crypto safe
+
+Even after excluding the five biggest hacks of each year, the amount of crypto stolen by hackers rose 58% from last year to $1.37 billion through Dec. 7, according to a separate report published Monday by blockchain analytics firm TRM Labs.
+
+While economically viable quantum computing has recently surfaced as a far greater risk to crypto security that could be coming sooner than expected, researchers have also found evidence to suggest that AI tools may have acted as a meaningful contributor to a range of hacking activity this year.
+
+This year's number of hacks nearly tripled from 2025, with specific code-related crypto software exploits spiking following major releases of open-weight AI models, according to Chainalysis.
+
+Researchers at both firms suspect AI could be making smaller thefts more economically worthwhile for hackers by reducing the time and effort required to uncover software vulnerabilities. The median amount stolen per attack has also fallen from $640,000 to $125,000, according to TRM.
+
+One such incident, in which hackers made off with $116 million, involved cracking a five-year-old software vulnerability in a hardware wallet made by crypto wallet firm Coldcard that had reportedly survived at least 15 security reviews.
+
+Once nabbed, some attackers also clearly moved stolen crypto at a far faster rate than humans can manage manually, Chainalysis' Jardine said. Following the Binance hack, the average amount of time stolen stablecoins remained in North Korea-linked wallets before being moved to other addresses plummeted from roughly one day to 29 minutes.
+
+All told, the North Korean regime is suspected of stealing nearly $8 billion across 41 attacks this year, according to Chainalysis. The country's share of losses has climbed roughly 15% in 2021 to 86% this year based on the same assumptions.
