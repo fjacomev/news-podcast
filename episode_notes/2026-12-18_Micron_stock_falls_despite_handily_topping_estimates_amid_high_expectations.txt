@@ -1,0 +1,25 @@
+Micron stock falls despite handily topping estimates amid high expectations
+
+2026-12-18
+
+Por Aaron McDade
+
+https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html
+
+Micron (MU) stock is falling after the memory chip giant beat estimates in its latest earnings report, but the chipmaker may not have delivered the lofty guidance investors were looking for.
+
+After Thursday's closing bell, Micron said it earned an adjusted $39.93 per share in its fiscal first quarter. Those profits came on revenue of $63.61 billion, soaring more than 360% year over year. Analysts had expected adjusted earnings per share of $38.44 on revenue of $62.16 billion.
+
+For the second quarter, Micron said it expects revenue to come in between $66.5 billion and $69.5 billion, with the $68 billion midpoint of that range narrowly topping the $67.38 billion analyst consensus. Adjusted earnings per share are forecast to be $42.50 to $44.50, also narrowly beating the $42.25 that analysts currently project.
+
+Micron shares fell 6% in premarket trading on Friday following the results. They closed Thursday's session up 7% after unveiling a $25 billion investment plan for a new manufacturing facility in New York.
+
+CEO Sanjay Mehrotra said in Thursday's earnings call that the company has sold out of its entire high-bandwidth memory (HBM) supply for next year. He added that the company sees "supply-demand conditions remaining tight" in the memory industry for at least the next two years.
+
+Investors may have been hoping for more from Micron's forecasts amid the ongoing memory shortage, and some investors may also be looking to take profits, with the stock up 20% over the last five sessions and 200% for the year heading into today's report. Some investors and analysts have also raised questions about how long Micron can sustain its rapid growth as it signs more long-term deals with customers.
+
+The stock has recently gotten a boost from investors hoping Micron will restart stock buybacks. In Thursday's release, Micron said its board has approved a massive increase to its buyback program of over $36 billion. A two-year pause in buybacks the company agreed to in order to receive CHIPS Act funding expired on Dec. 9.
+
+CFO Mark Murphy said Thursday that Micron has already bought back $19 billion of its own shares since Dec. 9, and said the buyback program's total value currently stands at $52 billion
+
+Rapid growth in AI demand for the advanced memory chips and data storage devices made by Micron and its rivals has created a shortage in the industry, driving prices for data center and consumer hardware to record highs. That has led to skyrocketing sales and profits for Micron and others while they invest in increasing production to meet demand.

@@ -1,0 +1,33 @@
+Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang
+
+2026-12-18
+
+Por Daniel Howley
+
+https://finance.yahoo.com/technology/article/sen-banks-calls-for-department-of-justice-to-investigate-nvidia-ceo-jensen-huang-181551756.html
+
+Sen. Jim Banks (R-Ind.) called for the Department of Justice (DOJ) to investigate Nvidia (NVDA) CEO Jensen Huang.
+
+Banks made the comment while questioning Commerce Secretary Howard Lutnick during a Senate Banking Committee hearing on Thursday about the Nvidia chip smuggling scandal.
+
+"You realize how crazy this is," Banks said to Lutnick, who was testifying about chip shipments to China.
+
+"The biggest corporation in the world, maybe the most powerful CEO in the world, has an affair with the CEO of Megaspeed, who's illegally trafficking billions of dollars of chips that he makes to China, our biggest adversary. Why would the DOJ not investigate that?" Banks asked.
+
+Lutnick responded, saying, "Sounds suspicious and worthy of investigation."
+
+The Justice Department subpoenaed Nvidia earlier this month as a witness in its investigation into chip smuggling.
+
+The Commerce Secretary testified for more than two hours about his oversight of the department and what he did to stop illegal chip shipments to China.
+
+Throughout his testimony, Lutnick repeatedly stated that he believes Alice Huang, the former Megaspeed executive and suspected Chinese spy with whom Jensen Huang had an affair, will soon be indicted by the Justice Department.
+
+Attorney General Todd Blanche, however, said he had no knowledge of an impending indictment.
+
+Last week, the Justice Department unsealed a superseding indictment in its chip smuggling investigation, charging Shuwei "Sam" Shao with working alongside Super Micro co-founder Yih-Shyan "Wally" Liaw, and Super Micro (SMCI) employee Ruei-Tsang "Steven" Chang to divert billions of dollars of Nvidia processors to China.
+
+The indictment alleges that it follows an initial March 2026 indictment charging Liaw, Chang, and Ting-Wei "Willy" Sun with "conspiring to divert approximately $2.5 billion worth of … servers integrating Nvidia GPUs to China without a license to do so." Sun has since pleaded guilty to violating export control laws.
+
+Authorities allege that Liaw asked Sun if Megaspeed worked with Super Micro. When Sun told Liaw that Megaspeed couldn't pass Super Micro's internal compliance checks, Liaw told Sun to use a separate Japanese company to place orders for more than 1,000 servers with Nvidia chips.
+
+Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.
