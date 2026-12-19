@@ -1,0 +1,31 @@
+Micron's monster quarter came with a nasty surprise for AI investors
+
+2026-12-19
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/stocks/article/microns-monster-quarter-came-with-a-nasty-surprise-for-ai-investors-133516135.html
+
+Micron (MU) just reminded investors that tech companies remain full of surprises as they navigate the AI boom — some not great.
+
+The company is clearly making a fortune selling memory chips into the AI supercycle. Revenue hit $63.6 billion. Gross margins were a ridiculous 87%. Earnings came in at $39.93 a share.
+
+Revenue and earnings per share came in above the high end of management guidance. And yet the stock is getting hammered this morning by 6% and pressuring rivals Sandisk (SNDK) and SK Hynix (SKHY).
+
+That's because investors heard something they really didn't want to hear: Micron's CEO is seeing cracks in demand, particularly in the NAND business, and some of those cracks have nothing to do with AI.
+
+CEO Sanjay Mehrotra pointed to export controls, licensing requirements, data center financing and regulations, and weakness among consumers as headwinds on the earnings call. China is an acute problem, with softer demand for smartphones and PCs.
+
+As Mehrotra put it, those pressures are affecting near-term demand, "and certainly more so in NAND versus DRAM."
+
+The AI trade has been built around seemingly insatiable demand for chips, memory, and computing power. Now Micron is saying that parts of its business are feeling the pinch from a weaker consumer and a tougher environment for data center spending.
+
+Wedbush analysts warned investors should now focus on Micron's "recent deterioration in certain fundamentals, especially for NAND." They also called the commentary a potential red flag for SanDisk, which is much more exposed to flash memory.
+
+KeyBanc wasn't exactly handing out party favors either. It cut its price target on Micron to $1,000 from $1,750 and lowered earnings estimates.
+
+Both of these banks are on the mark in their assessments. So much for Micron's stock being silly cheap at under 5 times estimated forward earnings.
+
+Yes, the company has a monster high-bandwidth memory business, and 2027 production is sold out. That's the bull case. The problem is that investors were already paying for a lot of good news.
+
+Memory is a cyclical business. Demand doesn't move in a straight line, and neither do earnings. Is Micron a value trap? Looks like it's sitting there today.
