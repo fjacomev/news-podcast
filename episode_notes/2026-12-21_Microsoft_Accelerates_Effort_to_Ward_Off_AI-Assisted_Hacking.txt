@@ -1,0 +1,25 @@
+Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking
+
+2026-12-21
+
+Por Matt Day
+
+https://finance.yahoo.com/technology/ai/articles/microsoft-accelerates-effort-ward-off-170000579.html
+
+(Bloomberg) -- Microsoft Corp. is accelerating efforts to harden its systems in an attempt to ward off AI-assisted hacking that could one day crack conventional encryption.
+
+Most Read from Bloomberg
+
+The world's largest software maker now aims to encrypt its critical products and services with so-called post-quantum cryptographic techniques by the end of next year, Microsoft said on Friday. Previously, it had targeted 2029 for the rollout.
+
+"We hold a lot of sensitive data, and that's what makes us take this so seriously and try to get ahead of this as quickly as possible," said Mark Russinovich, chief technology officer and deputy chief information security officer for the company's Azure cloud unit. "We view it as existential that we have to."
+
+Earlier this week, Amazon.com Inc.'s cloud division said it aimed to have its own services encrypted with post-quantum techniques by the end of March.
+
+Driving the haste is the fear that AI models could upend current encryption, which essentially protects data with math problems long considered almost impossible to solve. The industry was already preparing for a day when quantum computers would break conventional techniques, but that timeline has shifted as AI tools become adept at mathematical reasoning.
+
+Microsoft, Amazon and seven other leading technology companies and AI labs released a rare joint statement earlier this month urging organizations to speed their adoption of post-quantum cryptography. The National Security Agency, which echoed those warnings, has held classified briefings this month on encryption developments with technology and cybersecurity firms, Bloomberg has reported.
+
+It's the second time this year that Microsoft has accelerated its encryption work. In June, the company laid out a target of 2029 — moved up from 2033 — for a post-quantum cryptography rollout, based on its assessment of when commercially viable quantum computers would arrive.
+
+"Do we know about some flaw that AI has discovered in classical cryptography that says it's broken? No," Russinovich said. "So we don't want people to walk away and go, 'It's broken.'" But AI tools have uncovered weaknesses unrelated to encryption in existing software that have led to widespread disruptions.

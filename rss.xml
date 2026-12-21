@@ -7,7 +7,7 @@
     <link>https://fjacomev.github.io/news-podcast</link>
     <description>Podcast personal de noticias, leido en voz local</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:18:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:33:12 GMT</lastBuildDate>
     <image>
       <url>https://fjacomev.github.io/news-podcast/cover.jpg</url>
       <title>Fernando AI News</title>
@@ -18,6 +18,771 @@
     <itunes:summary>Podcast personal de noticias, leido en voz local</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
+
+    <item>
+      <title>Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking</title>
+      <author>Matt Day</author>
+      <description>Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking
+
+2026-12-21
+
+Por Matt Day
+
+https://finance.yahoo.com/technology/ai/articles/microsoft-accelerates-effort-ward-off-170000579.html
+
+(Bloomberg) -- Microsoft Corp. is accelerating efforts to harden its systems in an attempt to ward off AI-assisted hacking that could one day crack conventional encryption.
+
+Most Read from Bloomberg
+
+The world&#x27;s largest software maker now aims to encrypt its critical products and services with so-called post-quantum cryptographic techniques by the end of next year, Microsoft said on Friday. Previously, it had targeted 2029 for the rollout.
+
+&quot;We hold a lot of sensitive data, and that&#x27;s what makes us take this so seriously and try to get ahead of this as quickly as possible,&quot; said Mark Russinovich, chief technology officer and deputy chief information security officer for the company&#x27;s Azure cloud unit. &quot;We view it as existential that we have to.&quot;
+
+Earlier this week, Amazon.com Inc.&#x27;s cloud division said it aimed to have its own services encrypted with post-quantum techniques by the end of March.
+
+Driving the haste is the fear that AI models could upend current encryption, which essentially protects data with math problems long considered almost impossible to solve. The industry was already preparing for a day when quantum computers would break conventional techniques, but that timeline has shifted as AI tools become adept at mathematical reasoning.
+
+Microsoft, Amazon and seven other leading technology companies and AI labs released a rare joint statement earlier this month urging organizations to speed their adoption of post-quantum cryptography. The National Security Agency, which echoed those warnings, has held classified briefings this month on encryption developments with technology and cybersecurity firms, Bloomberg has reported.
+
+It&#x27;s the second time this year that Microsoft has accelerated its encryption work. In June, the company laid out a target of 2029 — moved up from 2033 — for a post-quantum cryptography rollout, based on its assessment of when commercially viable quantum computers would arrive.
+
+&quot;Do we know about some flaw that AI has discovered in classical cryptography that says it&#x27;s broken? No,&quot; Russinovich said. &quot;So we don&#x27;t want people to walk away and go, &#x27;It&#x27;s broken.&#x27;&quot; But AI tools have uncovered weaknesses unrelated to encryption in existing software that have led to widespread disruptions.</description>
+      <content:encoded><![CDATA[<p>Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking</p><p>2026-12-21</p><p>Por Matt Day</p><p>https://finance.yahoo.com/technology/ai/articles/microsoft-accelerates-effort-ward-off-170000579.html</p><p>(Bloomberg) -- Microsoft Corp. is accelerating efforts to harden its systems in an attempt to ward off AI-assisted hacking that could one day crack conventional encryption.</p><p>Most Read from Bloomberg</p><p>The world&#x27;s largest software maker now aims to encrypt its critical products and services with so-called post-quantum cryptographic techniques by the end of next year, Microsoft said on Friday. Previously, it had targeted 2029 for the rollout.</p><p>&quot;We hold a lot of sensitive data, and that&#x27;s what makes us take this so seriously and try to get ahead of this as quickly as possible,&quot; said Mark Russinovich, chief technology officer and deputy chief information security officer for the company&#x27;s Azure cloud unit. &quot;We view it as existential that we have to.&quot;</p><p>Earlier this week, Amazon.com Inc.&#x27;s cloud division said it aimed to have its own services encrypted with post-quantum techniques by the end of March.</p><p>Driving the haste is the fear that AI models could upend current encryption, which essentially protects data with math problems long considered almost impossible to solve. The industry was already preparing for a day when quantum computers would break conventional techniques, but that timeline has shifted as AI tools become adept at mathematical reasoning.</p><p>Microsoft, Amazon and seven other leading technology companies and AI labs released a rare joint statement earlier this month urging organizations to speed their adoption of post-quantum cryptography. The National Security Agency, which echoed those warnings, has held classified briefings this month on encryption developments with technology and cybersecurity firms, Bloomberg has reported.</p><p>It&#x27;s the second time this year that Microsoft has accelerated its encryption work. In June, the company laid out a target of 2029 — moved up from 2033 — for a post-quantum cryptography rollout, based on its assessment of when commercially viable quantum computers would arrive.</p><p>&quot;Do we know about some flaw that AI has discovered in classical cryptography that says it&#x27;s broken? No,&quot; Russinovich said. &quot;So we don&#x27;t want people to walk away and go, &#x27;It&#x27;s broken.&#x27;&quot; But AI tools have uncovered weaknesses unrelated to encryption in existing software that have led to widespread disruptions.</p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 12:33:11 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Microsoft_Accelerates_Effort_to_Ward_Off_AI-Assisted_Hacking.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Microsoft_Accelerates_Effort_to_Ward_Off_AI-Assisted_Hacking.mp3" length="1338143" type="audio/mpeg"/>
+      <itunes:duration>00:02:25</itunes:duration>
+      <itunes:author>Matt Day</itunes:author>
+      <itunes:summary>Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking
+
+2026-12-21
+
+Por Matt Day
+
+https://finance.yahoo.com/technology/ai/articles/microsoft-accelerates-effort-ward-off-170000579.html
+
+(Bloomberg) -- Microsoft Corp. is accelerating efforts to harden its systems in an attempt to ward off AI-assisted hacking that could one day crack conventional encryption.
+
+Most Read from Bloomberg
+
+The world&#x27;s largest software maker now aims to encrypt its critical products and services with so-called post-quantum cryptographic techniques by the end of next year, Microsoft said on Friday. Previously, it had targeted 2029 for the rollout.
+
+&quot;We hold a lot of sensitive data, and that&#x27;s what makes us take this so seriously and try to get ahead of this as quickly as possible,&quot; said Mark Russinovich, chief technology officer and deputy chief information security officer for the company&#x27;s Azure cloud unit. &quot;We view it as existential that we have to.&quot;
+
+Earlier this week, Amazon.com Inc.&#x27;s cloud division said it aimed to have its own services encrypted with post-quantum techniques by the end of March.
+
+Driving the haste is the fear that AI models could upend current encryption, which essentially protects data with math problems long considered almost impossible to solve. The industry was already preparing for a day when quantum computers would break conventional techniques, but that timeline has shifted as AI tools become adept at mathematical reasoning.
+
+Microsoft, Amazon and seven other leading technology companies and AI labs released a rare joint statement earlier this month urging organizations to speed their adoption of post-quantum cryptography. The National Security Agency, which echoed those warnings, has held classified briefings this month on encryption developments with technology and cybersecurity firms, Bloomberg has reported.
+
+It&#x27;s the second time this year that Microsoft has accelerated its encryption work. In June, the company laid out a target of 2029 — moved up from 2033 — for a post-quantum cryptography rollout, based on its assessment of when commercially viable quantum computers would arrive.
+
+&quot;Do we know about some flaw that AI has discovered in classical cryptography that says it&#x27;s broken? No,&quot; Russinovich said. &quot;So we don&#x27;t want people to walk away and go, &#x27;It&#x27;s broken.&#x27;&quot; But AI tools have uncovered weaknesses unrelated to encryption in existing software that have led to widespread disruptions.</itunes:summary>
+    </item>
+
+    <item>
+      <title>Chip stocks&#x27; blistering $1.6 trillion rally has a dot-com echo — here&#x27;s what history says comes next: Chart of the Day</title>
+      <author>Jared Blikre</author>
+      <description>Chip stocks&#x27; blistering $1.6 trillion rally has a dot-com echo — here&#x27;s what history says comes next: Chart of the Day
+
+2026-12-21
+
+Por Jared Blikre
+
+https://finance.yahoo.com/technology/article/chip-stocks-blistering-16-trillion-rally-has-a-dot-com-echo--heres-what-history-says-comes-next-chart-of-the-day-110000159.html
+
+Chip stocks&#x27; blistering $1.6 trillion rally has a dot-com echo — here&#x27;s what history says comes next: Chart of the Day
+
+Chip stocks just did something they almost only did during the dot-com bust, and the weeks that followed were rarely kind. Their chart, at least, is finally giving bulls something to work with.
+
+The PHLX Semiconductor Index (^SOX) jumped 6% Wednesday and nearly 9% Thursday, with Nvidia (NVDA) leading the charge. A Yahoo Finance basket of 62 chip stocks added about $1.6 trillion in market value in those two days.
+
+Then Micron (MU) reported after the bell Thursday, topping Wall Street&#x27;s forecasts, saying its AI memory chips are sold out for 2027 and adding $36 billion to its buyback. The stock sank about 10% at the lows Friday morning, and SK Hynix (SKHY) wasn&#x27;t far behind, down over 5%.
+
+Back-to-back 5% gains are rare. As Bespoke Investment Group pointed out, this was only the 17th time since 1994, and 14 of those came between 1998 and 2002, when the dot-com boom turned to bust. The other two were November 2008 and May 2023.
+
+What came next usually tested investors&#x27; nerves. A week later, chip stocks were lower more often than not, and over the first two weeks, the typical pullback was about 4%. Only three of the 16 fell below their lows from the month before the rally, all during the 2000-2002 bust.
+
+The bull cases looked different from the start. In October 1998, October 1999, and October 2002, chips barely looked back, and they gained about 18% over the next two weeks.
+
+The wildest year since 2002
+
+Big days have been the norm for chip stocks in 2026. This year, the index has moved 5% or more in a single day 33 times, by Yahoo Finance calculations: 18 times up and 15 times down. That&#x27;s the most since 2002. Even in 2008, the year of the financial crisis, there were only 24.
+
+How investors feel about chips this year depends on when they bought shares. Semiconductor stocks are still up more than 40% this year, but they&#x27;re about 30% below their June record, and Nvidia stock was cut in half along the way.
+
+Technical hurdles overhead
+
+The semiconductor index has pushed up to 10,000 three times in the past month. Thursday, it finally closed clearly above that mark, at its highest since Nov. 12.
+
+The next hurdle sits around 10,500, near where the index bottomed in early July and stalled in late October. Below, the November lows around 8,500 are the line bulls need to hold.
+
+Not everyone is convinced. &quot;Semiconductors are in a clear downtrend, so any bounce would be a countertrend rally until more repair is done,&quot; Donovan Jackson, editor of the Chart Report, wrote before Thursday&#x27;s open.
+
+Still, Jackson sees sentiment in the group as &quot;completely washed out&quot; and semis as possibly setting up for a relief rally. Micron&#x27;s reaction and Friday&#x27;s trading, he wrote, would show whether the group is ready.</description>
+      <content:encoded><![CDATA[<p>Chip stocks&#x27; blistering $1.6 trillion rally has a dot-com echo — here&#x27;s what history says comes next: Chart of the Day</p><p>2026-12-21</p><p>Por Jared Blikre</p><p>https://finance.yahoo.com/technology/article/chip-stocks-blistering-16-trillion-rally-has-a-dot-com-echo--heres-what-history-says-comes-next-chart-of-the-day-110000159.html</p><p>Chip stocks&#x27; blistering $1.6 trillion rally has a dot-com echo — here&#x27;s what history says comes next: Chart of the Day</p><p>Chip stocks just did something they almost only did during the dot-com bust, and the weeks that followed were rarely kind. Their chart, at least, is finally giving bulls something to work with.</p><p>The PHLX Semiconductor Index (^SOX) jumped 6% Wednesday and nearly 9% Thursday, with Nvidia (NVDA) leading the charge. A Yahoo Finance basket of 62 chip stocks added about $1.6 trillion in market value in those two days.</p><p>Then Micron (MU) reported after the bell Thursday, topping Wall Street&#x27;s forecasts, saying its AI memory chips are sold out for 2027 and adding $36 billion to its buyback. The stock sank about 10% at the lows Friday morning, and SK Hynix (SKHY) wasn&#x27;t far behind, down over 5%.</p><p>Back-to-back 5% gains are rare. As Bespoke Investment Group pointed out, this was only the 17th time since 1994, and 14 of those came between 1998 and 2002, when the dot-com boom turned to bust. The other two were November 2008 and May 2023.</p><p>What came next usually tested investors&#x27; nerves. A week later, chip stocks were lower more often than not, and over the first two weeks, the typical pullback was about 4%. Only three of the 16 fell below their lows from the month before the rally, all during the 2000-2002 bust.</p><p>The bull cases looked different from the start. In October 1998, October 1999, and October 2002, chips barely looked back, and they gained about 18% over the next two weeks.</p><p>The wildest year since 2002</p><p>Big days have been the norm for chip stocks in 2026. This year, the index has moved 5% or more in a single day 33 times, by Yahoo Finance calculations: 18 times up and 15 times down. That&#x27;s the most since 2002. Even in 2008, the year of the financial crisis, there were only 24.</p><p>How investors feel about chips this year depends on when they bought shares. Semiconductor stocks are still up more than 40% this year, but they&#x27;re about 30% below their June record, and Nvidia stock was cut in half along the way.</p><p>Technical hurdles overhead</p><p>The semiconductor index has pushed up to 10,000 three times in the past month. Thursday, it finally closed clearly above that mark, at its highest since Nov. 12.</p><p>The next hurdle sits around 10,500, near where the index bottomed in early July and stalled in late October. Below, the November lows around 8,500 are the line bulls need to hold.</p><p>Not everyone is convinced. &quot;Semiconductors are in a clear downtrend, so any bounce would be a countertrend rally until more repair is done,&quot; Donovan Jackson, editor of the Chart Report, wrote before Thursday&#x27;s open.</p><p>Still, Jackson sees sentiment in the group as &quot;completely washed out&quot; and semis as possibly setting up for a relief rally. Micron&#x27;s reaction and Friday&#x27;s trading, he wrote, would show whether the group is ready.</p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 12:32:36 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Chip_stocks_blistering_1.6_trillion_rally_has_a_dot-com_echo_heres_what_history_says_comes_next_Chart_of_the_D.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Chip_stocks_blistering_1.6_trillion_rally_has_a_dot-com_echo_heres_what_history_says_comes_next_Chart_of_the_D.mp3" length="1877707" type="audio/mpeg"/>
+      <itunes:duration>00:03:26</itunes:duration>
+      <itunes:author>Jared Blikre</itunes:author>
+      <itunes:summary>Chip stocks&#x27; blistering $1.6 trillion rally has a dot-com echo — here&#x27;s what history says comes next: Chart of the Day
+
+2026-12-21
+
+Por Jared Blikre
+
+https://finance.yahoo.com/technology/article/chip-stocks-blistering-16-trillion-rally-has-a-dot-com-echo--heres-what-history-says-comes-next-chart-of-the-day-110000159.html
+
+Chip stocks&#x27; blistering $1.6 trillion rally has a dot-com echo — here&#x27;s what history says comes next: Chart of the Day
+
+Chip stocks just did something they almost only did during the dot-com bust, and the weeks that followed were rarely kind. Their chart, at least, is finally giving bulls something to work with.
+
+The PHLX Semiconductor Index (^SOX) jumped 6% Wednesday and nearly 9% Thursday, with Nvidia (NVDA) leading the charge. A Yahoo Finance basket of 62 chip stocks added about $1.6 trillion in market value in those two days.
+
+Then Micron (MU) reported after the bell Thursday, topping Wall Street&#x27;s forecasts, saying its AI memory chips are sold out for 2027 and adding $36 billion to its buyback. The stock sank about 10% at the lows Friday morning, and SK Hynix (SKHY) wasn&#x27;t far behind, down over 5%.
+
+Back-to-back 5% gains are rare. As Bespoke Investment Group pointed out, this was only the 17th time since 1994, and 14 of those came between 1998 and 2002, when the dot-com boom turned to bust. The other two were November 2008 and May 2023.
+
+What came next usually tested investors&#x27; nerves. A week later, chip stocks were lower more often than not, and over the first two weeks, the typical pullback was about 4%. Only three of the 16 fell below their lows from the month before the rally, all during the 2000-2002 bust.
+
+The bull cases looked different from the start. In October 1998, October 1999, and October 2002, chips barely looked back, and they gained about 18% over the next two weeks.
+
+The wildest year since 2002
+
+Big days have been the norm for chip stocks in 2026. This year, the index has moved 5% or more in a single day 33 times, by Yahoo Finance calculations: 18 times up and 15 times down. That&#x27;s the most since 2002. Even in 2008, the year of the financial crisis, there were only 24.
+
+How investors feel about chips this year depends on when they bought shares. Semiconductor stocks are still up more than 40% this year, but they&#x27;re about 30% below their June record, and Nvidia stock was cut in half along the way.
+
+Technical hurdles overhead
+
+The semiconductor index has pushed up to 10,000 three times in the past month. Thursday, it finally closed clearly above that mark, at its highest since Nov. 12.
+
+The next hurdle sits around 10,500, near where the index bottomed in early July and stalled in late October. Below, the November lows around 8,500 are the line bulls need to hold.
+
+Not everyone is convinced. &quot;Semiconductors are in a clear downtrend, so any bounce would be a countertrend rally until more repair is done,&quot; Donovan Jackson, editor of the Chart Report, wrote before Thursday&#x27;s open.
+
+Still, Jackson sees sentiment in the group as &quot;completely washed out&quot; and semis as possibly setting up for a relief rally. Micron&#x27;s reaction and Friday&#x27;s trading, he wrote, would show whether the group is ready.</itunes:summary>
+    </item>
+
+    <item>
+      <title>Investors need to stop chasing the next hot stock in 2027</title>
+      <author>Brian Sozzi</author>
+      <description>Investors need to stop chasing the next hot stock in 2027
+
+2026-12-21
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html
+
+The momentum crowd got its face ripped off in 2026.
+
+For months, investors chased whatever was going up. AI stocks like Micron (MU), Sandisk (SNDK), and Nvidia (NVDA)? Buy them. The hottest trade in various chatter on social media? Get in before it&#x27;s too late.
+
+Then the music stopped in the second half of the year.
+
+JPMorgan said momentum stocks have fallen roughly 39% from their June peak. October was the worst month on record for long-momentum strategies. Leveraged ETFs dumped more than $100 billion in stocks over the past month.
+
+That&#x27;s a pretty expensive reminder that buying something simply because it&#x27;s going up isn&#x27;t much of an investment strategy.
+
+Maybe 2027 is the year investors get back to doing the boring stuff that actually works. You know, looking at a company&#x27;s earnings, its balance sheet, how much cash it generates, and whether it has a real reason to grow in the future. (Warren Buffett would call this studying a company&#x27;s moat.)
+
+JPMorgan&#x27;s stock-picking team made that case in its latest year-ahead report. The bank said it&#x27;s leaning into companies with &quot;identifiable earnings drivers,&quot; pricing power, improving margins, and balance sheets that can handle a tougher economy (because the bank sees a tougher economy, in part due to higher interest rates). It also sees opportunities in companies whose valuations have come back down to earth after the second-half beatdown.
+
+There are some familiar names on JPMorgan&#x27;s shopping list. Microsoft (MSFT), Meta (META), Broadcom (AVGO), Eli Lilly (LLY), Caterpillar (CAT), Walmart (WMT), American Express (AXP), Shopify (SHOP), AT&amp;T (T), and Royal Caribbean (RCL) are among the bank&#x27;s 2027 top picks.
+
+The list is a reminder that not every idea needs to be an AI lottery ticket. Some businesses make money by selling products people need, providing services customers keep paying for, or executing a strategy that actually improves profits.
+
+JPMorgan pointed out just how wild this year&#x27;s reversal became, as a final bit of food for thought. The S&amp;P 500 (^GSPC) nearly gave back its entire first-half gain in the second half, which since World War II has happened only during the 1987 crash, the bank said. Its forward P/E multiple fell from 23 times earnings to 16.5 times.
+
+The bank called the sell-off an opportunity to buy &quot;fundamentally sound companies.&quot;
+
+Investors don&#x27;t need to make investing harder than it is. Find good businesses. Know what you&#x27;re paying. Give them time to deliver.
+
+And maybe stop treating the stock market like a daily race down a &quot;Grand Theft Auto&quot; side street.</description>
+      <content:encoded><![CDATA[<p>Investors need to stop chasing the next hot stock in 2027</p><p>2026-12-21</p><p>Por Brian Sozzi</p><p>https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html</p><p>The momentum crowd got its face ripped off in 2026.</p><p>For months, investors chased whatever was going up. AI stocks like Micron (MU), Sandisk (SNDK), and Nvidia (NVDA)? Buy them. The hottest trade in various chatter on social media? Get in before it&#x27;s too late.</p><p>Then the music stopped in the second half of the year.</p><p>JPMorgan said momentum stocks have fallen roughly 39% from their June peak. October was the worst month on record for long-momentum strategies. Leveraged ETFs dumped more than $100 billion in stocks over the past month.</p><p>That&#x27;s a pretty expensive reminder that buying something simply because it&#x27;s going up isn&#x27;t much of an investment strategy.</p><p>Maybe 2027 is the year investors get back to doing the boring stuff that actually works. You know, looking at a company&#x27;s earnings, its balance sheet, how much cash it generates, and whether it has a real reason to grow in the future. (Warren Buffett would call this studying a company&#x27;s moat.)</p><p>JPMorgan&#x27;s stock-picking team made that case in its latest year-ahead report. The bank said it&#x27;s leaning into companies with &quot;identifiable earnings drivers,&quot; pricing power, improving margins, and balance sheets that can handle a tougher economy (because the bank sees a tougher economy, in part due to higher interest rates). It also sees opportunities in companies whose valuations have come back down to earth after the second-half beatdown.</p><p>There are some familiar names on JPMorgan&#x27;s shopping list. Microsoft (MSFT), Meta (META), Broadcom (AVGO), Eli Lilly (LLY), Caterpillar (CAT), Walmart (WMT), American Express (AXP), Shopify (SHOP), AT&amp;T (T), and Royal Caribbean (RCL) are among the bank&#x27;s 2027 top picks.</p><p>The list is a reminder that not every idea needs to be an AI lottery ticket. Some businesses make money by selling products people need, providing services customers keep paying for, or executing a strategy that actually improves profits.</p><p>JPMorgan pointed out just how wild this year&#x27;s reversal became, as a final bit of food for thought. The S&amp;P 500 (^GSPC) nearly gave back its entire first-half gain in the second half, which since World War II has happened only during the 1987 crash, the bank said. Its forward P/E multiple fell from 23 times earnings to 16.5 times.</p><p>The bank called the sell-off an opportunity to buy &quot;fundamentally sound companies.&quot;</p><p>Investors don&#x27;t need to make investing harder than it is. Find good businesses. Know what you&#x27;re paying. Give them time to deliver.</p><p>And maybe stop treating the stock market like a daily race down a &quot;Grand Theft Auto&quot; side street.</p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 12:31:46 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Investors_need_to_stop_chasing_the_next_hot_stock_in_2027.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Investors_need_to_stop_chasing_the_next_hot_stock_in_2027.mp3" length="1580173" type="audio/mpeg"/>
+      <itunes:duration>00:02:53</itunes:duration>
+      <itunes:author>Brian Sozzi</itunes:author>
+      <itunes:summary>Investors need to stop chasing the next hot stock in 2027
+
+2026-12-21
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html
+
+The momentum crowd got its face ripped off in 2026.
+
+For months, investors chased whatever was going up. AI stocks like Micron (MU), Sandisk (SNDK), and Nvidia (NVDA)? Buy them. The hottest trade in various chatter on social media? Get in before it&#x27;s too late.
+
+Then the music stopped in the second half of the year.
+
+JPMorgan said momentum stocks have fallen roughly 39% from their June peak. October was the worst month on record for long-momentum strategies. Leveraged ETFs dumped more than $100 billion in stocks over the past month.
+
+That&#x27;s a pretty expensive reminder that buying something simply because it&#x27;s going up isn&#x27;t much of an investment strategy.
+
+Maybe 2027 is the year investors get back to doing the boring stuff that actually works. You know, looking at a company&#x27;s earnings, its balance sheet, how much cash it generates, and whether it has a real reason to grow in the future. (Warren Buffett would call this studying a company&#x27;s moat.)
+
+JPMorgan&#x27;s stock-picking team made that case in its latest year-ahead report. The bank said it&#x27;s leaning into companies with &quot;identifiable earnings drivers,&quot; pricing power, improving margins, and balance sheets that can handle a tougher economy (because the bank sees a tougher economy, in part due to higher interest rates). It also sees opportunities in companies whose valuations have come back down to earth after the second-half beatdown.
+
+There are some familiar names on JPMorgan&#x27;s shopping list. Microsoft (MSFT), Meta (META), Broadcom (AVGO), Eli Lilly (LLY), Caterpillar (CAT), Walmart (WMT), American Express (AXP), Shopify (SHOP), AT&amp;T (T), and Royal Caribbean (RCL) are among the bank&#x27;s 2027 top picks.
+
+The list is a reminder that not every idea needs to be an AI lottery ticket. Some businesses make money by selling products people need, providing services customers keep paying for, or executing a strategy that actually improves profits.
+
+JPMorgan pointed out just how wild this year&#x27;s reversal became, as a final bit of food for thought. The S&amp;P 500 (^GSPC) nearly gave back its entire first-half gain in the second half, which since World War II has happened only during the 1987 crash, the bank said. Its forward P/E multiple fell from 23 times earnings to 16.5 times.
+
+The bank called the sell-off an opportunity to buy &quot;fundamentally sound companies.&quot;
+
+Investors don&#x27;t need to make investing harder than it is. Find good businesses. Know what you&#x27;re paying. Give them time to deliver.
+
+And maybe stop treating the stock market like a daily race down a &quot;Grand Theft Auto&quot; side street.</itunes:summary>
+    </item>
+
+    <item>
+      <title>Senate passes chip export control legislation, sends package to House</title>
+      <author>Jake Conley</author>
+      <description>Senate passes chip export control legislation, sends package to House
+
+2026-12-21
+
+Por Jake Conley
+
+https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html
+
+The US Senate early Sunday voted through a package of export control bills in an expedited, bipartisan push, sending the legislation to the House of Representatives and one step closer to becoming law.
+
+The legislative package wraps in language from three bills — the AI OVERWATCH, MATCH, and Chip Security Acts — all aimed at curbing foreign nations&#x27; access to bleeding-edge AI technology built by US companies like Nvidia (NVDA).
+
+The AI OVERWATCH Act would give Congress greater say over which chips American companies can sell to China, while the Chip Security Act would require advanced chips sold abroad to be equipped with safeguards to detect if they have been illegally diverted to countries such as China.
+
+The MATCH Act, meanwhile, would compel foreign companies to curb sales to China of machinery used to fabricate the chips that power AI technology or face US-based export controls.
+
+&quot;The Senate passed an export controls package that would help safeguard America&#x27;s competitive edge in innovation and keep our most advanced technologies out of the hands of our adversaries like China,&quot; Senator Andy Kim (D-N.J.) said on X. &quot;The Nvidia and Lutnick hearings over the past couple weeks unveiled to Americans that there&#x27;s no time to wait.&quot;
+
+The three bills&#x27; path forward had looked uncertain heading into the weekend, as all three had been included in an annual must-pass defense funding package, the National Defense Authorization Act (NDAA), that has stalled in Congress over provisions related to the war in Iran.
+
+Senate lawmakers voted through a bill combining all three acts as part of a last-minute legislative push before the upper chamber&#x27;s members depart Washington for their holiday recess. The text of the bill, which passed by unanimous consent, was released Sunday morning.
+
+The package now heads to the House, where lawmakers are expected to take it up on Monday through a fast-track process called suspension of the rules, which requires a two-thirds vote to pass but bypasses a number of typical legislative slowdowns. If the package passes the House, it will go to President Trump&#x27;s desk to be signed into law.
+
+&quot;Early this morning, the Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,&quot; Senator Jim Banks (R-In.) said on X. &quot;Now, it&#x27;s the House&#x27;s turn to pass this critical legislation to protect our national security.&quot;
+
+Export controls legislation has come into intense focus over the past month as congressional testimony from Nvidia CEO Jensen Huang, Nvidia general counsel Tim Teter, and Commerce Secretary Howard Lutnick has raised questions around China&#x27;s access to the US&#x27;s most advanced AI hardware.</description>
+      <content:encoded><![CDATA[<p>Senate passes chip export control legislation, sends package to House</p><p>2026-12-21</p><p>Por Jake Conley</p><p>https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html</p><p>The US Senate early Sunday voted through a package of export control bills in an expedited, bipartisan push, sending the legislation to the House of Representatives and one step closer to becoming law.</p><p>The legislative package wraps in language from three bills — the AI OVERWATCH, MATCH, and Chip Security Acts — all aimed at curbing foreign nations&#x27; access to bleeding-edge AI technology built by US companies like Nvidia (NVDA).</p><p>The AI OVERWATCH Act would give Congress greater say over which chips American companies can sell to China, while the Chip Security Act would require advanced chips sold abroad to be equipped with safeguards to detect if they have been illegally diverted to countries such as China.</p><p>The MATCH Act, meanwhile, would compel foreign companies to curb sales to China of machinery used to fabricate the chips that power AI technology or face US-based export controls.</p><p>&quot;The Senate passed an export controls package that would help safeguard America&#x27;s competitive edge in innovation and keep our most advanced technologies out of the hands of our adversaries like China,&quot; Senator Andy Kim (D-N.J.) said on X. &quot;The Nvidia and Lutnick hearings over the past couple weeks unveiled to Americans that there&#x27;s no time to wait.&quot;</p><p>The three bills&#x27; path forward had looked uncertain heading into the weekend, as all three had been included in an annual must-pass defense funding package, the National Defense Authorization Act (NDAA), that has stalled in Congress over provisions related to the war in Iran.</p><p>Senate lawmakers voted through a bill combining all three acts as part of a last-minute legislative push before the upper chamber&#x27;s members depart Washington for their holiday recess. The text of the bill, which passed by unanimous consent, was released Sunday morning.</p><p>The package now heads to the House, where lawmakers are expected to take it up on Monday through a fast-track process called suspension of the rules, which requires a two-thirds vote to pass but bypasses a number of typical legislative slowdowns. If the package passes the House, it will go to President Trump&#x27;s desk to be signed into law.</p><p>&quot;Early this morning, the Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,&quot; Senator Jim Banks (R-In.) said on X. &quot;Now, it&#x27;s the House&#x27;s turn to pass this critical legislation to protect our national security.&quot;</p><p>Export controls legislation has come into intense focus over the past month as congressional testimony from Nvidia CEO Jensen Huang, Nvidia general counsel Tim Teter, and Commerce Secretary Howard Lutnick has raised questions around China&#x27;s access to the US&#x27;s most advanced AI hardware.</p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 12:31:04 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Senate_passes_chip_export_control_legislation_sends_package_to_House.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Senate_passes_chip_export_control_legislation_sends_package_to_House.mp3" length="1609379" type="audio/mpeg"/>
+      <itunes:duration>00:02:56</itunes:duration>
+      <itunes:author>Jake Conley</itunes:author>
+      <itunes:summary>Senate passes chip export control legislation, sends package to House
+
+2026-12-21
+
+Por Jake Conley
+
+https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html
+
+The US Senate early Sunday voted through a package of export control bills in an expedited, bipartisan push, sending the legislation to the House of Representatives and one step closer to becoming law.
+
+The legislative package wraps in language from three bills — the AI OVERWATCH, MATCH, and Chip Security Acts — all aimed at curbing foreign nations&#x27; access to bleeding-edge AI technology built by US companies like Nvidia (NVDA).
+
+The AI OVERWATCH Act would give Congress greater say over which chips American companies can sell to China, while the Chip Security Act would require advanced chips sold abroad to be equipped with safeguards to detect if they have been illegally diverted to countries such as China.
+
+The MATCH Act, meanwhile, would compel foreign companies to curb sales to China of machinery used to fabricate the chips that power AI technology or face US-based export controls.
+
+&quot;The Senate passed an export controls package that would help safeguard America&#x27;s competitive edge in innovation and keep our most advanced technologies out of the hands of our adversaries like China,&quot; Senator Andy Kim (D-N.J.) said on X. &quot;The Nvidia and Lutnick hearings over the past couple weeks unveiled to Americans that there&#x27;s no time to wait.&quot;
+
+The three bills&#x27; path forward had looked uncertain heading into the weekend, as all three had been included in an annual must-pass defense funding package, the National Defense Authorization Act (NDAA), that has stalled in Congress over provisions related to the war in Iran.
+
+Senate lawmakers voted through a bill combining all three acts as part of a last-minute legislative push before the upper chamber&#x27;s members depart Washington for their holiday recess. The text of the bill, which passed by unanimous consent, was released Sunday morning.
+
+The package now heads to the House, where lawmakers are expected to take it up on Monday through a fast-track process called suspension of the rules, which requires a two-thirds vote to pass but bypasses a number of typical legislative slowdowns. If the package passes the House, it will go to President Trump&#x27;s desk to be signed into law.
+
+&quot;Early this morning, the Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,&quot; Senator Jim Banks (R-In.) said on X. &quot;Now, it&#x27;s the House&#x27;s turn to pass this critical legislation to protect our national security.&quot;
+
+Export controls legislation has come into intense focus over the past month as congressional testimony from Nvidia CEO Jensen Huang, Nvidia general counsel Tim Teter, and Commerce Secretary Howard Lutnick has raised questions around China&#x27;s access to the US&#x27;s most advanced AI hardware.</itunes:summary>
+    </item>
+
+    <item>
+      <title>Chinese shipments keep arriving at Ohio data center site with some irregularities</title>
+      <author>Efosa Udinmwen</author>
+      <description>Chinese shipments keep arriving at Ohio data center site with some irregularities
+
+2026-12-21
+
+Por Efosa Udinmwen
+
+https://www.techradar.com/pro/over-10-000-metric-tons-of-data-center-gear-have-arrived-from-china-for-a-disputed-ohio-site-even-after-its-owner-sold-the-startup-behind-the-project
+
+Over 10,000 metric tons of data center gear have arrived from China for a disputed Ohio site — even after its owner sold the startup behind the project
+
+Chinese data center equipment lands in Ohio
+
+- Over 10,000 metric tons of Chinese equipment have reached an Ohio data center site
+
+- Chinese military-linked suppliers are connected to equipment arriving at Lordstown
+
+- Lordstown&#x27;s construction ban puts the future of the project in question.
+
+More than 10,000 metric tons of equipment have reportedly arrived from China for a computing facility being developed in Lordstown, Ohio.
+
+According to Hunterbrook Media, over 830 modular data center units have been linked to the property by comparing their identification numbers against American shipping records.
+
+Those documents list SkyVault AI as the recipient and link the containers to a subsidiary of a Pentagon-designated Chinese military company.
+
+Shipments continued after SoftBank sold its project partner
+
+The property belongs to Crescent Dune, a company owned by SoftBank, which acquired the former Foxconn site in Trumbull County, Ohio, in September 2025.
+
+SoftBank introduced SkyVault to local officials as one of its portfolio companies involved in a demonstration project at the Ohio property.
+
+SkyVault supplied modular building shells for the proposed facility, although it was not responsible for installing computing equipment or operating the site.
+
+SoftBank acquired SkyVault earlier in 2026, then sold the startup back to its founders after a relatively short period of ownership.
+
+Sign up to the TechRadar Pro newsletter to get all the top news, opinion, features and guidance your business needs to succeed!
+
+The Information reported that executives became concerned about SkyVault&#x27;s China operations and its connections to Megaspeed and former executive Alice Huang.
+
+Megaspeed and other businesses linked to Huang reportedly helped Chinese technology companies obtain restricted chips worth more than $7.5 billion.
+
+Those transactions allegedly breached American export controls, although this does not establish that the Ohio equipment shipments themselves violated any law.
+
+Deliveries for the Lordstown project continued after the sale, with Hunterbrook identifying the latest arrival on December 9 through its investigation.
+
+Shipping records show that most containers reportedly originated from Qiangshi Technology, a Chinese supplier.
+
+Chinese procurement records show that a subsidiary of the designated corporate group sought a subcontractor in November to manufacture containers for Qiangshi.
+
+Hunterbrook matched identifiers visible in a December 10 2026 drone footage against import documents, finding more than 140 units already placed on concrete foundations.
+
+A SkyVault spokesperson declined to discuss installation progress or shipment volumes, citing commercial confidentiality, while SoftBank declined to comment publicly.
+
+Lordstown&#x27;s data center plans face local restrictions
+
+The Lordstown development also faces regulatory difficulties because village officials have prohibited new data center construction through the end of 2026.
+
+During a September council meeting, SkyVault&#x27;s chief strategy officer for North America Andrew Schwabecher described the proposed installation as a demonstration facility for testing SkyVault&#x27;s modular data center designs.
+
+However, he acknowledged the technical classification of the project when discussing its nature with local officials.
+
+“You&#x27;d have to say that it is a data center type facility,” said Andrew Schwabecher, SkyVault&#x27;s chief strategy officer for North America.
+
+The distinction matters because Lordstown&#x27;s construction restrictions specifically concern 
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>Chinese shipments keep arriving at Ohio data center site with some irregularities</p><p>2026-12-21</p><p>Por Efosa Udinmwen</p><p>https://www.techradar.com/pro/over-10-000-metric-tons-of-data-center-gear-have-arrived-from-china-for-a-disputed-ohio-site-even-after-its-owner-sold-the-startup-behind-the-project</p><p>Over 10,000 metric tons of data center gear have arrived from China for a disputed Ohio site — even after its owner sold the startup behind the project</p><p>Chinese data center equipment lands in Ohio</p><p>- Over 10,000 metric tons of Chinese equipment have reached an Ohio data center site</p><p>- Chinese military-linked suppliers are connected to equipment arriving at Lordstown</p><p>- Lordstown&#x27;s construction ban puts the future of the project in question.</p><p>More than 10,000 metric tons of equipment have reportedly arrived from China for a computing facility being developed in Lordstown, Ohio.</p><p>According to Hunterbrook Media, over 830 modular data center units have been linked to the property by comparing their identification numbers against American shipping records.</p><p>Those documents list SkyVault AI as the recipient and link the containers to a subsidiary of a Pentagon-designated Chinese military company.</p><p>Shipments continued after SoftBank sold its project partner</p><p>The property belongs to Crescent Dune, a company owned by SoftBank, which acquired the former Foxconn site in Trumbull County, Ohio, in September 2025.</p><p>SoftBank introduced SkyVault to local officials as one of its portfolio companies involved in a demonstration project at the Ohio property.</p><p>SkyVault supplied modular building shells for the proposed facility, although it was not responsible for installing computing equipment or operating the site.</p><p>SoftBank acquired SkyVault earlier in 2026, then sold the startup back to its founders after a relatively short period of ownership.</p><p>Sign up to the TechRadar Pro newsletter to get all the top news, opinion, features and guidance your business needs to succeed!</p><p>The Information reported that executives became concerned about SkyVault&#x27;s China operations and its connections to Megaspeed and former executive Alice Huang.</p><p>Megaspeed and other businesses linked to Huang reportedly helped Chinese technology companies obtain restricted chips worth more than $7.5 billion.</p><p>Those transactions allegedly breached American export controls, although this does not establish that the Ohio equipment shipments themselves violated any law.</p><p>Deliveries for the Lordstown project continued after the sale, with Hunterbrook identifying the latest arrival on December 9 through its investigation.</p><p>Shipping records show that most containers reportedly originated from Qiangshi Technology, a Chinese supplier.</p><p>Chinese procurement records show that a subsidiary of the designated corporate group sought a subcontractor in November to manufacture containers for Qiangshi.</p><p>Hunterbrook matched identifiers visible in a December 10 2026 drone footage against import documents, finding more than 140 units already placed on concrete foundations.</p><p>A SkyVault spokesperson declined to discuss installation progress or shipment volumes, citing commercial confidentiality, while SoftBank declined to comment publicly.</p><p>Lordstown&#x27;s data center plans face local restrictions</p><p>The Lordstown development also faces regulatory difficulties because village officials have prohibited new data center construction through the end of 2026.</p><p>During a September council meeting, SkyVault&#x27;s chief strategy officer for North America Andrew Schwabecher described the proposed installation as a demonstration facility for testing SkyVault&#x27;s modular data center designs.</p><p>However, he acknowledged the technical classification of the project when discussing its nature with local officials.</p><p>“You&#x27;d have to say that it is a data center type facility,” said Andrew Schwabecher, SkyVault&#x27;s chief strategy officer for North America.</p><p>The distinction matters because Lordstown&#x27;s construction restrictions specifically concern </p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 12:30:22 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Chinese_shipments_keep_arriving_at_Ohio_data_center_site_with_some_irregularities.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Chinese_shipments_keep_arriving_at_Ohio_data_center_site_with_some_irregularities.mp3" length="2878216" type="audio/mpeg"/>
+      <itunes:duration>00:05:20</itunes:duration>
+      <itunes:author>Efosa Udinmwen</itunes:author>
+      <itunes:summary>Chinese shipments keep arriving at Ohio data center site with some irregularities
+
+2026-12-21
+
+Por Efosa Udinmwen
+
+https://www.techradar.com/pro/over-10-000-metric-tons-of-data-center-gear-have-arrived-from-china-for-a-disputed-ohio-site-even-after-its-owner-sold-the-startup-behind-the-project
+
+Over 10,000 metric tons of data center gear have arrived from China for a disputed Ohio site — even after its owner sold the startup behind the project
+
+Chinese data center equipment lands in Ohio
+
+- Over 10,000 metric tons of Chinese equipment have reached an Ohio data center site
+
+- Chinese military-linked suppliers are connected to equipment arriving at Lordstown
+
+- Lordstown&#x27;s construction ban puts the future of the project in question.
+
+More than 10,000 metric tons of equipment have reportedly arrived from China for a computing facility being developed in Lordstown, Ohio.
+
+According to Hunterbrook Media, over 830 modular data center units have been linked to the property by comparing their identification numbers against American shipping records.
+
+Those documents list SkyVault AI as the recipient and link the containers to a subsidiary of a Pentagon-designated Chinese military company.
+
+Shipments continued after SoftBank sold its project partner
+
+The property belongs to Crescent Dune, a company owned by SoftBank, which acquired the former Foxconn site in Trumbull County, Ohio, in September 2025.
+
+SoftBank introduced SkyVault to local officials as one of its portfolio companies involved in a demonstration project at the Ohio property.
+
+SkyVault supplied modular building shells for the proposed facility, although it was not responsible for installing computing equipment or operating the site.
+
+SoftBank acquired SkyVault earlier in 2026, then sold the startup back to its founders after a relatively short period of ownership.
+
+Sign up to the TechRadar Pro newsletter to get all the top news, opinion, features and guidance your business needs to succeed!
+
+The Information reported that executives became concerned about SkyVault&#x27;s China operations and its connections to Megaspeed and former executive Alice Huang.
+
+Megaspeed and other businesses linked to Huang reportedly helped Chinese technology companies obtain restricted chips worth more than $7.5 billion.
+
+Those transactions allegedly breached American export controls, although this does not establish that the Ohio equipment shipments themselves violated any law.
+
+Deliveries for the Lordstown project continued after the sale, with Hunterbrook identifying the latest arrival on December 9 through its investigation.
+
+Shipping records show that most containers reportedly originated from Qiangshi Technology, a Chinese supplier.
+
+Chinese procurement records show that a subsidiary of the designated corporate group sought a subcontractor in November to manufacture containers for Qiangshi.
+
+Hunterbrook matched identifiers visible in a December 10 2026 drone footage against import documents, finding more than 140 units already placed on concrete foundations.
+
+A SkyVault spokesperson declined to discuss installation progress or shipment volumes, citing commercial confidentiality, while SoftBank declined to comment publicly.
+
+Lordstown&#x27;s data center plans face local restrictions
+
+The Lordstown development also faces regulatory difficulties because village officials have prohibited new data center construction through the end of 2026.
+
+During a September council meeting, SkyVault&#x27;s chief strategy officer for North America Andrew Schwabecher described the proposed installation as a demonstration facility for testing SkyVault&#x27;s modular data center designs.
+
+However, he acknowledged the technical classification of the project when discussing its nature with local officials.
+
+“You&#x27;d have to say that it is a data center type facility,” said Andrew Schwabecher, SkyVault&#x27;s chief strategy officer for North America.
+
+The distinction matters because Lordstown&#x27;s construction restrictions specifically concern 
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
+
+    <item>
+      <title>Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify</title>
+      <author>Sherif Tarek</author>
+      <description>Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify
+
+2026-12-21
+
+Por Sherif Tarek
+
+https://finance.yahoo.com/energy/articles/two-tankers-hit-off-iraq-203626440.html
+
+(Bloomberg) -- Two tankers were struck in a drone attack in Iraq&#x27;s territorial waters on Sunday, the latest incident targeting merchant shipping near OPEC&#x27;s second-largest producer.
+
+Most Read from Bloomberg
+
+A drone struck the funnel of the oil tanker SHT2 in a ship-to-ship transfer zone off southern Iraq, sending debris onto another tanker, OPHELIA1, anchored nearby, according to the office of Iraq&#x27;s commander-in-chief. No casualties were reported.
+
+The UK Maritime Trade Operations said an attack damaged a tanker 22.5 nautical miles south of Al Faw in Basra, home to Iraq&#x27;s crude export hub, without identifying the vessel.
+
+UKMTO previously reported that a tanker was struck by an unidentified projectile on Dec. 16 at Basra port. A day earlier, the oil tanker Pure Point sustained minor damage to its bow in a drone attack at the same location, the state-run Iraqi News Agency said.
+
+Iran has intensified its attacks on shipping in the Middle East, though countries in the region have continued to export substantial volumes of oil. The attacks come as a US naval blockade continues to restrict Iran&#x27;s own oil exports.
+
+Iraq is seeking to increase oil production and exports, offering lucrative contracts to lure international oil companies back to its vast crude fields.
+
+On Sunday, Iraqi Prime Minister Ali Al-Zaidi held talks with the chief executive officers of TotalEnergies SE and ConocoPhillips on plans to develop oil fields, increase production capacity and build energy infrastructure.
+
+Most Read from Bloomberg Businessweek
+
+2026 Bloomberg L.P.</description>
+      <content:encoded><![CDATA[<p>Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify</p><p>2026-12-21</p><p>Por Sherif Tarek</p><p>https://finance.yahoo.com/energy/articles/two-tankers-hit-off-iraq-203626440.html</p><p>(Bloomberg) -- Two tankers were struck in a drone attack in Iraq&#x27;s territorial waters on Sunday, the latest incident targeting merchant shipping near OPEC&#x27;s second-largest producer.</p><p>Most Read from Bloomberg</p><p>A drone struck the funnel of the oil tanker SHT2 in a ship-to-ship transfer zone off southern Iraq, sending debris onto another tanker, OPHELIA1, anchored nearby, according to the office of Iraq&#x27;s commander-in-chief. No casualties were reported.</p><p>The UK Maritime Trade Operations said an attack damaged a tanker 22.5 nautical miles south of Al Faw in Basra, home to Iraq&#x27;s crude export hub, without identifying the vessel.</p><p>UKMTO previously reported that a tanker was struck by an unidentified projectile on Dec. 16 at Basra port. A day earlier, the oil tanker Pure Point sustained minor damage to its bow in a drone attack at the same location, the state-run Iraqi News Agency said.</p><p>Iran has intensified its attacks on shipping in the Middle East, though countries in the region have continued to export substantial volumes of oil. The attacks come as a US naval blockade continues to restrict Iran&#x27;s own oil exports.</p><p>Iraq is seeking to increase oil production and exports, offering lucrative contracts to lure international oil companies back to its vast crude fields.</p><p>On Sunday, Iraqi Prime Minister Ali Al-Zaidi held talks with the chief executive officers of TotalEnergies SE and ConocoPhillips on plans to develop oil fields, increase production capacity and build energy infrastructure.</p><p>Most Read from Bloomberg Businessweek</p><p>2026 Bloomberg L.P.</p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 12:29:08 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Two_Tankers_Hit_Off_Iraq_as_Attacks_on_Mideast_Ships_Intensify.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Two_Tankers_Hit_Off_Iraq_as_Attacks_on_Mideast_Ships_Intensify.mp3" length="997650" type="audio/mpeg"/>
+      <itunes:duration>00:01:46</itunes:duration>
+      <itunes:author>Sherif Tarek</itunes:author>
+      <itunes:summary>Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify
+
+2026-12-21
+
+Por Sherif Tarek
+
+https://finance.yahoo.com/energy/articles/two-tankers-hit-off-iraq-203626440.html
+
+(Bloomberg) -- Two tankers were struck in a drone attack in Iraq&#x27;s territorial waters on Sunday, the latest incident targeting merchant shipping near OPEC&#x27;s second-largest producer.
+
+Most Read from Bloomberg
+
+A drone struck the funnel of the oil tanker SHT2 in a ship-to-ship transfer zone off southern Iraq, sending debris onto another tanker, OPHELIA1, anchored nearby, according to the office of Iraq&#x27;s commander-in-chief. No casualties were reported.
+
+The UK Maritime Trade Operations said an attack damaged a tanker 22.5 nautical miles south of Al Faw in Basra, home to Iraq&#x27;s crude export hub, without identifying the vessel.
+
+UKMTO previously reported that a tanker was struck by an unidentified projectile on Dec. 16 at Basra port. A day earlier, the oil tanker Pure Point sustained minor damage to its bow in a drone attack at the same location, the state-run Iraqi News Agency said.
+
+Iran has intensified its attacks on shipping in the Middle East, though countries in the region have continued to export substantial volumes of oil. The attacks come as a US naval blockade continues to restrict Iran&#x27;s own oil exports.
+
+Iraq is seeking to increase oil production and exports, offering lucrative contracts to lure international oil companies back to its vast crude fields.
+
+On Sunday, Iraqi Prime Minister Ali Al-Zaidi held talks with the chief executive officers of TotalEnergies SE and ConocoPhillips on plans to develop oil fields, increase production capacity and build energy infrastructure.
+
+Most Read from Bloomberg Businessweek
+
+2026 Bloomberg L.P.</itunes:summary>
+    </item>
+
+    <item>
+      <title>The stock market just staged a monster rally. Don&#x27;t believe the hype.</title>
+      <author>Brian Sozzi</author>
+      <description>The stock market just staged a monster rally. Don&#x27;t believe the hype.
+
+2026-12-21
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html
+
+Stocks just had a monster comeback. Don&#x27;t buy the hype yet.
+
+The Nasdaq Composite ripped 4.14% on Thursday, led by beaten-down names like embattled Nvidia (NVDA) with a 12% pop. The S&amp;P 500 surged 3.19%, its second-biggest one-day gain of the year. The Dow Jones Industrial Average added 1,057 points.
+
+That&#x27;s a hell of a rally. It also comes after a brutal month of selling everywhere, except in perceived safe-haven names like Apple (AAPL).
+
+Investors were clearly ready to buy the dip. The question is whether they&#x27;re buying the start of a real recovery or simply taking advantage of stocks that had gotten hammered (or cheap, as billionaire investor Bill Ackman sees them).
+
+Nvidia stock was already dampened on Friday, falling 1% in premarket trading.
+
+I&#x27;m leaning toward the latter.
+
+There are still some big problems staring this market right in the face. The economy is losing momentum. The Federal Reserve is sounding more hawkish than investors wanted. And the AI spending boom that has helped power this bull market is facing growing questions about how sustainable it really is.
+
+Barclays strategist Emmanuel Cau says the market narrative has shifted &quot;from inflation fear to a recession scare.&quot; That&#x27;s a pretty significant change in mood in a short period of time. Investors aren&#x27;t just worrying about interest rates anymore. They&#x27;re starting to worry about what happens if the economy rolls over.
+
+The selling has already been vicious in some corners of the market. Semiconductors beyond Nvidia, banks such as Goldman Sachs (GS) and Morgan Stanley (MS), and other economically sensitive stocks have taken a beating.
+
+This matters because a lot of bad news may already be reflected in stock prices. It also helps explain why Thursday&#x27;s rally was so powerful. When stocks are oversold and investors are positioned defensively, a little relief can turn into a stampede.
+
+Cau says those oversold conditions could support &quot;a stabilisation or even a year-end bounce.&quot; The keyword there is bounce. Not a new bull market.
+
+For this rally to have legs, investors need more than a couple of spectacular trading sessions. They need confidence that the Fed won&#x27;t overtighten, evidence that AI capital spending can keep growing, and earnings expectations that aren&#x27;t built on fantasy.
+
+We don&#x27;t have any of that yet.
+
+Brian Sozzi is Yahoo Finance&#x27;s Executive Editor, host of the Sozzi Unleashed morning show, the &#x27;Power Players With Brian Sozzi&#x27; podcast and a member of Yahoo Finance&#x27;s editorial leadership team.</description>
+      <content:encoded><![CDATA[<p>The stock market just staged a monster rally. Don&#x27;t believe the hype.</p><p>2026-12-21</p><p>Por Brian Sozzi</p><p>https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html</p><p>Stocks just had a monster comeback. Don&#x27;t buy the hype yet.</p><p>The Nasdaq Composite ripped 4.14% on Thursday, led by beaten-down names like embattled Nvidia (NVDA) with a 12% pop. The S&amp;P 500 surged 3.19%, its second-biggest one-day gain of the year. The Dow Jones Industrial Average added 1,057 points.</p><p>That&#x27;s a hell of a rally. It also comes after a brutal month of selling everywhere, except in perceived safe-haven names like Apple (AAPL).</p><p>Investors were clearly ready to buy the dip. The question is whether they&#x27;re buying the start of a real recovery or simply taking advantage of stocks that had gotten hammered (or cheap, as billionaire investor Bill Ackman sees them).</p><p>Nvidia stock was already dampened on Friday, falling 1% in premarket trading.</p><p>I&#x27;m leaning toward the latter.</p><p>There are still some big problems staring this market right in the face. The economy is losing momentum. The Federal Reserve is sounding more hawkish than investors wanted. And the AI spending boom that has helped power this bull market is facing growing questions about how sustainable it really is.</p><p>Barclays strategist Emmanuel Cau says the market narrative has shifted &quot;from inflation fear to a recession scare.&quot; That&#x27;s a pretty significant change in mood in a short period of time. Investors aren&#x27;t just worrying about interest rates anymore. They&#x27;re starting to worry about what happens if the economy rolls over.</p><p>The selling has already been vicious in some corners of the market. Semiconductors beyond Nvidia, banks such as Goldman Sachs (GS) and Morgan Stanley (MS), and other economically sensitive stocks have taken a beating.</p><p>This matters because a lot of bad news may already be reflected in stock prices. It also helps explain why Thursday&#x27;s rally was so powerful. When stocks are oversold and investors are positioned defensively, a little relief can turn into a stampede.</p><p>Cau says those oversold conditions could support &quot;a stabilisation or even a year-end bounce.&quot; The keyword there is bounce. Not a new bull market.</p><p>For this rally to have legs, investors need more than a couple of spectacular trading sessions. They need confidence that the Fed won&#x27;t overtighten, evidence that AI capital spending can keep growing, and earnings expectations that aren&#x27;t built on fantasy.</p><p>We don&#x27;t have any of that yet.</p><p>Brian Sozzi is Yahoo Finance&#x27;s Executive Editor, host of the Sozzi Unleashed morning show, the &#x27;Power Players With Brian Sozzi&#x27; podcast and a member of Yahoo Finance&#x27;s editorial leadership team.</p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 12:28:43 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-21_The_stock_market_just_staged_a_monster_rally._Dont_believe_the_hype.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-21_The_stock_market_just_staged_a_monster_rally._Dont_believe_the_hype.mp3" length="1481005" type="audio/mpeg"/>
+      <itunes:duration>00:02:42</itunes:duration>
+      <itunes:author>Brian Sozzi</itunes:author>
+      <itunes:summary>The stock market just staged a monster rally. Don&#x27;t believe the hype.
+
+2026-12-21
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html
+
+Stocks just had a monster comeback. Don&#x27;t buy the hype yet.
+
+The Nasdaq Composite ripped 4.14% on Thursday, led by beaten-down names like embattled Nvidia (NVDA) with a 12% pop. The S&amp;P 500 surged 3.19%, its second-biggest one-day gain of the year. The Dow Jones Industrial Average added 1,057 points.
+
+That&#x27;s a hell of a rally. It also comes after a brutal month of selling everywhere, except in perceived safe-haven names like Apple (AAPL).
+
+Investors were clearly ready to buy the dip. The question is whether they&#x27;re buying the start of a real recovery or simply taking advantage of stocks that had gotten hammered (or cheap, as billionaire investor Bill Ackman sees them).
+
+Nvidia stock was already dampened on Friday, falling 1% in premarket trading.
+
+I&#x27;m leaning toward the latter.
+
+There are still some big problems staring this market right in the face. The economy is losing momentum. The Federal Reserve is sounding more hawkish than investors wanted. And the AI spending boom that has helped power this bull market is facing growing questions about how sustainable it really is.
+
+Barclays strategist Emmanuel Cau says the market narrative has shifted &quot;from inflation fear to a recession scare.&quot; That&#x27;s a pretty significant change in mood in a short period of time. Investors aren&#x27;t just worrying about interest rates anymore. They&#x27;re starting to worry about what happens if the economy rolls over.
+
+The selling has already been vicious in some corners of the market. Semiconductors beyond Nvidia, banks such as Goldman Sachs (GS) and Morgan Stanley (MS), and other economically sensitive stocks have taken a beating.
+
+This matters because a lot of bad news may already be reflected in stock prices. It also helps explain why Thursday&#x27;s rally was so powerful. When stocks are oversold and investors are positioned defensively, a little relief can turn into a stampede.
+
+Cau says those oversold conditions could support &quot;a stabilisation or even a year-end bounce.&quot; The keyword there is bounce. Not a new bull market.
+
+For this rally to have legs, investors need more than a couple of spectacular trading sessions. They need confidence that the Fed won&#x27;t overtighten, evidence that AI capital spending can keep growing, and earnings expectations that aren&#x27;t built on fantasy.
+
+We don&#x27;t have any of that yet.
+
+Brian Sozzi is Yahoo Finance&#x27;s Executive Editor, host of the Sozzi Unleashed morning show, the &#x27;Power Players With Brian Sozzi&#x27; podcast and a member of Yahoo Finance&#x27;s editorial leadership team.</itunes:summary>
+    </item>
+
+    <item>
+      <title>&#x27;Holiday lights after all&#x27;: Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness</title>
+      <author>Ines Ferré</author>
+      <description>&#x27;Holiday lights after all&#x27;: Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness
+
+2026-12-21
+
+Por Ines Ferré
+
+https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html
+
+&#x27;Holiday lights after all&#x27;: Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness
+
+Wall Street has been eyeing signals that a seasonal Santa Claus rally may already be in motion. While a positive December isn&#x27;t a done deal yet, strategists point to growing optimism heading into the Christmas holiday week.
+
+&quot;Right now, that evidence says all hope isn&#x27;t lost,&quot; Carson Group chief market strategist Ryan Detrick said in a note, pointing to historical market patterns. &quot;A bad start to December isn&#x27;t fun … But history suggests the rest of the month has often been better than the start.&quot;
+
+The odds look good for a rally if history is any indication. The S&amp;P 500 (^GSPC) has fallen in September, October, and November, and in all six previous instances since 1950, December ended higher. A market rally over the past three days has increased the chance of a year-end bounce.
+
+&quot;Overall, while it&#x27;s not quite time for a victory lap, there does look to be some light at the end of the tunnel, and with any luck, it could turn out to be holiday lights after all,&quot; wrote Fundstrat&#x27;s head of technical strategy, Mark Newton.
+
+Strategists also point to forward earnings estimates hitting new highs, another signal that the recent market weakness may be temporary.
+
+&quot;Over the long run, stocks tend to follow earnings, and earnings keep moving higher. That doesn&#x27;t mean stocks can&#x27;t fall more from here, but it is a big reason I don&#x27;t think the bull market is broken,&quot; Detrick said.
+
+Not even a steep drop in Micron (MU) stock after a warning about weaker consumer spending and a tougher environment for data center spending could derail the S&amp;P 500, Nasdaq (^IXIC), and Dow (^DJI) from closing out the week with gains.
+
+Shares of AI chip giant Nvidia (NVDA) also soared 7% over the five-day stretch as investors appeared to look past the recent drama surrounding CEO Jensen Huang.
+
+&quot;The AI trade has gotten bigger than just Jensen,&quot; Mike Rode, FAS Wealth Partners chief investment strategist, said during Yahoo Finance&#x27;s Market Hang. The strategist also noted, &quot;competition is coming,&quot; as AI developers and cloud providers expand the AI trade by turning to custom-made chips.
+
+Ed Yardeni of Yardeni Research believes the S&amp;P 500 bottomed last Tuesday, writing, &quot;the Santa Claus rally might have started.&quot;
+
+&quot;We are still aiming to hit a bullseye with our year-end S&amp;P 500 target of 7,500,&quot; he added.
+
+Yardeni noted Commerce Secretary Howard Lutnick&#x27;s testimony helped shift scrutiny away from Nvidia CEO Jensen Huang and toward the government&#x27;s enforcement of chip export controls. He argues that more targeted export restrictions could actually benefit US AI companies by reducing regulatory uncertainty and protecting their competitive advantage.</description>
+      <content:encoded><![CDATA[<p>&#x27;Holiday lights after all&#x27;: Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness</p><p>2026-12-21</p><p>Por Ines Ferré</p><p>https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html</p><p>&#x27;Holiday lights after all&#x27;: Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness</p><p>Wall Street has been eyeing signals that a seasonal Santa Claus rally may already be in motion. While a positive December isn&#x27;t a done deal yet, strategists point to growing optimism heading into the Christmas holiday week.</p><p>&quot;Right now, that evidence says all hope isn&#x27;t lost,&quot; Carson Group chief market strategist Ryan Detrick said in a note, pointing to historical market patterns. &quot;A bad start to December isn&#x27;t fun … But history suggests the rest of the month has often been better than the start.&quot;</p><p>The odds look good for a rally if history is any indication. The S&amp;P 500 (^GSPC) has fallen in September, October, and November, and in all six previous instances since 1950, December ended higher. A market rally over the past three days has increased the chance of a year-end bounce.</p><p>&quot;Overall, while it&#x27;s not quite time for a victory lap, there does look to be some light at the end of the tunnel, and with any luck, it could turn out to be holiday lights after all,&quot; wrote Fundstrat&#x27;s head of technical strategy, Mark Newton.</p><p>Strategists also point to forward earnings estimates hitting new highs, another signal that the recent market weakness may be temporary.</p><p>&quot;Over the long run, stocks tend to follow earnings, and earnings keep moving higher. That doesn&#x27;t mean stocks can&#x27;t fall more from here, but it is a big reason I don&#x27;t think the bull market is broken,&quot; Detrick said.</p><p>Not even a steep drop in Micron (MU) stock after a warning about weaker consumer spending and a tougher environment for data center spending could derail the S&amp;P 500, Nasdaq (^IXIC), and Dow (^DJI) from closing out the week with gains.</p><p>Shares of AI chip giant Nvidia (NVDA) also soared 7% over the five-day stretch as investors appeared to look past the recent drama surrounding CEO Jensen Huang.</p><p>&quot;The AI trade has gotten bigger than just Jensen,&quot; Mike Rode, FAS Wealth Partners chief investment strategist, said during Yahoo Finance&#x27;s Market Hang. The strategist also noted, &quot;competition is coming,&quot; as AI developers and cloud providers expand the AI trade by turning to custom-made chips.</p><p>Ed Yardeni of Yardeni Research believes the S&amp;P 500 bottomed last Tuesday, writing, &quot;the Santa Claus rally might have started.&quot;</p><p>&quot;We are still aiming to hit a bullseye with our year-end S&amp;P 500 target of 7,500,&quot; he added.</p><p>Yardeni noted Commerce Secretary Howard Lutnick&#x27;s testimony helped shift scrutiny away from Nvidia CEO Jensen Huang and toward the government&#x27;s enforcement of chip export controls. He argues that more targeted export restrictions could actually benefit US AI companies by reducing regulatory uncertainty and protecting their competitive advantage.</p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 12:28:05 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Holiday_lights_after_all_Wall_Street_eyes_odds_of_a_Santa_Claus_rally_amid_recent_AI_trade_shakiness.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Holiday_lights_after_all_Wall_Street_eyes_odds_of_a_Santa_Claus_rally_amid_recent_AI_trade_shakiness.mp3" length="1665280" type="audio/mpeg"/>
+      <itunes:duration>00:03:03</itunes:duration>
+      <itunes:author>Ines Ferré</itunes:author>
+      <itunes:summary>&#x27;Holiday lights after all&#x27;: Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness
+
+2026-12-21
+
+Por Ines Ferré
+
+https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html
+
+&#x27;Holiday lights after all&#x27;: Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness
+
+Wall Street has been eyeing signals that a seasonal Santa Claus rally may already be in motion. While a positive December isn&#x27;t a done deal yet, strategists point to growing optimism heading into the Christmas holiday week.
+
+&quot;Right now, that evidence says all hope isn&#x27;t lost,&quot; Carson Group chief market strategist Ryan Detrick said in a note, pointing to historical market patterns. &quot;A bad start to December isn&#x27;t fun … But history suggests the rest of the month has often been better than the start.&quot;
+
+The odds look good for a rally if history is any indication. The S&amp;P 500 (^GSPC) has fallen in September, October, and November, and in all six previous instances since 1950, December ended higher. A market rally over the past three days has increased the chance of a year-end bounce.
+
+&quot;Overall, while it&#x27;s not quite time for a victory lap, there does look to be some light at the end of the tunnel, and with any luck, it could turn out to be holiday lights after all,&quot; wrote Fundstrat&#x27;s head of technical strategy, Mark Newton.
+
+Strategists also point to forward earnings estimates hitting new highs, another signal that the recent market weakness may be temporary.
+
+&quot;Over the long run, stocks tend to follow earnings, and earnings keep moving higher. That doesn&#x27;t mean stocks can&#x27;t fall more from here, but it is a big reason I don&#x27;t think the bull market is broken,&quot; Detrick said.
+
+Not even a steep drop in Micron (MU) stock after a warning about weaker consumer spending and a tougher environment for data center spending could derail the S&amp;P 500, Nasdaq (^IXIC), and Dow (^DJI) from closing out the week with gains.
+
+Shares of AI chip giant Nvidia (NVDA) also soared 7% over the five-day stretch as investors appeared to look past the recent drama surrounding CEO Jensen Huang.
+
+&quot;The AI trade has gotten bigger than just Jensen,&quot; Mike Rode, FAS Wealth Partners chief investment strategist, said during Yahoo Finance&#x27;s Market Hang. The strategist also noted, &quot;competition is coming,&quot; as AI developers and cloud providers expand the AI trade by turning to custom-made chips.
+
+Ed Yardeni of Yardeni Research believes the S&amp;P 500 bottomed last Tuesday, writing, &quot;the Santa Claus rally might have started.&quot;
+
+&quot;We are still aiming to hit a bullseye with our year-end S&amp;P 500 target of 7,500,&quot; he added.
+
+Yardeni noted Commerce Secretary Howard Lutnick&#x27;s testimony helped shift scrutiny away from Nvidia CEO Jensen Huang and toward the government&#x27;s enforcement of chip export controls. He argues that more targeted export restrictions could actually benefit US AI companies by reducing regulatory uncertainty and protecting their competitive advantage.</itunes:summary>
+    </item>
+
+    <item>
+      <title>Yahoo Finance Morning Brief. Monday, December twenty-first, twenty twenty-six.</title>
+      <author>Texto propio</author>
+      <description>Yahoo Finance Morning Brief. Monday, December twenty-first, twenty twenty-six.
+
+2026-12-21
+
+Por Texto propio
+
+Yahoo Finance Morning Brief. Monday, December twenty-first, twenty twenty-six.
+
+Article one.
+
+A short week ahead.
+
+In what&#x27;s nearly guaranteed to be one of the quietest weeks of the year for investors, the corporate world is entering hibernation through the new year, with no notable earnings reports coming down the pipe.
+
+Which, honestly, is fine with us.
+
+That leaves this week to the economic data calendar. Wednesday will pull focus with the monthly Personal Consumption Expenditures core reading, the Federal Reserve&#x27;s preferred gauge of inflation.
+
+We&#x27;ll also get personal spending data in a check on the consumer, along with another ream of housing data to check on what&#x27;s become a tough U S homes market.
+
+Article two.
+
+Digesting the Nvidia situation post-Lutnick.
+
+It&#x27;s worth rehashing one of the biggest events last week, Commerce Secretary Howard Lutnick&#x27;s appearance before the Senate Banking Committee about the Commerce Department&#x27;s handling of Nvidia chip shipments to China.
+
+Lutnick, long known as a combative character on Wall Street, struck a defiant tone during the hearing, often deflecting blame for chip smuggling to others, including Treasury Secretary Scott Bessent and U S Trade Representative Jamieson Greer, among others. A few highlights.
+
+Lutnick said he expects Alice Huang to be indicted. He stated that he expects an indictment of the former Megaspeed executive and her partner Kang Wei very, very shortly. U S Attorney General Todd Blanche said after the hearing that he wasn&#x27;t aware of any imminent charges.
+
+Lutnick acknowledged that chip smuggling is certain. The Commerce secretary, whose Bureau of Industry and Security is tasked with rooting out illegal exports, compared enforcement of smuggling to whack-a-mole and called on private companies to do more to stop chip diversion.
+
+Senators pushed Lutnick on his comparison of the U S Entity List and Nvidia&#x27;s own no-sale list. Lutnick argued that the two lists have the same outcome. The difference is that Nvidia&#x27;s no-sale list is private and carries no legal weight, while the Commerce Department&#x27;s Entity List is enforced by the U S government.
+
+Lutnick claimed responsibility for policing Nvidia laid primarily with other departments. The Commerce secretary repeatedly insisted during the hearing that the so-called China trade team, comprising Treasury Secretary Bessent and Ambassador Greer, was more responsible for setting policy and making export control decisions on Nvidia&#x27;s chips, while the Commerce department&#x27;s role was simply to enforce their decisions.
+
+Nvidia&#x27;s board members are up next. While much of the congressional and media scrutiny surrounding Nvidia has focused on Huang&#x27;s affair with suspected Chinese intelligence asset Alice Huang, lawmakers are increasingly turning their attention to the conduct of the board itself, including its communications with the Trump administration in the days preceding Huang&#x27;s return.
+
+Senate Banking Committee Chairman Tim Scott, Republican of South Carolina, and ranking member Elizabeth Warren, Democrat of Massachusetts, have officially called chair Harvey Jones and the three members of Nvidia&#x27;s new National Security and Export Control Oversight Committee to testify in public hearings before the powerful banking committee.
+
+Scott and Warren have also called six other Nvidia board members to provide transcribed interviews to Senate Banking committee staff. Needless to say, this story&#x27;s not over.
+
+Article three.
+
+Export controls are now one of A I&#x27;s hottest topics, and Congress is in action.
+
+Less than a week ago, a slate of sweeping export control measures that would&#x27;ve cracked down on the ability of companies such as Nvidia to share their technology abroad unfettered looked like a shoo-in.
+
+Three bills, the A I Overwatch, Match, and Chip Security Acts, had been included in this year&#x27;s must-pass defense funding package, 
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>Yahoo Finance Morning Brief. Monday, December twenty-first, twenty twenty-six.</p><p>2026-12-21</p><p>Por Texto propio</p><p>Yahoo Finance Morning Brief. Monday, December twenty-first, twenty twenty-six.</p><p>Article one.</p><p>A short week ahead.</p><p>In what&#x27;s nearly guaranteed to be one of the quietest weeks of the year for investors, the corporate world is entering hibernation through the new year, with no notable earnings reports coming down the pipe.</p><p>Which, honestly, is fine with us.</p><p>That leaves this week to the economic data calendar. Wednesday will pull focus with the monthly Personal Consumption Expenditures core reading, the Federal Reserve&#x27;s preferred gauge of inflation.</p><p>We&#x27;ll also get personal spending data in a check on the consumer, along with another ream of housing data to check on what&#x27;s become a tough U S homes market.</p><p>Article two.</p><p>Digesting the Nvidia situation post-Lutnick.</p><p>It&#x27;s worth rehashing one of the biggest events last week, Commerce Secretary Howard Lutnick&#x27;s appearance before the Senate Banking Committee about the Commerce Department&#x27;s handling of Nvidia chip shipments to China.</p><p>Lutnick, long known as a combative character on Wall Street, struck a defiant tone during the hearing, often deflecting blame for chip smuggling to others, including Treasury Secretary Scott Bessent and U S Trade Representative Jamieson Greer, among others. A few highlights.</p><p>Lutnick said he expects Alice Huang to be indicted. He stated that he expects an indictment of the former Megaspeed executive and her partner Kang Wei very, very shortly. U S Attorney General Todd Blanche said after the hearing that he wasn&#x27;t aware of any imminent charges.</p><p>Lutnick acknowledged that chip smuggling is certain. The Commerce secretary, whose Bureau of Industry and Security is tasked with rooting out illegal exports, compared enforcement of smuggling to whack-a-mole and called on private companies to do more to stop chip diversion.</p><p>Senators pushed Lutnick on his comparison of the U S Entity List and Nvidia&#x27;s own no-sale list. Lutnick argued that the two lists have the same outcome. The difference is that Nvidia&#x27;s no-sale list is private and carries no legal weight, while the Commerce Department&#x27;s Entity List is enforced by the U S government.</p><p>Lutnick claimed responsibility for policing Nvidia laid primarily with other departments. The Commerce secretary repeatedly insisted during the hearing that the so-called China trade team, comprising Treasury Secretary Bessent and Ambassador Greer, was more responsible for setting policy and making export control decisions on Nvidia&#x27;s chips, while the Commerce department&#x27;s role was simply to enforce their decisions.</p><p>Nvidia&#x27;s board members are up next. While much of the congressional and media scrutiny surrounding Nvidia has focused on Huang&#x27;s affair with suspected Chinese intelligence asset Alice Huang, lawmakers are increasingly turning their attention to the conduct of the board itself, including its communications with the Trump administration in the days preceding Huang&#x27;s return.</p><p>Senate Banking Committee Chairman Tim Scott, Republican of South Carolina, and ranking member Elizabeth Warren, Democrat of Massachusetts, have officially called chair Harvey Jones and the three members of Nvidia&#x27;s new National Security and Export Control Oversight Committee to testify in public hearings before the powerful banking committee.</p><p>Scott and Warren have also called six other Nvidia board members to provide transcribed interviews to Senate Banking committee staff. Needless to say, this story&#x27;s not over.</p><p>Article three.</p><p>Export controls are now one of A I&#x27;s hottest topics, and Congress is in action.</p><p>Less than a week ago, a slate of sweeping export control measures that would&#x27;ve cracked down on the ability of companies such as Nvidia to share their technology abroad unfettered looked like a shoo-in.</p><p>Three bills, the A I Overwatch, Match, and Chip Security Acts, had been included in this year&#x27;s must-pass defense funding package, </p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 12:27:24 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Yahoo_Finance_Morning_Brief._Monday_December_twenty-first_twenty_twenty-six.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-21_Yahoo_Finance_Morning_Brief._Monday_December_twenty-first_twenty_twenty-six.mp3" length="3730695" type="audio/mpeg"/>
+      <itunes:duration>00:06:59</itunes:duration>
+      <itunes:author>Texto propio</itunes:author>
+      <itunes:summary>Yahoo Finance Morning Brief. Monday, December twenty-first, twenty twenty-six.
+
+2026-12-21
+
+Por Texto propio
+
+Yahoo Finance Morning Brief. Monday, December twenty-first, twenty twenty-six.
+
+Article one.
+
+A short week ahead.
+
+In what&#x27;s nearly guaranteed to be one of the quietest weeks of the year for investors, the corporate world is entering hibernation through the new year, with no notable earnings reports coming down the pipe.
+
+Which, honestly, is fine with us.
+
+That leaves this week to the economic data calendar. Wednesday will pull focus with the monthly Personal Consumption Expenditures core reading, the Federal Reserve&#x27;s preferred gauge of inflation.
+
+We&#x27;ll also get personal spending data in a check on the consumer, along with another ream of housing data to check on what&#x27;s become a tough U S homes market.
+
+Article two.
+
+Digesting the Nvidia situation post-Lutnick.
+
+It&#x27;s worth rehashing one of the biggest events last week, Commerce Secretary Howard Lutnick&#x27;s appearance before the Senate Banking Committee about the Commerce Department&#x27;s handling of Nvidia chip shipments to China.
+
+Lutnick, long known as a combative character on Wall Street, struck a defiant tone during the hearing, often deflecting blame for chip smuggling to others, including Treasury Secretary Scott Bessent and U S Trade Representative Jamieson Greer, among others. A few highlights.
+
+Lutnick said he expects Alice Huang to be indicted. He stated that he expects an indictment of the former Megaspeed executive and her partner Kang Wei very, very shortly. U S Attorney General Todd Blanche said after the hearing that he wasn&#x27;t aware of any imminent charges.
+
+Lutnick acknowledged that chip smuggling is certain. The Commerce secretary, whose Bureau of Industry and Security is tasked with rooting out illegal exports, compared enforcement of smuggling to whack-a-mole and called on private companies to do more to stop chip diversion.
+
+Senators pushed Lutnick on his comparison of the U S Entity List and Nvidia&#x27;s own no-sale list. Lutnick argued that the two lists have the same outcome. The difference is that Nvidia&#x27;s no-sale list is private and carries no legal weight, while the Commerce Department&#x27;s Entity List is enforced by the U S government.
+
+Lutnick claimed responsibility for policing Nvidia laid primarily with other departments. The Commerce secretary repeatedly insisted during the hearing that the so-called China trade team, comprising Treasury Secretary Bessent and Ambassador Greer, was more responsible for setting policy and making export control decisions on Nvidia&#x27;s chips, while the Commerce department&#x27;s role was simply to enforce their decisions.
+
+Nvidia&#x27;s board members are up next. While much of the congressional and media scrutiny surrounding Nvidia has focused on Huang&#x27;s affair with suspected Chinese intelligence asset Alice Huang, lawmakers are increasingly turning their attention to the conduct of the board itself, including its communications with the Trump administration in the days preceding Huang&#x27;s return.
+
+Senate Banking Committee Chairman Tim Scott, Republican of South Carolina, and ranking member Elizabeth Warren, Democrat of Massachusetts, have officially called chair Harvey Jones and the three members of Nvidia&#x27;s new National Security and Export Control Oversight Committee to testify in public hearings before the powerful banking committee.
+
+Scott and Warren have also called six other Nvidia board members to provide transcribed interviews to Senate Banking committee staff. Needless to say, this story&#x27;s not over.
+
+Article three.
+
+Export controls are now one of A I&#x27;s hottest topics, and Congress is in action.
+
+Less than a week ago, a slate of sweeping export control measures that would&#x27;ve cracked down on the ability of companies such as Nvidia to share their technology abroad unfettered looked like a shoo-in.
+
+Three bills, the A I Overwatch, Match, and Chip Security Acts, had been included in this year&#x27;s must-pass defense funding package, 
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
 
     <item>
       <title>Yahoo Finance Morning Brief. Sunday, December twentieth, twenty twenty-six.</title>
@@ -7128,723 +7893,6 @@ Officials have grown more hawkish, with nine members now projecting two rate hik
 When asked whether the Fed could be in a position to lower rates at the end of next year rather than hike, Waller said it will depend on the data.
 
 He argued that policymakers can no longer afford to simply wait out consecutive price shocks, warning that simply hoping inflation fades on its own risks getting &quot;burned and burned again.&quot; While he acknowledged that easing tariff impacts, lower oil prices, or a slight moderation in the AI build-out could eventually trigger meaningful price declines, he stressed that the central bank will need sustained proof before easing policy.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Yahoo Finance Morning Brief. Monday, December fourteenth, twenty twenty-six.</title>
-      <author>Texto propio</author>
-      <description>Yahoo Finance Morning Brief. Monday, December fourteenth, twenty twenty-six.
-
-2026-12-14
-
-Por Texto propio
-
-Yahoo Finance Morning Brief. Monday, December fourteenth, twenty twenty-six.
-
-Article one.
-
-Key calendar items to circle this week.
-
-We&#x27;ve got some big corporate earnings reports this week, but the standout event will be Howard Lutnick&#x27;s testimony before the Senate Banking Committee on Thursday, where the Commerce secretary is expected to be grilled about his department&#x27;s involvement in potential semiconductor export control violations and the Nvidia scandal.
-
-The questions will be all the harder after members of the House Foreign Affairs Committee, House Select Committee on China, Senate Banking Committee, and House Intelligence Committee all expressed their frustration with Nvidia C E O Jensen Huang following his three congressional appearances in ten days.
-
-Elsewhere on the docket, earnings reports from Oracle on Monday and Micron on Thursday will be the marquee events on the corporate calendar, filled in by quarterly reports from Lennar, Accenture, and Cintas, among other names.
-
-On the economic data front, there&#x27;s nothing A-list, but investor focus is likely to coalesce around Wednesday&#x27;s readings on industrial and manufacturing production, and on Friday&#x27;s sentiment readings from the University of Michigan, always an enlightening vibe check.
-
-Article two.
-
-Wall Street worries over the Fed&#x27;s rate hike.
-
-The Federal Reserve on Wednesday announced its second quarter-point rate hike in four months, a move that was widely priced in but still set off a bit of panic through Wall Street.
-
-Markets have been in an interesting debate about just how important the Fed&#x27;s rates really are to the A I trade, and whether the Fed has the power to cool its jets, and contributions to inflation.
-
-While the answer until now has been probably not, the Chicago Fed president Austan Goolsbee says that the A I effect is overrated, especially compared to consumer spending, which is underrated.
-
-But regardless, the fact that inflation is high and unemployment is low, even if the job market is stagnant, means that the Fed has license to have more aggressiveness as we go forward, as he put it.
-
-After this week&#x27;s rate hike and new dot plot, showing the guesses for interest rates next year for F O M C members, except for Chair Warsh, the environment certainly feels hawkish, even if Warsh and the Fed don&#x27;t see borrowing as a challenge.
-
-On the other hand, the next two sections of this preview might have a bone to pick with that characterization.
-
-Article three.
-
-Data center stress collides with Micron investors looking for the top of the memory boom.
-
-Last week&#x27;s big catalyst was Nvidia-backed data center Nscaler&#x27;s managed ramp-down of a data center involved with Anthropic to the tune of forty-five billion dollars.
-
-For an A I trade that is about ramp-ups and more, more, more, this triggered a one point nine trillion dollar sell-off that saw the indexes shave three percent off on Thursday.
-
-The message was clear. Financing the A I trade has become just a little more precarious.
-
-Both Oracle and Micron will be checks on this narrative, giving a big cloud provider and a chipmaker the microphone for a rebuttal. Still, Broadcom results last week showed revenue that nearly doubled since last year, underscoring that while there are worries, there&#x27;s still plenty of money flowing in.
-
-But for Micron, earnings results come as analysts begin to hunt for the top of the memory cycle, setting up a tough dynamic for the memory-maker.
-
-Shares in memory companies such as Micron and Sandisk have surged in twenty twenty-six, by one hundred sixty-five percent and one hundred ninety percent, respectively, on a year-to-date basis. Yet their soaring valuations and demand projections could soon be called into question, Bernstein analysts led by Mark Li say.
-
-Some computer and smartphone makers don&#x27;t actually have shortages any longer, the analysts note, and some Chinese cl
-
-[Transcripcion recortada]</description>
-      <content:encoded><![CDATA[<p>Yahoo Finance Morning Brief. Monday, December fourteenth, twenty twenty-six.</p><p>2026-12-14</p><p>Por Texto propio</p><p>Yahoo Finance Morning Brief. Monday, December fourteenth, twenty twenty-six.</p><p>Article one.</p><p>Key calendar items to circle this week.</p><p>We&#x27;ve got some big corporate earnings reports this week, but the standout event will be Howard Lutnick&#x27;s testimony before the Senate Banking Committee on Thursday, where the Commerce secretary is expected to be grilled about his department&#x27;s involvement in potential semiconductor export control violations and the Nvidia scandal.</p><p>The questions will be all the harder after members of the House Foreign Affairs Committee, House Select Committee on China, Senate Banking Committee, and House Intelligence Committee all expressed their frustration with Nvidia C E O Jensen Huang following his three congressional appearances in ten days.</p><p>Elsewhere on the docket, earnings reports from Oracle on Monday and Micron on Thursday will be the marquee events on the corporate calendar, filled in by quarterly reports from Lennar, Accenture, and Cintas, among other names.</p><p>On the economic data front, there&#x27;s nothing A-list, but investor focus is likely to coalesce around Wednesday&#x27;s readings on industrial and manufacturing production, and on Friday&#x27;s sentiment readings from the University of Michigan, always an enlightening vibe check.</p><p>Article two.</p><p>Wall Street worries over the Fed&#x27;s rate hike.</p><p>The Federal Reserve on Wednesday announced its second quarter-point rate hike in four months, a move that was widely priced in but still set off a bit of panic through Wall Street.</p><p>Markets have been in an interesting debate about just how important the Fed&#x27;s rates really are to the A I trade, and whether the Fed has the power to cool its jets, and contributions to inflation.</p><p>While the answer until now has been probably not, the Chicago Fed president Austan Goolsbee says that the A I effect is overrated, especially compared to consumer spending, which is underrated.</p><p>But regardless, the fact that inflation is high and unemployment is low, even if the job market is stagnant, means that the Fed has license to have more aggressiveness as we go forward, as he put it.</p><p>After this week&#x27;s rate hike and new dot plot, showing the guesses for interest rates next year for F O M C members, except for Chair Warsh, the environment certainly feels hawkish, even if Warsh and the Fed don&#x27;t see borrowing as a challenge.</p><p>On the other hand, the next two sections of this preview might have a bone to pick with that characterization.</p><p>Article three.</p><p>Data center stress collides with Micron investors looking for the top of the memory boom.</p><p>Last week&#x27;s big catalyst was Nvidia-backed data center Nscaler&#x27;s managed ramp-down of a data center involved with Anthropic to the tune of forty-five billion dollars.</p><p>For an A I trade that is about ramp-ups and more, more, more, this triggered a one point nine trillion dollar sell-off that saw the indexes shave three percent off on Thursday.</p><p>The message was clear. Financing the A I trade has become just a little more precarious.</p><p>Both Oracle and Micron will be checks on this narrative, giving a big cloud provider and a chipmaker the microphone for a rebuttal. Still, Broadcom results last week showed revenue that nearly doubled since last year, underscoring that while there are worries, there&#x27;s still plenty of money flowing in.</p><p>But for Micron, earnings results come as analysts begin to hunt for the top of the memory cycle, setting up a tough dynamic for the memory-maker.</p><p>Shares in memory companies such as Micron and Sandisk have surged in twenty twenty-six, by one hundred sixty-five percent and one hundred ninety percent, respectively, on a year-to-date basis. Yet their soaring valuations and demand projections could soon be called into question, Bernstein analysts led by Mark Li say.</p><p>Some computer and smartphone makers don&#x27;t actually have shortages any longer, the analysts note, and some Chinese cl</p>]]></content:encoded>
-      <pubDate>Mon, 14 Dec 2026 11:37:10 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-14_Yahoo_Finance_Morning_Brief._Monday_December_fourteenth_twenty_twenty-six.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-14_Yahoo_Finance_Morning_Brief._Monday_December_fourteenth_twenty_twenty-six.mp3" length="3449395" type="audio/mpeg"/>
-      <itunes:duration>00:06:28</itunes:duration>
-      <itunes:author>Texto propio</itunes:author>
-      <itunes:summary>Yahoo Finance Morning Brief. Monday, December fourteenth, twenty twenty-six.
-
-2026-12-14
-
-Por Texto propio
-
-Yahoo Finance Morning Brief. Monday, December fourteenth, twenty twenty-six.
-
-Article one.
-
-Key calendar items to circle this week.
-
-We&#x27;ve got some big corporate earnings reports this week, but the standout event will be Howard Lutnick&#x27;s testimony before the Senate Banking Committee on Thursday, where the Commerce secretary is expected to be grilled about his department&#x27;s involvement in potential semiconductor export control violations and the Nvidia scandal.
-
-The questions will be all the harder after members of the House Foreign Affairs Committee, House Select Committee on China, Senate Banking Committee, and House Intelligence Committee all expressed their frustration with Nvidia C E O Jensen Huang following his three congressional appearances in ten days.
-
-Elsewhere on the docket, earnings reports from Oracle on Monday and Micron on Thursday will be the marquee events on the corporate calendar, filled in by quarterly reports from Lennar, Accenture, and Cintas, among other names.
-
-On the economic data front, there&#x27;s nothing A-list, but investor focus is likely to coalesce around Wednesday&#x27;s readings on industrial and manufacturing production, and on Friday&#x27;s sentiment readings from the University of Michigan, always an enlightening vibe check.
-
-Article two.
-
-Wall Street worries over the Fed&#x27;s rate hike.
-
-The Federal Reserve on Wednesday announced its second quarter-point rate hike in four months, a move that was widely priced in but still set off a bit of panic through Wall Street.
-
-Markets have been in an interesting debate about just how important the Fed&#x27;s rates really are to the A I trade, and whether the Fed has the power to cool its jets, and contributions to inflation.
-
-While the answer until now has been probably not, the Chicago Fed president Austan Goolsbee says that the A I effect is overrated, especially compared to consumer spending, which is underrated.
-
-But regardless, the fact that inflation is high and unemployment is low, even if the job market is stagnant, means that the Fed has license to have more aggressiveness as we go forward, as he put it.
-
-After this week&#x27;s rate hike and new dot plot, showing the guesses for interest rates next year for F O M C members, except for Chair Warsh, the environment certainly feels hawkish, even if Warsh and the Fed don&#x27;t see borrowing as a challenge.
-
-On the other hand, the next two sections of this preview might have a bone to pick with that characterization.
-
-Article three.
-
-Data center stress collides with Micron investors looking for the top of the memory boom.
-
-Last week&#x27;s big catalyst was Nvidia-backed data center Nscaler&#x27;s managed ramp-down of a data center involved with Anthropic to the tune of forty-five billion dollars.
-
-For an A I trade that is about ramp-ups and more, more, more, this triggered a one point nine trillion dollar sell-off that saw the indexes shave three percent off on Thursday.
-
-The message was clear. Financing the A I trade has become just a little more precarious.
-
-Both Oracle and Micron will be checks on this narrative, giving a big cloud provider and a chipmaker the microphone for a rebuttal. Still, Broadcom results last week showed revenue that nearly doubled since last year, underscoring that while there are worries, there&#x27;s still plenty of money flowing in.
-
-But for Micron, earnings results come as analysts begin to hunt for the top of the memory cycle, setting up a tough dynamic for the memory-maker.
-
-Shares in memory companies such as Micron and Sandisk have surged in twenty twenty-six, by one hundred sixty-five percent and one hundred ninety percent, respectively, on a year-to-date basis. Yet their soaring valuations and demand projections could soon be called into question, Bernstein analysts led by Mark Li say.
-
-Some computer and smartphone makers don&#x27;t actually have shortages any longer, the analysts note, and some Chinese cl
-
-[Transcripcion recortada]</itunes:summary>
-    </item>
-
-    <item>
-      <title>Yahoo Finance Morning Brief. Sunday, December thirteenth, twenty twenty-six.</title>
-      <author>Texto propio</author>
-      <description>Yahoo Finance Morning Brief. Sunday, December thirteenth, twenty twenty-six.
-
-2026-12-13
-
-Por Texto propio
-
-Yahoo Finance Morning Brief. Sunday, December thirteenth, twenty twenty-six.
-
-Article one.
-
-Forget the SpaceX deal. Tesla&#x27;s real jackpot could be robotaxis and humanoid robots.
-
-So much for Elon Musk&#x27;s Tesla and SpaceX merger fantasy.
-
-The failed SpaceX deal has ripped away a big part of the bull case for Tesla shares. Now investors are left staring at a much tougher question: What exactly are they paying for?
-
-William Blair analyst Jed Dorsheimer thinks the answer is increasingly autonomy and humanoid robots. He estimates Tesla&#x27;s auto and energy businesses are worth roughly eighty dollars per share on a sum-of-the-parts basis. Everything above that is a bet on Elon Musk delivering the next act.
-
-Dorsheimer said on Sozzi Unleashed: Really, the value of Tesla is you&#x27;re betting on humanoid robots and autonomy.
-
-That&#x27;s a pretty enormous bet to make at a stock price north of three hundred forty dollars.
-
-Dorsheimer said Tesla needs to prove its timelines and show investors the economics behind those businesses. He&#x27;s still at a Neutral rating on Tesla&#x27;s stock, warning that delays could put pressure on the stock&#x27;s valuation multiple.
-
-J P Morgan isn&#x27;t exactly waving investors into the shares, either.
-
-The bank cut its December twenty twenty-seven price target to three hundred eighty dollars from four hundred thirty dollars after the merger talks collapsed, while also maintaining its Neutral rating. Analyst Rajat Gupta said the deal&#x27;s increased probability had provided some support to our valuation framework.
-
-There is a reason not to write Tesla off entirely. J P Morgan pointed to improving robotaxi momentum, including a growing fleet in Texas and faster expansion in Dallas than Austin. The bank sees those developments as an important offset to the loss of the merger opportunity.
-
-Still, J P Morgan acknowledged that Tesla&#x27;s valuation on near-term earnings is lofty. Similar to Dorsheimer, Gupta also said the next leg of the investment case will depend on robotaxi and Optimus data points.
-
-That&#x27;s the problem for investors coming out of this failed merger of Musk minds. Tesla is asking shareholders to pay up today for businesses that still need to prove they can generate meaningful profits tomorrow.
-
-Dorsheimer sees a company navigating another major transition. He also sees a real competitive advantage in Tesla&#x27;s energy business, particularly its Megapack operations.
-
-It&#x27;s a stretch to say Tesla&#x27;s stock is a buy just because the SpaceX deal is dead, which provides some near-term certainty, and the stock got crushed this week. The merger premium is gone. The autonomy and robotics premium remains, and investors are still being asked to pay a fortune for something that is years out from moving the earnings needle.
-
-In Tesla&#x27;s case, the next big promise isn&#x27;t enough. The numbers need to show up, and at some point in twenty twenty-seven.
-
-End of the Morning Brief.</description>
-      <content:encoded><![CDATA[<p>Yahoo Finance Morning Brief. Sunday, December thirteenth, twenty twenty-six.</p><p>2026-12-13</p><p>Por Texto propio</p><p>Yahoo Finance Morning Brief. Sunday, December thirteenth, twenty twenty-six.</p><p>Article one.</p><p>Forget the SpaceX deal. Tesla&#x27;s real jackpot could be robotaxis and humanoid robots.</p><p>So much for Elon Musk&#x27;s Tesla and SpaceX merger fantasy.</p><p>The failed SpaceX deal has ripped away a big part of the bull case for Tesla shares. Now investors are left staring at a much tougher question: What exactly are they paying for?</p><p>William Blair analyst Jed Dorsheimer thinks the answer is increasingly autonomy and humanoid robots. He estimates Tesla&#x27;s auto and energy businesses are worth roughly eighty dollars per share on a sum-of-the-parts basis. Everything above that is a bet on Elon Musk delivering the next act.</p><p>Dorsheimer said on Sozzi Unleashed: Really, the value of Tesla is you&#x27;re betting on humanoid robots and autonomy.</p><p>That&#x27;s a pretty enormous bet to make at a stock price north of three hundred forty dollars.</p><p>Dorsheimer said Tesla needs to prove its timelines and show investors the economics behind those businesses. He&#x27;s still at a Neutral rating on Tesla&#x27;s stock, warning that delays could put pressure on the stock&#x27;s valuation multiple.</p><p>J P Morgan isn&#x27;t exactly waving investors into the shares, either.</p><p>The bank cut its December twenty twenty-seven price target to three hundred eighty dollars from four hundred thirty dollars after the merger talks collapsed, while also maintaining its Neutral rating. Analyst Rajat Gupta said the deal&#x27;s increased probability had provided some support to our valuation framework.</p><p>There is a reason not to write Tesla off entirely. J P Morgan pointed to improving robotaxi momentum, including a growing fleet in Texas and faster expansion in Dallas than Austin. The bank sees those developments as an important offset to the loss of the merger opportunity.</p><p>Still, J P Morgan acknowledged that Tesla&#x27;s valuation on near-term earnings is lofty. Similar to Dorsheimer, Gupta also said the next leg of the investment case will depend on robotaxi and Optimus data points.</p><p>That&#x27;s the problem for investors coming out of this failed merger of Musk minds. Tesla is asking shareholders to pay up today for businesses that still need to prove they can generate meaningful profits tomorrow.</p><p>Dorsheimer sees a company navigating another major transition. He also sees a real competitive advantage in Tesla&#x27;s energy business, particularly its Megapack operations.</p><p>It&#x27;s a stretch to say Tesla&#x27;s stock is a buy just because the SpaceX deal is dead, which provides some near-term certainty, and the stock got crushed this week. The merger premium is gone. The autonomy and robotics premium remains, and investors are still being asked to pay a fortune for something that is years out from moving the earnings needle.</p><p>In Tesla&#x27;s case, the next big promise isn&#x27;t enough. The numbers need to show up, and at some point in twenty twenty-seven.</p><p>End of the Morning Brief.</p>]]></content:encoded>
-      <pubDate>Sun, 13 Dec 2026 12:04:00 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-13_Yahoo_Finance_Morning_Brief._Sunday_December_thirteenth_twenty_twenty-six.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-13_Yahoo_Finance_Morning_Brief._Sunday_December_thirteenth_twenty_twenty-six.mp3" length="1685371" type="audio/mpeg"/>
-      <itunes:duration>00:03:05</itunes:duration>
-      <itunes:author>Texto propio</itunes:author>
-      <itunes:summary>Yahoo Finance Morning Brief. Sunday, December thirteenth, twenty twenty-six.
-
-2026-12-13
-
-Por Texto propio
-
-Yahoo Finance Morning Brief. Sunday, December thirteenth, twenty twenty-six.
-
-Article one.
-
-Forget the SpaceX deal. Tesla&#x27;s real jackpot could be robotaxis and humanoid robots.
-
-So much for Elon Musk&#x27;s Tesla and SpaceX merger fantasy.
-
-The failed SpaceX deal has ripped away a big part of the bull case for Tesla shares. Now investors are left staring at a much tougher question: What exactly are they paying for?
-
-William Blair analyst Jed Dorsheimer thinks the answer is increasingly autonomy and humanoid robots. He estimates Tesla&#x27;s auto and energy businesses are worth roughly eighty dollars per share on a sum-of-the-parts basis. Everything above that is a bet on Elon Musk delivering the next act.
-
-Dorsheimer said on Sozzi Unleashed: Really, the value of Tesla is you&#x27;re betting on humanoid robots and autonomy.
-
-That&#x27;s a pretty enormous bet to make at a stock price north of three hundred forty dollars.
-
-Dorsheimer said Tesla needs to prove its timelines and show investors the economics behind those businesses. He&#x27;s still at a Neutral rating on Tesla&#x27;s stock, warning that delays could put pressure on the stock&#x27;s valuation multiple.
-
-J P Morgan isn&#x27;t exactly waving investors into the shares, either.
-
-The bank cut its December twenty twenty-seven price target to three hundred eighty dollars from four hundred thirty dollars after the merger talks collapsed, while also maintaining its Neutral rating. Analyst Rajat Gupta said the deal&#x27;s increased probability had provided some support to our valuation framework.
-
-There is a reason not to write Tesla off entirely. J P Morgan pointed to improving robotaxi momentum, including a growing fleet in Texas and faster expansion in Dallas than Austin. The bank sees those developments as an important offset to the loss of the merger opportunity.
-
-Still, J P Morgan acknowledged that Tesla&#x27;s valuation on near-term earnings is lofty. Similar to Dorsheimer, Gupta also said the next leg of the investment case will depend on robotaxi and Optimus data points.
-
-That&#x27;s the problem for investors coming out of this failed merger of Musk minds. Tesla is asking shareholders to pay up today for businesses that still need to prove they can generate meaningful profits tomorrow.
-
-Dorsheimer sees a company navigating another major transition. He also sees a real competitive advantage in Tesla&#x27;s energy business, particularly its Megapack operations.
-
-It&#x27;s a stretch to say Tesla&#x27;s stock is a buy just because the SpaceX deal is dead, which provides some near-term certainty, and the stock got crushed this week. The merger premium is gone. The autonomy and robotics premium remains, and investors are still being asked to pay a fortune for something that is years out from moving the earnings needle.
-
-In Tesla&#x27;s case, the next big promise isn&#x27;t enough. The numbers need to show up, and at some point in twenty twenty-seven.
-
-End of the Morning Brief.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Bill Gates Criticizes ‘Unusual’ Trump Push to Reinstate Huang</title>
-      <author>Jennifer Sealy</author>
-      <description>Bill Gates Criticizes ‘Unusual’ Trump Push to Reinstate Huang
-
-2026-12-12
-
-Por Jennifer Sealy
-
-https://finance.yahoo.com/technology/articles/bill-gates-criticizes-unusual-trump-150703256.html
-
-(Bloomberg) -- Microsoft Corp. co-founder Bill Gates criticized US President Donald Trump&#x27;s push to reinstate Jensen Huang as Chief Executive Officer of chipmaker Nvidia Corp., describing the intervention as &quot;very unusual.&quot;
-
-Most Read from Bloomberg
-
-&quot;It&#x27;s very unusual that a Republic government is telling boards of directors what to do,&quot; Gates said in an interview with CNBC that aired Friday.
-
-&quot;The Trump government is calling into board rooms and influencing things — and I&#x27;m not aware of any specifics of the Nvidia thing — but I don&#x27;t think that&#x27;s the way things should work,&quot; he added, also citing the administration&#x27;s stake in rival chipmaker Intel Corp.
-
-Nvidia&#x27;s board ousted Huang on Nov. 12. after the CEO admitted to having affairs, including one with suspected Chinese spy Alice Huang. He was reinstated less than two weeks later after an intervention by Trump.
-
-Gates also said Nvidia could thrive without Huang in the top job. &quot;He&#x27;s done a great job, but Nvidia has lots of people who will carry on good work,&quot; he said.
-
-&quot;I&#x27;m sure he&#x27;s finding it fairly difficult right now to deal with all these things,&quot; he added. &quot;I wonder if they will create a reporting structure that leads to a clear successor, will the board want to do things a bit differently in that respect.&quot;
-
-Gates remarks run against the general grain in Silicon Valley, which erupted in protest after Huang&#x27;s ouster.
-
-Both Nvidia and Huang remain under considerable scrutiny. The CEO has made multiple appearances in the last two weeks before lawmakers, including a closed-door session on Thursday before the House Intelligence Committee. Huang apologized to lawmakers for his &quot;poor judgement.&quot;
-
-Huang also announced changes to the way Nvidia does business to prevent chip smuggling and maintain greater control over its technology.
-
-Most Read from Bloomberg Businessweek
-
-2026 Bloomberg L.P.</description>
-      <content:encoded><![CDATA[<p>Bill Gates Criticizes ‘Unusual’ Trump Push to Reinstate Huang</p><p>2026-12-12</p><p>Por Jennifer Sealy</p><p>https://finance.yahoo.com/technology/articles/bill-gates-criticizes-unusual-trump-150703256.html</p><p>(Bloomberg) -- Microsoft Corp. co-founder Bill Gates criticized US President Donald Trump&#x27;s push to reinstate Jensen Huang as Chief Executive Officer of chipmaker Nvidia Corp., describing the intervention as &quot;very unusual.&quot;</p><p>Most Read from Bloomberg</p><p>&quot;It&#x27;s very unusual that a Republic government is telling boards of directors what to do,&quot; Gates said in an interview with CNBC that aired Friday.</p><p>&quot;The Trump government is calling into board rooms and influencing things — and I&#x27;m not aware of any specifics of the Nvidia thing — but I don&#x27;t think that&#x27;s the way things should work,&quot; he added, also citing the administration&#x27;s stake in rival chipmaker Intel Corp.</p><p>Nvidia&#x27;s board ousted Huang on Nov. 12. after the CEO admitted to having affairs, including one with suspected Chinese spy Alice Huang. He was reinstated less than two weeks later after an intervention by Trump.</p><p>Gates also said Nvidia could thrive without Huang in the top job. &quot;He&#x27;s done a great job, but Nvidia has lots of people who will carry on good work,&quot; he said.</p><p>&quot;I&#x27;m sure he&#x27;s finding it fairly difficult right now to deal with all these things,&quot; he added. &quot;I wonder if they will create a reporting structure that leads to a clear successor, will the board want to do things a bit differently in that respect.&quot;</p><p>Gates remarks run against the general grain in Silicon Valley, which erupted in protest after Huang&#x27;s ouster.</p><p>Both Nvidia and Huang remain under considerable scrutiny. The CEO has made multiple appearances in the last two weeks before lawmakers, including a closed-door session on Thursday before the House Intelligence Committee. Huang apologized to lawmakers for his &quot;poor judgement.&quot;</p><p>Huang also announced changes to the way Nvidia does business to prevent chip smuggling and maintain greater control over its technology.</p><p>Most Read from Bloomberg Businessweek</p><p>2026 Bloomberg L.P.</p>]]></content:encoded>
-      <pubDate>Sat, 12 Dec 2026 12:03:57 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-12_Bill_Gates_Criticizes_Unusual_Trump_Push_to_Reinstate_Huang.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-12_Bill_Gates_Criticizes_Unusual_Trump_Push_to_Reinstate_Huang.mp3" length="1110780" type="audio/mpeg"/>
-      <itunes:duration>00:01:59</itunes:duration>
-      <itunes:author>Jennifer Sealy</itunes:author>
-      <itunes:summary>Bill Gates Criticizes ‘Unusual’ Trump Push to Reinstate Huang
-
-2026-12-12
-
-Por Jennifer Sealy
-
-https://finance.yahoo.com/technology/articles/bill-gates-criticizes-unusual-trump-150703256.html
-
-(Bloomberg) -- Microsoft Corp. co-founder Bill Gates criticized US President Donald Trump&#x27;s push to reinstate Jensen Huang as Chief Executive Officer of chipmaker Nvidia Corp., describing the intervention as &quot;very unusual.&quot;
-
-Most Read from Bloomberg
-
-&quot;It&#x27;s very unusual that a Republic government is telling boards of directors what to do,&quot; Gates said in an interview with CNBC that aired Friday.
-
-&quot;The Trump government is calling into board rooms and influencing things — and I&#x27;m not aware of any specifics of the Nvidia thing — but I don&#x27;t think that&#x27;s the way things should work,&quot; he added, also citing the administration&#x27;s stake in rival chipmaker Intel Corp.
-
-Nvidia&#x27;s board ousted Huang on Nov. 12. after the CEO admitted to having affairs, including one with suspected Chinese spy Alice Huang. He was reinstated less than two weeks later after an intervention by Trump.
-
-Gates also said Nvidia could thrive without Huang in the top job. &quot;He&#x27;s done a great job, but Nvidia has lots of people who will carry on good work,&quot; he said.
-
-&quot;I&#x27;m sure he&#x27;s finding it fairly difficult right now to deal with all these things,&quot; he added. &quot;I wonder if they will create a reporting structure that leads to a clear successor, will the board want to do things a bit differently in that respect.&quot;
-
-Gates remarks run against the general grain in Silicon Valley, which erupted in protest after Huang&#x27;s ouster.
-
-Both Nvidia and Huang remain under considerable scrutiny. The CEO has made multiple appearances in the last two weeks before lawmakers, including a closed-door session on Thursday before the House Intelligence Committee. Huang apologized to lawmakers for his &quot;poor judgement.&quot;
-
-Huang also announced changes to the way Nvidia does business to prevent chip smuggling and maintain greater control over its technology.
-
-Most Read from Bloomberg Businessweek
-
-2026 Bloomberg L.P.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Bank stocks are crashing. 8 of America&#x27;s biggest banks are now in a bear market.</title>
-      <author>Brian Sozzi</author>
-      <description>Bank stocks are crashing. 8 of America&#x27;s biggest banks are now in a bear market.
-
-2026-12-12
-
-Por Brian Sozzi
-
-https://finance.yahoo.com/markets/article/bank-stocks-are-crashing-8-of-americas-biggest-banks-are-now-in-a-bear-market-142551050.html
-
-Investors are pulling money out of bank stocks hand over fist.
-
-Eight of the 10 largest banks in America have now fallen into bear-market territory. A bear market is typically defined as a stock losing 20% or more in value from its recent highs.
-
-This is not some obscure corner of the stock market getting roughed up. These are the mega financial institutions sitting at the center of the US economy.
-
-The damage is getting downright brutal.
-
-Bank of America (BAC) is down 30%. Goldman Sachs (GS) has plunged 31%. Morgan Stanley (MS) has shed 30%. Capital One (COF) is off 35%. Citigroup (C) has fallen 26%. Wells Fargo (WFC) is down 21%, PNC (PNC) has lost 22%, and Truist (TFC) is down 23%.
-
-The broader banking sector isn&#x27;t escaping the carnage, either. The KBW Nasdaq Bank Index (^BKX) has tanked 21% from its peak and just hit a nine-month low.
-
-Banks are deeply tied to the health of the economy. They lend money to businesses and consumers, finance homes, underwrite deals and help keep the financial system moving. When investors start dumping bank stocks, they&#x27;re often worried about what&#x27;s coming next — weaker loan demand, rising credit losses, tighter lending conditions, and a slowdown in economic activity.
-
-So when bank stocks sell off this sharply, as the Federal Reserve lifts rates potentially to the detriment of the economy, it&#x27;s a major red flag.
-
-The question now is whether this is simply a brutal stretch for bank investors or an early warning of something much uglier for the US economy.
-
-If the banking sell-off keeps spreading, the rest of the stock market may have a much bigger problem on its hands.</description>
-      <content:encoded><![CDATA[<p>Bank stocks are crashing. 8 of America&#x27;s biggest banks are now in a bear market.</p><p>2026-12-12</p><p>Por Brian Sozzi</p><p>https://finance.yahoo.com/markets/article/bank-stocks-are-crashing-8-of-americas-biggest-banks-are-now-in-a-bear-market-142551050.html</p><p>Investors are pulling money out of bank stocks hand over fist.</p><p>Eight of the 10 largest banks in America have now fallen into bear-market territory. A bear market is typically defined as a stock losing 20% or more in value from its recent highs.</p><p>This is not some obscure corner of the stock market getting roughed up. These are the mega financial institutions sitting at the center of the US economy.</p><p>The damage is getting downright brutal.</p><p>Bank of America (BAC) is down 30%. Goldman Sachs (GS) has plunged 31%. Morgan Stanley (MS) has shed 30%. Capital One (COF) is off 35%. Citigroup (C) has fallen 26%. Wells Fargo (WFC) is down 21%, PNC (PNC) has lost 22%, and Truist (TFC) is down 23%.</p><p>The broader banking sector isn&#x27;t escaping the carnage, either. The KBW Nasdaq Bank Index (^BKX) has tanked 21% from its peak and just hit a nine-month low.</p><p>Banks are deeply tied to the health of the economy. They lend money to businesses and consumers, finance homes, underwrite deals and help keep the financial system moving. When investors start dumping bank stocks, they&#x27;re often worried about what&#x27;s coming next — weaker loan demand, rising credit losses, tighter lending conditions, and a slowdown in economic activity.</p><p>So when bank stocks sell off this sharply, as the Federal Reserve lifts rates potentially to the detriment of the economy, it&#x27;s a major red flag.</p><p>The question now is whether this is simply a brutal stretch for bank investors or an early warning of something much uglier for the US economy.</p><p>If the banking sell-off keeps spreading, the rest of the stock market may have a much bigger problem on its hands.</p>]]></content:encoded>
-      <pubDate>Sat, 12 Dec 2026 12:03:28 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-12_Bank_stocks_are_crashing._8_of_Americas_biggest_banks_are_now_in_a_bear_market.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-12_Bank_stocks_are_crashing._8_of_Americas_biggest_banks_are_now_in_a_bear_market.mp3" length="1070836" type="audio/mpeg"/>
-      <itunes:duration>00:01:54</itunes:duration>
-      <itunes:author>Brian Sozzi</itunes:author>
-      <itunes:summary>Bank stocks are crashing. 8 of America&#x27;s biggest banks are now in a bear market.
-
-2026-12-12
-
-Por Brian Sozzi
-
-https://finance.yahoo.com/markets/article/bank-stocks-are-crashing-8-of-americas-biggest-banks-are-now-in-a-bear-market-142551050.html
-
-Investors are pulling money out of bank stocks hand over fist.
-
-Eight of the 10 largest banks in America have now fallen into bear-market territory. A bear market is typically defined as a stock losing 20% or more in value from its recent highs.
-
-This is not some obscure corner of the stock market getting roughed up. These are the mega financial institutions sitting at the center of the US economy.
-
-The damage is getting downright brutal.
-
-Bank of America (BAC) is down 30%. Goldman Sachs (GS) has plunged 31%. Morgan Stanley (MS) has shed 30%. Capital One (COF) is off 35%. Citigroup (C) has fallen 26%. Wells Fargo (WFC) is down 21%, PNC (PNC) has lost 22%, and Truist (TFC) is down 23%.
-
-The broader banking sector isn&#x27;t escaping the carnage, either. The KBW Nasdaq Bank Index (^BKX) has tanked 21% from its peak and just hit a nine-month low.
-
-Banks are deeply tied to the health of the economy. They lend money to businesses and consumers, finance homes, underwrite deals and help keep the financial system moving. When investors start dumping bank stocks, they&#x27;re often worried about what&#x27;s coming next — weaker loan demand, rising credit losses, tighter lending conditions, and a slowdown in economic activity.
-
-So when bank stocks sell off this sharply, as the Federal Reserve lifts rates potentially to the detriment of the economy, it&#x27;s a major red flag.
-
-The question now is whether this is simply a brutal stretch for bank investors or an early warning of something much uglier for the US economy.
-
-If the banking sell-off keeps spreading, the rest of the stock market may have a much bigger problem on its hands.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Chicago Fed&#x27;s Goolsbee warns central bank may need to hike more aggressively if inflation worsens</title>
-      <author>Jennifer Schonberger</author>
-      <description>Chicago Fed&#x27;s Goolsbee warns central bank may need to hike more aggressively if inflation worsens
-
-2026-12-12
-
-Por Jennifer Schonberger
-
-https://finance.yahoo.com/economy/policy/article/chicago-feds-goolsbee-warns-central-bank-may-need-to-hike-more-aggressively-if-inflation-worsens-165204921.html
-
-Chicago Federal Reserve president Austan Goolsbee said Friday that he&#x27;s concerned the central bank may be behind the curve and will need to take a more aggressive path on interest rate hikes if inflation worsens.
-
-&quot;It may warrant more aggressiveness as we go forward,&quot; Goolsbee said at the Chicago Fed Annual Economic Outlook Symposium. &quot;It is inflation that&#x27;s going to determine that because … we&#x27;re not in a situation where there&#x27;s a trade-off, where unemployment is too high and inflation is too high.&quot;
-
-Goolsbee said that, at best, progress in bringing down inflation has stalled, and that inflation is &quot;borderline disturbing&quot; in services — an area not affected by tariffs or higher energy prices, whose effects are expected to fade.
-
-He&#x27;s also concerned that price increases driven by the AI boom are spilling more broadly into the economy. The Fed head pointed out that consumer electronics prices are adding more to inflation now than the spike in oil prices from the Iran conflict. Consumer electronics typically experience deflation, with prices falling by roughly 4% per year as technology improves. Right now, inflation for consumer electronics has surged by 15% annually.
-
-Read more: How jobs, inflation, and the Fed are all related
-
-&quot;These are not minor numbers anymore, and so I&#x27;m nervous that what&#x27;s happening is we&#x27;re seeing the transformation of supply shock inflation into demand-driven inflation,&quot; said Goolsbee.
-
-For Goolsbee, these figures represent a clear warning sign: What began as a series of temporary supply shocks — tariffs, then energy — is actively transforming into broad, demand-driven inflation, a shift that could complicate the Fed&#x27;s path forward.
-
-When asked whether Nvidia (NVDA) was too big to fail, Goolsbee noted that the company is not the biggest source of credit compared to the rest of the financial system.
-
-&quot;For all of the talk of AI data centers driving the economy and Nvidia driving the economy, the main thing that has powered the growth of the US economy has been broad-based consumer spending,&quot; said Goolsbee, noting that Nvidia&#x27;s status has been overstated.
-
-Goolsbee defended Fed independence, warning that political attacks erode trust in the Fed.
-
-When asked about the email President Trump sent members of the Federal Reserve Board and his criticism that the Fed&#x27;s interest rate policy is &quot;insane,&quot; Goolsbee initially struck a lighthearted tone, joking that he had been left off the distribution list.
-
-&quot;I was going to say, I was a little bit hurt. I didn&#x27;t get an email,&quot; he said.</description>
-      <content:encoded><![CDATA[<p>Chicago Fed&#x27;s Goolsbee warns central bank may need to hike more aggressively if inflation worsens</p><p>2026-12-12</p><p>Por Jennifer Schonberger</p><p>https://finance.yahoo.com/economy/policy/article/chicago-feds-goolsbee-warns-central-bank-may-need-to-hike-more-aggressively-if-inflation-worsens-165204921.html</p><p>Chicago Federal Reserve president Austan Goolsbee said Friday that he&#x27;s concerned the central bank may be behind the curve and will need to take a more aggressive path on interest rate hikes if inflation worsens.</p><p>&quot;It may warrant more aggressiveness as we go forward,&quot; Goolsbee said at the Chicago Fed Annual Economic Outlook Symposium. &quot;It is inflation that&#x27;s going to determine that because … we&#x27;re not in a situation where there&#x27;s a trade-off, where unemployment is too high and inflation is too high.&quot;</p><p>Goolsbee said that, at best, progress in bringing down inflation has stalled, and that inflation is &quot;borderline disturbing&quot; in services — an area not affected by tariffs or higher energy prices, whose effects are expected to fade.</p><p>He&#x27;s also concerned that price increases driven by the AI boom are spilling more broadly into the economy. The Fed head pointed out that consumer electronics prices are adding more to inflation now than the spike in oil prices from the Iran conflict. Consumer electronics typically experience deflation, with prices falling by roughly 4% per year as technology improves. Right now, inflation for consumer electronics has surged by 15% annually.</p><p>Read more: How jobs, inflation, and the Fed are all related</p><p>&quot;These are not minor numbers anymore, and so I&#x27;m nervous that what&#x27;s happening is we&#x27;re seeing the transformation of supply shock inflation into demand-driven inflation,&quot; said Goolsbee.</p><p>For Goolsbee, these figures represent a clear warning sign: What began as a series of temporary supply shocks — tariffs, then energy — is actively transforming into broad, demand-driven inflation, a shift that could complicate the Fed&#x27;s path forward.</p><p>When asked whether Nvidia (NVDA) was too big to fail, Goolsbee noted that the company is not the biggest source of credit compared to the rest of the financial system.</p><p>&quot;For all of the talk of AI data centers driving the economy and Nvidia driving the economy, the main thing that has powered the growth of the US economy has been broad-based consumer spending,&quot; said Goolsbee, noting that Nvidia&#x27;s status has been overstated.</p><p>Goolsbee defended Fed independence, warning that political attacks erode trust in the Fed.</p><p>When asked about the email President Trump sent members of the Federal Reserve Board and his criticism that the Fed&#x27;s interest rate policy is &quot;insane,&quot; Goolsbee initially struck a lighthearted tone, joking that he had been left off the distribution list.</p><p>&quot;I was going to say, I was a little bit hurt. I didn&#x27;t get an email,&quot; he said.</p>]]></content:encoded>
-      <pubDate>Sat, 12 Dec 2026 12:02:48 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-12_Chicago_Feds_Goolsbee_warns_central_bank_may_need_to_hike_more_aggressively_if_inflation_worsens.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-12_Chicago_Feds_Goolsbee_warns_central_bank_may_need_to_hike_more_aggressively_if_inflation_worsens.mp3" length="1488262" type="audio/mpeg"/>
-      <itunes:duration>00:02:43</itunes:duration>
-      <itunes:author>Jennifer Schonberger</itunes:author>
-      <itunes:summary>Chicago Fed&#x27;s Goolsbee warns central bank may need to hike more aggressively if inflation worsens
-
-2026-12-12
-
-Por Jennifer Schonberger
-
-https://finance.yahoo.com/economy/policy/article/chicago-feds-goolsbee-warns-central-bank-may-need-to-hike-more-aggressively-if-inflation-worsens-165204921.html
-
-Chicago Federal Reserve president Austan Goolsbee said Friday that he&#x27;s concerned the central bank may be behind the curve and will need to take a more aggressive path on interest rate hikes if inflation worsens.
-
-&quot;It may warrant more aggressiveness as we go forward,&quot; Goolsbee said at the Chicago Fed Annual Economic Outlook Symposium. &quot;It is inflation that&#x27;s going to determine that because … we&#x27;re not in a situation where there&#x27;s a trade-off, where unemployment is too high and inflation is too high.&quot;
-
-Goolsbee said that, at best, progress in bringing down inflation has stalled, and that inflation is &quot;borderline disturbing&quot; in services — an area not affected by tariffs or higher energy prices, whose effects are expected to fade.
-
-He&#x27;s also concerned that price increases driven by the AI boom are spilling more broadly into the economy. The Fed head pointed out that consumer electronics prices are adding more to inflation now than the spike in oil prices from the Iran conflict. Consumer electronics typically experience deflation, with prices falling by roughly 4% per year as technology improves. Right now, inflation for consumer electronics has surged by 15% annually.
-
-Read more: How jobs, inflation, and the Fed are all related
-
-&quot;These are not minor numbers anymore, and so I&#x27;m nervous that what&#x27;s happening is we&#x27;re seeing the transformation of supply shock inflation into demand-driven inflation,&quot; said Goolsbee.
-
-For Goolsbee, these figures represent a clear warning sign: What began as a series of temporary supply shocks — tariffs, then energy — is actively transforming into broad, demand-driven inflation, a shift that could complicate the Fed&#x27;s path forward.
-
-When asked whether Nvidia (NVDA) was too big to fail, Goolsbee noted that the company is not the biggest source of credit compared to the rest of the financial system.
-
-&quot;For all of the talk of AI data centers driving the economy and Nvidia driving the economy, the main thing that has powered the growth of the US economy has been broad-based consumer spending,&quot; said Goolsbee, noting that Nvidia&#x27;s status has been overstated.
-
-Goolsbee defended Fed independence, warning that political attacks erode trust in the Fed.
-
-When asked about the email President Trump sent members of the Federal Reserve Board and his criticism that the Fed&#x27;s interest rate policy is &quot;insane,&quot; Goolsbee initially struck a lighthearted tone, joking that he had been left off the distribution list.
-
-&quot;I was going to say, I was a little bit hurt. I didn&#x27;t get an email,&quot; he said.</itunes:summary>
-    </item>
-
-    <item>
-      <title>The quantum threat to the internet is also a gold rush for the companies building it</title>
-      <author>Hamza Shaban</author>
-      <description>The quantum threat to the internet is also a gold rush for the companies building it
-
-2026-12-12
-
-Por Hamza Shaban
-
-https://finance.yahoo.com/technology/article/the-quantum-threat-to-the-internet-is-also-a-gold-rush-for-the-companies-building-it-110000782.html
-
-What&#x27;s the difference between a security nightmare that will force a rethink of entire swaths of the internet and a double-digit revenue growth story? For companies that are messing in the quantum computing space, there isn&#x27;t one.
-
-The flip side to the Q-day countdown, Corporate America&#x27;s mad dash to harden their networks before AI and quantum machines rip bus-sized holes through our collective cybersecurity, is also a business opportunity for the tickers developing the technology.
-
-Take IBM (IBM). Executives presenting at the company&#x27;s Quantum Day event earlier this week said they expect to generate $5 billion in annual quantum contracts by 2030, and $30 billion in annual revenue within the decade, according to Bank of America analysts who attended the summit.
-
-The BofA analysts are buying this argument and more, and said there is potential to reach $100 billion in revenue, driven by faster algorithms, capturing additional markets in post-quantum computing, and first-mover status, according to a report published Friday.
-
-The renewed investor interest in quantum was supercharged by a recent warning from the federal government, urging firms to accelerate the transition to quantum-resistant systems. The notice sent a shockwave through boardrooms and trading apps. Suddenly Wall Street saw cybersecurity budgets as a growth opportunity.
-
-&quot;The quantum story went from a 2030s planning exercise to a 2027 budget line in the span of four days, and we think investors are still underestimating what that shift means for security spending,&quot; wrote Yorkville Ives&#x27;s Dan Ives in a note earlier this week.
-
-And Google announced on Wednesday it will build and operate a dedicated quantum computer at the Massachusetts Institute of Technology, charging access to the cutting-edge machine while scientists figure out what it can do.
-
-In this new context, IBM&#x27;s own projections of quantum expansion may prove conservative. The Bank of America report contemplated a scenario where up to three-quarters of the company&#x27;s book of business converts into revenue and doubles every year. That estimate puts IBM&#x27;s quantum revenue into triple-digit billions by 2035.
-
-The analysts said that IBM&#x27;s competitive advantage comes from technology, manufacturing at scale, reliability, and more than $10 billion in investments.
-
-But other observers are more skeptical. After all, IBM missed the move to mobile computing, the transition to the cloud, and the growth of social media platforms. Even its AI Watson was left in the dust by the frontier labs that now dominate the space.</description>
-      <content:encoded><![CDATA[<p>The quantum threat to the internet is also a gold rush for the companies building it</p><p>2026-12-12</p><p>Por Hamza Shaban</p><p>https://finance.yahoo.com/technology/article/the-quantum-threat-to-the-internet-is-also-a-gold-rush-for-the-companies-building-it-110000782.html</p><p>What&#x27;s the difference between a security nightmare that will force a rethink of entire swaths of the internet and a double-digit revenue growth story? For companies that are messing in the quantum computing space, there isn&#x27;t one.</p><p>The flip side to the Q-day countdown, Corporate America&#x27;s mad dash to harden their networks before AI and quantum machines rip bus-sized holes through our collective cybersecurity, is also a business opportunity for the tickers developing the technology.</p><p>Take IBM (IBM). Executives presenting at the company&#x27;s Quantum Day event earlier this week said they expect to generate $5 billion in annual quantum contracts by 2030, and $30 billion in annual revenue within the decade, according to Bank of America analysts who attended the summit.</p><p>The BofA analysts are buying this argument and more, and said there is potential to reach $100 billion in revenue, driven by faster algorithms, capturing additional markets in post-quantum computing, and first-mover status, according to a report published Friday.</p><p>The renewed investor interest in quantum was supercharged by a recent warning from the federal government, urging firms to accelerate the transition to quantum-resistant systems. The notice sent a shockwave through boardrooms and trading apps. Suddenly Wall Street saw cybersecurity budgets as a growth opportunity.</p><p>&quot;The quantum story went from a 2030s planning exercise to a 2027 budget line in the span of four days, and we think investors are still underestimating what that shift means for security spending,&quot; wrote Yorkville Ives&#x27;s Dan Ives in a note earlier this week.</p><p>And Google announced on Wednesday it will build and operate a dedicated quantum computer at the Massachusetts Institute of Technology, charging access to the cutting-edge machine while scientists figure out what it can do.</p><p>In this new context, IBM&#x27;s own projections of quantum expansion may prove conservative. The Bank of America report contemplated a scenario where up to three-quarters of the company&#x27;s book of business converts into revenue and doubles every year. That estimate puts IBM&#x27;s quantum revenue into triple-digit billions by 2035.</p><p>The analysts said that IBM&#x27;s competitive advantage comes from technology, manufacturing at scale, reliability, and more than $10 billion in investments.</p><p>But other observers are more skeptical. After all, IBM missed the move to mobile computing, the transition to the cloud, and the growth of social media platforms. Even its AI Watson was left in the dust by the frontier labs that now dominate the space.</p>]]></content:encoded>
-      <pubDate>Sat, 12 Dec 2026 12:02:09 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-12_The_quantum_threat_to_the_internet_is_also_a_gold_rush_for_the_companies_building_it.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-12_The_quantum_threat_to_the_internet_is_also_a_gold_rush_for_the_companies_building_it.mp3" length="1557799" type="audio/mpeg"/>
-      <itunes:duration>00:02:49</itunes:duration>
-      <itunes:author>Hamza Shaban</itunes:author>
-      <itunes:summary>The quantum threat to the internet is also a gold rush for the companies building it
-
-2026-12-12
-
-Por Hamza Shaban
-
-https://finance.yahoo.com/technology/article/the-quantum-threat-to-the-internet-is-also-a-gold-rush-for-the-companies-building-it-110000782.html
-
-What&#x27;s the difference between a security nightmare that will force a rethink of entire swaths of the internet and a double-digit revenue growth story? For companies that are messing in the quantum computing space, there isn&#x27;t one.
-
-The flip side to the Q-day countdown, Corporate America&#x27;s mad dash to harden their networks before AI and quantum machines rip bus-sized holes through our collective cybersecurity, is also a business opportunity for the tickers developing the technology.
-
-Take IBM (IBM). Executives presenting at the company&#x27;s Quantum Day event earlier this week said they expect to generate $5 billion in annual quantum contracts by 2030, and $30 billion in annual revenue within the decade, according to Bank of America analysts who attended the summit.
-
-The BofA analysts are buying this argument and more, and said there is potential to reach $100 billion in revenue, driven by faster algorithms, capturing additional markets in post-quantum computing, and first-mover status, according to a report published Friday.
-
-The renewed investor interest in quantum was supercharged by a recent warning from the federal government, urging firms to accelerate the transition to quantum-resistant systems. The notice sent a shockwave through boardrooms and trading apps. Suddenly Wall Street saw cybersecurity budgets as a growth opportunity.
-
-&quot;The quantum story went from a 2030s planning exercise to a 2027 budget line in the span of four days, and we think investors are still underestimating what that shift means for security spending,&quot; wrote Yorkville Ives&#x27;s Dan Ives in a note earlier this week.
-
-And Google announced on Wednesday it will build and operate a dedicated quantum computer at the Massachusetts Institute of Technology, charging access to the cutting-edge machine while scientists figure out what it can do.
-
-In this new context, IBM&#x27;s own projections of quantum expansion may prove conservative. The Bank of America report contemplated a scenario where up to three-quarters of the company&#x27;s book of business converts into revenue and doubles every year. That estimate puts IBM&#x27;s quantum revenue into triple-digit billions by 2035.
-
-The analysts said that IBM&#x27;s competitive advantage comes from technology, manufacturing at scale, reliability, and more than $10 billion in investments.
-
-But other observers are more skeptical. After all, IBM missed the move to mobile computing, the transition to the cloud, and the growth of social media platforms. Even its AI Watson was left in the dust by the frontier labs that now dominate the space.</itunes:summary>
-    </item>
-
-    <item>
-      <title>The Fed just hiked into stocks&#x27; worst December start since 1980: Chart of the Day</title>
-      <author>Jared Blikre</author>
-      <description>The Fed just hiked into stocks&#x27; worst December start since 1980: Chart of the Day
-
-2026-12-12
-
-Por Jared Blikre
-
-https://finance.yahoo.com/markets/article/the-fed-just-hiked-into-stocks-worst-december-start-since-1980-chart-of-the-day-110000180.html
-
-The Fed raised rates Wednesday with stocks already in a December hole. On Thursday, the hole got deeper.
-
-The S&amp;P 500 (^GSPC) fell nearly 3%, leaving it down about 4% eight sessions into December. That&#x27;s its worst start to the month since 1980, by Yahoo Finance calculations. Friday morning, it was slowly clawing back the week&#x27;s losses.
-
-December is usually Wall Street&#x27;s most dependable month, up about three times in four since 1950. Fed hikes throw cold water on that record. Since 1994, December finished higher in only three of the seven years when the Fed raised rates that month, though stocks were up a year later in six of those years.
-
-This December&#x27;s setup is tougher. Of the 15 Decembers since 1950 that were down 1% or more after eight sessions, 11 finished lower. The rest of the month usually saw a bounce, just not enough to fill the hole. A year later, the index was higher in 12 of the 15.
-
-Enter the Fed
-
-The last three bad starts — in 2015, 2018, and 2022 — all came in months when the Fed hiked rates, and all three ended December in the red.
-
-Then the pain faded. All three were 10% to 20% higher a year later, including 2018, which was the worst December since 1931.
-
-The years that didn&#x27;t bounce back have a warning for investors. In 1969, 1973, and 1980, stocks were still lower a year later as the Fed kept squeezing an economy headed for recession. The Fed&#x27;s latest projections point to two more hikes next year.
-
-Don&#x27;t count on Santa yet
-
-The Santa Claus rally covers the last five trading days of the year and the first two of the next, so it doesn&#x27;t start until Dec. 24 and runs through Jan. 5.
-
-To finish December higher, the S&amp;P 500 would need to climb more than 4% from Thursday&#x27;s close, something only about 1 in 10 Decembers has managed from this point.
-
-A loss would mean three straight losing Decembers for the first time in data back to 1928. It would also make four losing months in a row.
-
-That streak would be rare company. Jeff Hirsch, editor of the Stock Trader&#x27;s Almanac, noted Monday that a three-month losing streak is uncommon and that &quot;stretching it to four is even more unusual.&quot;
-
-Internal AI tools helped analyze interview transcripts, research, and draft this post. Humans reviewed, edited, and fact-checked this post before publication.
-
-Follow Jared Blikre on X @SPYJared or email him at jaredblikre@yahooinc.com.</description>
-      <content:encoded><![CDATA[<p>The Fed just hiked into stocks&#x27; worst December start since 1980: Chart of the Day</p><p>2026-12-12</p><p>Por Jared Blikre</p><p>https://finance.yahoo.com/markets/article/the-fed-just-hiked-into-stocks-worst-december-start-since-1980-chart-of-the-day-110000180.html</p><p>The Fed raised rates Wednesday with stocks already in a December hole. On Thursday, the hole got deeper.</p><p>The S&amp;P 500 (^GSPC) fell nearly 3%, leaving it down about 4% eight sessions into December. That&#x27;s its worst start to the month since 1980, by Yahoo Finance calculations. Friday morning, it was slowly clawing back the week&#x27;s losses.</p><p>December is usually Wall Street&#x27;s most dependable month, up about three times in four since 1950. Fed hikes throw cold water on that record. Since 1994, December finished higher in only three of the seven years when the Fed raised rates that month, though stocks were up a year later in six of those years.</p><p>This December&#x27;s setup is tougher. Of the 15 Decembers since 1950 that were down 1% or more after eight sessions, 11 finished lower. The rest of the month usually saw a bounce, just not enough to fill the hole. A year later, the index was higher in 12 of the 15.</p><p>Enter the Fed</p><p>The last three bad starts — in 2015, 2018, and 2022 — all came in months when the Fed hiked rates, and all three ended December in the red.</p><p>Then the pain faded. All three were 10% to 20% higher a year later, including 2018, which was the worst December since 1931.</p><p>The years that didn&#x27;t bounce back have a warning for investors. In 1969, 1973, and 1980, stocks were still lower a year later as the Fed kept squeezing an economy headed for recession. The Fed&#x27;s latest projections point to two more hikes next year.</p><p>Don&#x27;t count on Santa yet</p><p>The Santa Claus rally covers the last five trading days of the year and the first two of the next, so it doesn&#x27;t start until Dec. 24 and runs through Jan. 5.</p><p>To finish December higher, the S&amp;P 500 would need to climb more than 4% from Thursday&#x27;s close, something only about 1 in 10 Decembers has managed from this point.</p><p>A loss would mean three straight losing Decembers for the first time in data back to 1928. It would also make four losing months in a row.</p><p>That streak would be rare company. Jeff Hirsch, editor of the Stock Trader&#x27;s Almanac, noted Monday that a three-month losing streak is uncommon and that &quot;stretching it to four is even more unusual.&quot;</p><p>Internal AI tools helped analyze interview transcripts, research, and draft this post. Humans reviewed, edited, and fact-checked this post before publication.</p><p>Follow Jared Blikre on X @SPYJared or email him at jaredblikre@yahooinc.com.</p>]]></content:encoded>
-      <pubDate>Sat, 12 Dec 2026 12:01:23 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-12_The_Fed_just_hiked_into_stocks_worst_December_start_since_1980_Chart_of_the_Day.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-12_The_Fed_just_hiked_into_stocks_worst_December_start_since_1980_Chart_of_the_Day.mp3" length="1510909" type="audio/mpeg"/>
-      <itunes:duration>00:02:45</itunes:duration>
-      <itunes:author>Jared Blikre</itunes:author>
-      <itunes:summary>The Fed just hiked into stocks&#x27; worst December start since 1980: Chart of the Day
-
-2026-12-12
-
-Por Jared Blikre
-
-https://finance.yahoo.com/markets/article/the-fed-just-hiked-into-stocks-worst-december-start-since-1980-chart-of-the-day-110000180.html
-
-The Fed raised rates Wednesday with stocks already in a December hole. On Thursday, the hole got deeper.
-
-The S&amp;P 500 (^GSPC) fell nearly 3%, leaving it down about 4% eight sessions into December. That&#x27;s its worst start to the month since 1980, by Yahoo Finance calculations. Friday morning, it was slowly clawing back the week&#x27;s losses.
-
-December is usually Wall Street&#x27;s most dependable month, up about three times in four since 1950. Fed hikes throw cold water on that record. Since 1994, December finished higher in only three of the seven years when the Fed raised rates that month, though stocks were up a year later in six of those years.
-
-This December&#x27;s setup is tougher. Of the 15 Decembers since 1950 that were down 1% or more after eight sessions, 11 finished lower. The rest of the month usually saw a bounce, just not enough to fill the hole. A year later, the index was higher in 12 of the 15.
-
-Enter the Fed
-
-The last three bad starts — in 2015, 2018, and 2022 — all came in months when the Fed hiked rates, and all three ended December in the red.
-
-Then the pain faded. All three were 10% to 20% higher a year later, including 2018, which was the worst December since 1931.
-
-The years that didn&#x27;t bounce back have a warning for investors. In 1969, 1973, and 1980, stocks were still lower a year later as the Fed kept squeezing an economy headed for recession. The Fed&#x27;s latest projections point to two more hikes next year.
-
-Don&#x27;t count on Santa yet
-
-The Santa Claus rally covers the last five trading days of the year and the first two of the next, so it doesn&#x27;t start until Dec. 24 and runs through Jan. 5.
-
-To finish December higher, the S&amp;P 500 would need to climb more than 4% from Thursday&#x27;s close, something only about 1 in 10 Decembers has managed from this point.
-
-A loss would mean three straight losing Decembers for the first time in data back to 1928. It would also make four losing months in a row.
-
-That streak would be rare company. Jeff Hirsch, editor of the Stock Trader&#x27;s Almanac, noted Monday that a three-month losing streak is uncommon and that &quot;stretching it to four is even more unusual.&quot;
-
-Internal AI tools helped analyze interview transcripts, research, and draft this post. Humans reviewed, edited, and fact-checked this post before publication.
-
-Follow Jared Blikre on X @SPYJared or email him at jaredblikre@yahooinc.com.</itunes:summary>
-    </item>
-
-    <item>
-      <title>Oil prices plunge to four-month lows as investors bet on Iran war deescalation</title>
-      <author>Ines Ferré</author>
-      <description>Oil prices plunge to four-month lows as investors bet on Iran war deescalation
-
-2026-12-12
-
-Por Ines Ferré
-
-https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html
-
-Oil prices plunged more than 6% on Friday as hopes of deescalation in the US-Iran conflict grew following mounting Democratic opposition to the war. Increased oil supply from the Middle East and concerns about weaker demand amid the AI-driven market sell-off also weighed on prices.
-
-Brent crude (BZ=F) sank more than 6% to trade near $82 per barrel while West Texas Intermediate crude (CL=F) also declined nearly 7% to hover near $76, its lowest level since early August.
-
-The House of Representatives passed a war powers resolution on Thursday aimed at withdrawing US forces from the war in Iran unless Congress authorizes their involvement. The measure now heads to the Senate, which voted against a similar measure passed by the House in November.
-
-Shipping data point to a modest increase in tanker traffic through the Strait of Hormuz, the critical oil pathway which has been blocked due to the ongoing US-Iran war.
-
-&quot;It seems more evident that larger volumes of oil continue to move out of the Middle East, and with the latest sell-off in US equities, more demand destruction is likely becoming a factor,&quot; Dennis Kissler, senior vice president of trading at BOK Financial, said in a note on Friday.
-
-Lower oil prices have eased worries of elevating inflation. The latest CPI report for November showed month-over-month declines in prices due to lower fuel costs, while the annual inflation rate remained unchanged at 3.7%.
-
-Gasoline prices have been declining, with the national average at $3.45 per gallon on Friday, roughly $0.49 lower than a month ago, according to AAA.
-
-Read more: How oil prices ripple through your wallet, from gas to groceries</description>
-      <content:encoded><![CDATA[<p>Oil prices plunge to four-month lows as investors bet on Iran war deescalation</p><p>2026-12-12</p><p>Por Ines Ferré</p><p>https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html</p><p>Oil prices plunged more than 6% on Friday as hopes of deescalation in the US-Iran conflict grew following mounting Democratic opposition to the war. Increased oil supply from the Middle East and concerns about weaker demand amid the AI-driven market sell-off also weighed on prices.</p><p>Brent crude (BZ=F) sank more than 6% to trade near $82 per barrel while West Texas Intermediate crude (CL=F) also declined nearly 7% to hover near $76, its lowest level since early August.</p><p>The House of Representatives passed a war powers resolution on Thursday aimed at withdrawing US forces from the war in Iran unless Congress authorizes their involvement. The measure now heads to the Senate, which voted against a similar measure passed by the House in November.</p><p>Shipping data point to a modest increase in tanker traffic through the Strait of Hormuz, the critical oil pathway which has been blocked due to the ongoing US-Iran war.</p><p>&quot;It seems more evident that larger volumes of oil continue to move out of the Middle East, and with the latest sell-off in US equities, more demand destruction is likely becoming a factor,&quot; Dennis Kissler, senior vice president of trading at BOK Financial, said in a note on Friday.</p><p>Lower oil prices have eased worries of elevating inflation. The latest CPI report for November showed month-over-month declines in prices due to lower fuel costs, while the annual inflation rate remained unchanged at 3.7%.</p><p>Gasoline prices have been declining, with the national average at $3.45 per gallon on Friday, roughly $0.49 lower than a month ago, according to AAA.</p><p>Read more: How oil prices ripple through your wallet, from gas to groceries</p>]]></content:encoded>
-      <pubDate>Sat, 12 Dec 2026 12:00:40 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-12_Oil_prices_plunge_to_four-month_lows_as_investors_bet_on_Iran_war_deescalation.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-12_Oil_prices_plunge_to_four-month_lows_as_investors_bet_on_Iran_war_deescalation.mp3" length="1088701" type="audio/mpeg"/>
-      <itunes:duration>00:01:56</itunes:duration>
-      <itunes:author>Ines Ferré</itunes:author>
-      <itunes:summary>Oil prices plunge to four-month lows as investors bet on Iran war deescalation
-
-2026-12-12
-
-Por Ines Ferré
-
-https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html
-
-Oil prices plunged more than 6% on Friday as hopes of deescalation in the US-Iran conflict grew following mounting Democratic opposition to the war. Increased oil supply from the Middle East and concerns about weaker demand amid the AI-driven market sell-off also weighed on prices.
-
-Brent crude (BZ=F) sank more than 6% to trade near $82 per barrel while West Texas Intermediate crude (CL=F) also declined nearly 7% to hover near $76, its lowest level since early August.
-
-The House of Representatives passed a war powers resolution on Thursday aimed at withdrawing US forces from the war in Iran unless Congress authorizes their involvement. The measure now heads to the Senate, which voted against a similar measure passed by the House in November.
-
-Shipping data point to a modest increase in tanker traffic through the Strait of Hormuz, the critical oil pathway which has been blocked due to the ongoing US-Iran war.
-
-&quot;It seems more evident that larger volumes of oil continue to move out of the Middle East, and with the latest sell-off in US equities, more demand destruction is likely becoming a factor,&quot; Dennis Kissler, senior vice president of trading at BOK Financial, said in a note on Friday.
-
-Lower oil prices have eased worries of elevating inflation. The latest CPI report for November showed month-over-month declines in prices due to lower fuel costs, while the annual inflation rate remained unchanged at 3.7%.
-
-Gasoline prices have been declining, with the national average at $3.45 per gallon on Friday, roughly $0.49 lower than a month ago, according to AAA.
-
-Read more: How oil prices ripple through your wallet, from gas to groceries</itunes:summary>
-    </item>
-
-    <item>
-      <title>Congress averts government shutdown ahead of midnight deadline</title>
-      <author>Ben Werschkul</author>
-      <description>Congress averts government shutdown ahead of midnight deadline
-
-2026-12-12
-
-Por Ben Werschkul
-
-https://finance.yahoo.com/economy/policy/article/congress-averts-government-shutdown-ahead-of-midnight-deadline-022129578.html
-
-The US Senate voted to avert a government shutdown late Friday night and keep the government fully funded through March.
-
-The voting wrapped up the threat of a shutdown just a few hours before the midnight deadline as the chamber approved a previously passed House measure by an 82-14 vote.
-
-That followed the House&#x27;s easy passage of the measure on Wednesday, 344-74.
-
-Friday night&#x27;s final passage followed a preliminary vote earlier in the afternoon that easily cleared the 60-vote threshold to overcome a filibuster and made the final question one of when — not if — a shutdown would be averted. Leaders worked through the day on Friday to overcome objections and bypass the Senate&#x27;s ponderous rules to pass the bill quickly.
-
-One last-minute objection came from Sen. Rick Scott, a Florida Republican, who wanted a separate vote on changing daylight saving time. That led President Trump to weigh in on Truth Social.
-
-&quot;We don&#x27;t want to do anything to stop the Senate from taking its focus off of keeping the Government open,&quot; Trump wrote.
-
-&#x27;I&#x27;m disappointed that we&#x27;re not doing more today&#x27;
-
-Earlier this week, the House bill became the agreed-upon vehicle to avert a shutdown as Senate Democratic Leader Chuck Schumer and leaders from both parties pledged their support.
-
-A separate Senate effort to pass a &quot;megabill&quot; — which would have both averted a shutdown and passed other priorities — didn&#x27;t have the support to pass.
-
-That more ambitious Senate approach stalled out on Wednesday when Democrats blocked a procedural vote.
-
-&quot;I&#x27;m disappointed that we&#x27;re not doing more today,&quot; Senate Majority Leader John Thune, who had pushed for the megabill, said on Friday morning. &quot;But I remain committed to doing as much as we can in the time that we have left,&quot; Thune added.
-
-The House bill keeps the federal government fully funded through March 19 and includes provisions to extend funding for some departments, such as the legislative branch and Department of Veterans Affairs, through the end of the government&#x27;s fiscal year next September.
-
-The bill does not impose new limits on the US military&#x27;s ability to continue the war in Iran. That had been an early Democratic priority, but party leaders dropped that demand earlier this week, saying they will take up the issue next year after they take control of Congress.
-
-This story has been updated.
-
-Ben Werschkul is a Washington correspondent for Yahoo Finance.</description>
-      <content:encoded><![CDATA[<p>Congress averts government shutdown ahead of midnight deadline</p><p>2026-12-12</p><p>Por Ben Werschkul</p><p>https://finance.yahoo.com/economy/policy/article/congress-averts-government-shutdown-ahead-of-midnight-deadline-022129578.html</p><p>The US Senate voted to avert a government shutdown late Friday night and keep the government fully funded through March.</p><p>The voting wrapped up the threat of a shutdown just a few hours before the midnight deadline as the chamber approved a previously passed House measure by an 82-14 vote.</p><p>That followed the House&#x27;s easy passage of the measure on Wednesday, 344-74.</p><p>Friday night&#x27;s final passage followed a preliminary vote earlier in the afternoon that easily cleared the 60-vote threshold to overcome a filibuster and made the final question one of when — not if — a shutdown would be averted. Leaders worked through the day on Friday to overcome objections and bypass the Senate&#x27;s ponderous rules to pass the bill quickly.</p><p>One last-minute objection came from Sen. Rick Scott, a Florida Republican, who wanted a separate vote on changing daylight saving time. That led President Trump to weigh in on Truth Social.</p><p>&quot;We don&#x27;t want to do anything to stop the Senate from taking its focus off of keeping the Government open,&quot; Trump wrote.</p><p>&#x27;I&#x27;m disappointed that we&#x27;re not doing more today&#x27;</p><p>Earlier this week, the House bill became the agreed-upon vehicle to avert a shutdown as Senate Democratic Leader Chuck Schumer and leaders from both parties pledged their support.</p><p>A separate Senate effort to pass a &quot;megabill&quot; — which would have both averted a shutdown and passed other priorities — didn&#x27;t have the support to pass.</p><p>That more ambitious Senate approach stalled out on Wednesday when Democrats blocked a procedural vote.</p><p>&quot;I&#x27;m disappointed that we&#x27;re not doing more today,&quot; Senate Majority Leader John Thune, who had pushed for the megabill, said on Friday morning. &quot;But I remain committed to doing as much as we can in the time that we have left,&quot; Thune added.</p><p>The House bill keeps the federal government fully funded through March 19 and includes provisions to extend funding for some departments, such as the legislative branch and Department of Veterans Affairs, through the end of the government&#x27;s fiscal year next September.</p><p>The bill does not impose new limits on the US military&#x27;s ability to continue the war in Iran. That had been an early Democratic priority, but party leaders dropped that demand earlier this week, saying they will take up the issue next year after they take control of Congress.</p><p>This story has been updated.</p><p>Ben Werschkul is a Washington correspondent for Yahoo Finance.</p>]]></content:encoded>
-      <pubDate>Sat, 12 Dec 2026 12:00:12 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-12_Congress_averts_government_shutdown_ahead_of_midnight_deadline.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-12_Congress_averts_government_shutdown_ahead_of_midnight_deadline.mp3" length="1356559" type="audio/mpeg"/>
-      <itunes:duration>00:02:27</itunes:duration>
-      <itunes:author>Ben Werschkul</itunes:author>
-      <itunes:summary>Congress averts government shutdown ahead of midnight deadline
-
-2026-12-12
-
-Por Ben Werschkul
-
-https://finance.yahoo.com/economy/policy/article/congress-averts-government-shutdown-ahead-of-midnight-deadline-022129578.html
-
-The US Senate voted to avert a government shutdown late Friday night and keep the government fully funded through March.
-
-The voting wrapped up the threat of a shutdown just a few hours before the midnight deadline as the chamber approved a previously passed House measure by an 82-14 vote.
-
-That followed the House&#x27;s easy passage of the measure on Wednesday, 344-74.
-
-Friday night&#x27;s final passage followed a preliminary vote earlier in the afternoon that easily cleared the 60-vote threshold to overcome a filibuster and made the final question one of when — not if — a shutdown would be averted. Leaders worked through the day on Friday to overcome objections and bypass the Senate&#x27;s ponderous rules to pass the bill quickly.
-
-One last-minute objection came from Sen. Rick Scott, a Florida Republican, who wanted a separate vote on changing daylight saving time. That led President Trump to weigh in on Truth Social.
-
-&quot;We don&#x27;t want to do anything to stop the Senate from taking its focus off of keeping the Government open,&quot; Trump wrote.
-
-&#x27;I&#x27;m disappointed that we&#x27;re not doing more today&#x27;
-
-Earlier this week, the House bill became the agreed-upon vehicle to avert a shutdown as Senate Democratic Leader Chuck Schumer and leaders from both parties pledged their support.
-
-A separate Senate effort to pass a &quot;megabill&quot; — which would have both averted a shutdown and passed other priorities — didn&#x27;t have the support to pass.
-
-That more ambitious Senate approach stalled out on Wednesday when Democrats blocked a procedural vote.
-
-&quot;I&#x27;m disappointed that we&#x27;re not doing more today,&quot; Senate Majority Leader John Thune, who had pushed for the megabill, said on Friday morning. &quot;But I remain committed to doing as much as we can in the time that we have left,&quot; Thune added.
-
-The House bill keeps the federal government fully funded through March 19 and includes provisions to extend funding for some departments, such as the legislative branch and Department of Veterans Affairs, through the end of the government&#x27;s fiscal year next September.
-
-The bill does not impose new limits on the US military&#x27;s ability to continue the war in Iran. That had been an early Democratic priority, but party leaders dropped that demand earlier this week, saying they will take up the issue next year after they take control of Congress.
-
-This story has been updated.
-
-Ben Werschkul is a Washington correspondent for Yahoo Finance.</itunes:summary>
     </item>
   </channel>
 </rss>

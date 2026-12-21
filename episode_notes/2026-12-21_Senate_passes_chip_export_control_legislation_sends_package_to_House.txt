@@ -1,0 +1,27 @@
+Senate passes chip export control legislation, sends package to House
+
+2026-12-21
+
+Por Jake Conley
+
+https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html
+
+The US Senate early Sunday voted through a package of export control bills in an expedited, bipartisan push, sending the legislation to the House of Representatives and one step closer to becoming law.
+
+The legislative package wraps in language from three bills — the AI OVERWATCH, MATCH, and Chip Security Acts — all aimed at curbing foreign nations' access to bleeding-edge AI technology built by US companies like Nvidia (NVDA).
+
+The AI OVERWATCH Act would give Congress greater say over which chips American companies can sell to China, while the Chip Security Act would require advanced chips sold abroad to be equipped with safeguards to detect if they have been illegally diverted to countries such as China.
+
+The MATCH Act, meanwhile, would compel foreign companies to curb sales to China of machinery used to fabricate the chips that power AI technology or face US-based export controls.
+
+"The Senate passed an export controls package that would help safeguard America's competitive edge in innovation and keep our most advanced technologies out of the hands of our adversaries like China," Senator Andy Kim (D-N.J.) said on X. "The Nvidia and Lutnick hearings over the past couple weeks unveiled to Americans that there's no time to wait."
+
+The three bills' path forward had looked uncertain heading into the weekend, as all three had been included in an annual must-pass defense funding package, the National Defense Authorization Act (NDAA), that has stalled in Congress over provisions related to the war in Iran.
+
+Senate lawmakers voted through a bill combining all three acts as part of a last-minute legislative push before the upper chamber's members depart Washington for their holiday recess. The text of the bill, which passed by unanimous consent, was released Sunday morning.
+
+The package now heads to the House, where lawmakers are expected to take it up on Monday through a fast-track process called suspension of the rules, which requires a two-thirds vote to pass but bypasses a number of typical legislative slowdowns. If the package passes the House, it will go to President Trump's desk to be signed into law.
+
+"Early this morning, the Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China," Senator Jim Banks (R-In.) said on X. "Now, it's the House's turn to pass this critical legislation to protect our national security."
+
+Export controls legislation has come into intense focus over the past month as congressional testimony from Nvidia CEO Jensen Huang, Nvidia general counsel Tim Teter, and Commerce Secretary Howard Lutnick has raised questions around China's access to the US's most advanced AI hardware.
