@@ -1,0 +1,23 @@
+AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs
+
+2026-12-21
+
+Por Julia Amann; Julian Hast
+
+https://finance.yahoo.com/energy/articles/ai-giants-rushing-recruit-energy-113013544.html
+
+(Bloomberg) -- The world's largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centers.
+
+Most Read from Bloomberg
+
+In recent weeks, Nvidia Corp. (NVDA), Oracle Corp. (ORCL), Anthropic PBC (ANT), OpenAI (OPAI.PVT), Alphabet Inc. (GOOG), Amazon.com Inc. (AMZN) and Microsoft Corp. (MSFT) have all posted job openings for energy traders, contract negotiators and engineers.The companies are looking for energy professionals to cultivate relationships with utilities and develop strategies for generating power. Because it can take years for data centers to secure connections to US grids, several of the job postings focus on developing power plants specifically for AI facilities. They're also on the hunt for gas and power traders, a domain that has long been the province of power producers and commodity trading houses.
+
+Smaller or less well-capitalized energy consumers typically rely on commodity merchants and other intermediaries to manage their fuel procurement and price risk. By bringing those capabilities in-house, technology giants are signaling that managing their rapidly growing exposure to gas and power markets is becoming a strategic imperative, particularly as surging demand threatens to exacerbate price volatility. In doing so, they are also taking a page from the playbook of other large commodity consumers, such as airlines, that have developed trading and hedging capabilities around their core business.
+
+"Having traders in-house provides more control, efficiency and the people who understand the firm's specific load profile," said J.P. McNichol, head of commodity recruiting at Carrington Fox and former chief operating officer of Cogent Energy, a natural gas and power hedge fund.
+
+Technology companies are pouring huge amounts of capital into AI capabilities and related infrastructure. Data center spending is set to reach $31.6 trillion globally through 2050, an investment boom with no precedent in history, according to PwC.
+
+In the US, power demand from data centers is expected to more than double by 2030, according to a forecast from BloombergNEF.
+
+But that enormous demand has made electricity the biggest constraint on the country's historic buildout of AI computing capacity. That's forcing Silicon Valley to rethink how and where it can be sourced.
