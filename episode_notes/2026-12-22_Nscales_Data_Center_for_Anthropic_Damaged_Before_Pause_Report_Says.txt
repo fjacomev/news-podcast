@@ -1,0 +1,27 @@
+Nscale's Data Center for Anthropic Damaged Before Pause, Report Says
+
+2026-12-22
+
+Por Gao Yuan
+
+https://finance.yahoo.com/technology/ai/articles/nscale-data-center-anthropic-damaged-070758726.html
+
+(Bloomberg) -- Parts of a data center that Nscale Plc was building in the US collapsed days before the Nvidia Corp. (NVDA)-backed AI infrastructure company paused the project over financing problems, the Financial Times reported.
+
+Most Read from Bloomberg
+
+Some of the structure's large steel beams fell in high winds on top of construction equipment in early December at the Monarch Compute Campus in West Virginia, according to the report. The FT cited unidentified people familiar with the matter and drone footage.
+
+The facility was unoccupied when the incident happened and Nscale is investigating the root cause, the paper said. Nscale declined to comment to the FT.
+
+The incident happened days before the British neocloud paused construction at the site, which was designed to support Anthropic PBC's (ANT) compute needs. Nscale was struggling to obtain capital after delays in lining up a crucial credit backstop with Nvidia. It had also pushed a planned initial public offering to 2027 as financing pressures mount.
+
+The Monarch facility plays an essential role for Nscale's growth because Anthropic (ANT) has agreed to spend $45 billion over six years for the first portion of the project. However, the AI company can walk away if Nscale can't deliver the project on time.
+
+Spun out of a cryptocurrency mining operation in 2024, Nscale has amassed more than $103 billion in contracts. But its IPO filings show it had built less than 1% of its overall targeted capacity, measured in gigawatts, through August. It leaned heavily on leasing from other providers to meet its contractual obligations, Bloomberg News reported in October.
+
+Monarch is not the only Nscale site that has faced issues. Its other projects in Norway, Portugal, the UK and US have experienced equipment malfunctions, power bottlenecks and local opposition.
+
+Most Read from Bloomberg Businessweek
+
+2026 Bloomberg L.P.

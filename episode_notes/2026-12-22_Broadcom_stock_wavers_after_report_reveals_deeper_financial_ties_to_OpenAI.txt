@@ -1,0 +1,21 @@
+Broadcom stock wavers after report reveals deeper financial ties to OpenAI
+
+2026-12-22
+
+Por Rani Molla
+
+https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html
+
+Broadcom (AVGO) stock wavered in premarket trading on Monday, potentially bucking a broader tech rally after a report that the chipmaker is taking on more financial risk to help fund the rollout of OpenAI's (OPAI.PVT) custom chips.
+
+Broadcom has agreed to backstop most of the tens of billions of dollars in financing needed to deploy OpenAI's Jalapeño chip, the Financial Times reported Sunday, citing people familiar with the matter.
+
+The arrangement comes as lenders grow increasingly concerned about OpenAI's ability to make good on its extensive financial commitments. Some have sought repayment terms as short as three years, down from the typical five, according to the FT.
+
+Just five customers accounted for roughly half of Broadcom's revenue in its most recent fiscal year. Echoing Nvidia, the chipmaker has increasingly put its own balance sheet behind its customers' AI ambitions, partnering with Wall Street firms in October on a $63 billion financing deal for OpenAI rival Anthropic.
+
+Broadcom disclosed last week two sets of guarantees on AI equipment leases with liability caps totaling $72 billion. It's unclear whether that figure includes the reported OpenAI arrangement.
+
+Other tech stocks continued to rebound Monday from a two-month sell-off. Even Oracle (ORCL), whose reported $300 billion deal with OpenAI is equivalent to nearly half its $638 billion revenue backlog, rose in premarket trading Monday.
+
+Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a Big Tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.

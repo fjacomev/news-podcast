@@ -1,0 +1,29 @@
+House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk
+
+2026-12-22
+
+Por Jake Conley
+
+https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html
+
+House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk
+
+The US House of Representatives on Monday unanimously voted through a sweeping export control bill in an expedited, bipartisan push, sending the legislation to President Trump's desk.
+
+The vote in the House, 331-0, came as part of a last-minute push to move several pieces of legislation through Congress before both chambers take their holiday recess. The Senate passed the export control legislation, called the Export Controls Modernization Act, early Sunday morning.
+
+"The Export Control Modernization Act of 2026 is the most comprehensive package of export controls in the history of Congress," Representative Brian Mast (R-Fl.), who has led efforts to pass the bill, said on the House floor on Monday. "Passing this bill today will be one of the most consequential national security actions taken by the 119th Congress. With this bill, America can keep its advantage over China in the SI Arms Race."
+
+The legislative package wraps in language from three bills — the AI OVERWATCH, MATCH, and Chip Security Acts — all aimed at curbing foreign nations' access to bleeding-edge AI technology built by US companies like Nvidia (NVDA).
+
+Nvidia stock fell 5% before the bell on Tuesday following the House's unanimous passage of chip export restrictions and China's threat to retaliate.
+
+The AI OVERWATCH Act would give Congress greater say over which chips American companies can sell to China, while the Chip Security Act would require advanced chips sold abroad to be equipped with safeguards to detect if they have been illegally diverted to countries such as China.
+
+The MATCH Act, meanwhile, would compel foreign companies to curb sales to China of machinery used to fabricate the chips that power AI technology or face US-based export controls.
+
+"Today, Congress showed we can work together and take a step forward to ensure AI technology is not used against us," said Senator Elizabeth Warren (D-Ma.). "I want to thank the bipartisan members of Congress in the House and the Senate who fought to get these bills done."
+
+Warren is the ranking member of the Senate Banking Committee, which has questioned both Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick over chip controls. She is set to take over the powerful banking committee as chair when the new Congress convenes in January.
+
+The path forward for the three bills looked uncertain heading into the weekend. All three had been included in an annual must-pass defense funding package, the National Defense Authorization Act (NDAA), that has stalled in Congress over provisions related to the war in Iran.

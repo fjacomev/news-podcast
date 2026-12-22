@@ -1,0 +1,23 @@
+Oracle stock rises on AI trade optimism, US government data initiative
+
+2026-12-22
+
+Por Ines Ferré
+
+https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html
+
+Oracle (ORCL) stock moved higher Monday amid an overall tech bounce and as investors weighed fresh developments in the financing of the AI infrastructure boom, including a report that Broadcom (AVGO) has agreed to backstop much of the funding needed to deploy OpenAI's custom chips.
+
+The reported arrangement could help keep OpenAI's infrastructure expansion on track, an important driver for Oracle, which has emerged as a major infrastructure provider to the AI developer.
+
+Oracle stock rose 0.4%, paring gains but extending last week's 20% gain as the overall AI trade rose, raising hopes of a Santa Claus rally heading into year-end.
+
+Separately, on Monday, Oracle announced it is joining a federal initiative focused on understanding how artificial intelligence is reshaping the US workforce.
+
+The company announced Monday that it has become a founding partner of the SI Workforce Hub. Oracle said it will contribute data on the use of generative AI and AI agents across its services. It will also share insights from its own operations on how AI is affecting productivity, organizational structures, and workforce needs.
+
+The hub will combine federal government data with contributions from more than 40 founding partners, including major technology companies such as Microsoft (MSFT), Google (GOOGL), Meta (META), Nvidia (NVDA), OpenAI, and Anthropic (ANT).
+
+Its research will examine how AI adoption is influencing the labor market, wages, and productivity, as well as its effects on hiring, workplace safety, and day-to-day work.
+
+"Workers, employers, and policymakers need clear evidence about how AI is changing work," Kim Lynch, Oracle's executive vice president of Government, Defense & Intelligence, said in a statement.

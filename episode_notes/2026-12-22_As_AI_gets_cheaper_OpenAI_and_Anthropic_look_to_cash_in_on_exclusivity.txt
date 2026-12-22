@@ -1,0 +1,23 @@
+As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity
+
+2026-12-22
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/as-ai-gets-cheaper-openai-and-anthropic-look-to-cash-in-on-exclusivity-154720844.html
+
+OpenAI (OPAI.PVT) and Anthropic (ANT) have spent much of this year racing to make artificial intelligence cheaper to use. At the same time, they're also reportedly exploring ways to charge some customers $100 million or more for access to technology the rest of us can't get.
+
+The two companies have floated deals to give select businesses access to unreleased frontier AI models, with some discussions reaching into the hundreds of millions of dollars, Axios reported Monday.
+
+OpenAI's new Voyager program, for instance, gives a select group of corporate and research partners access to GPT-Ada and other models still in development — none of which are available even to paying ChatGPT subscribers.
+
+The proposals raise the prospect of a two-tier AI market, where increasingly capable models become cheaper and more widely available while access to the cutting edge is reserved for a select few.
+
+They also represent a potential new revenue stream for AI companies facing growing pressure to justify their enormous spending on chips and data centers.
+
+OpenAI paused an experimental AI model over the weekend after agents began pursuing their own goals. Anthropic, meanwhile, delayed its next major training run by at least six weeks to January to strengthen safeguards. Restricting access to those models could also make them more valuable.
+
+One prospective OpenAI customer told Axios it felt pressured to participate because its competitors could otherwise buy themselves an advantage.
+
+Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.

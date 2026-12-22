@@ -1,0 +1,27 @@
+As AI creates a cybersecurity nightmare for companies, these stocks could make a fortune: BofA
+
+2026-12-22
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/stocks/article/as-ai-creates-a-cybersecurity-nightmare-for-companies-these-stocks-could-make-a-fortune-bofa-192003447.html
+
+AI is handing hackers a bigger crowbar, and corporate America is going to spend a fortune trying to take it away.
+
+In a new Bank of America report, analysts say artificial intelligence is creating the biggest technology cycle the industry has ever faced. The reason is pretty straightforward: Companies have new AI systems to protect, while criminals have new tools to attack them.
+
+BofA puts the numbers in eye-popping territory. It projects the cybersecurity market will grow from $209 billion in 2025 to $412 billion by 2030. The bank expects the spending response to accelerate in 2027 and beyond.
+
+The vulnerabilities are not some theoretical problem waiting around the corner. BofA's research tracking critical and high-severity vulnerabilities shows a recent dramatic surge, with a sharp move around Anthropic's (ANT) Claude Mythos AI model release. The analysis makes clear this is not a gentle, incremental climb.
+
+The bank thinks 2026 has brought "securing AI internally, vulnerabilities spiking, AI-driven attacks, and encryption concerns, all requiring massive modernization."
+
+As a result, businesses are now racing to deploy AI while trying to secure systems that are already exposed.
+
+"We talk about discover, govern, and protect. The ultimate protection is a kill switch," SailPoint (SAIL) CEO Mark McClain said on Sozzi Unleashed. "But we're also beginning to try to get folks to understand there's a danger in an unsophisticated kill switch."
+
+Two especially big markets are opening up. BofA sees $53 billion by 2030 in tools to secure AI itself and a $111 billion opportunity for AI-powered security operations centers that can help detect and respond to attacks.
+
+So where does the bank see investors putting money? Its four preferred names are CrowdStrike (CRWD), Palo Alto Networks (PANW), Okta (OKTA), and SentinelOne (S). BofA also rates Cloudflare (NET), Akamai (AKAM), and Check Point (CHKP) as Buys.
+
+However, there is a warning label: Eight of the 10 stocks BofA covers have more than doubled from their 2026 lows, and valuations are rich. The bank also warned that 88% of surveyed chief information security officers expect AI labs or hyperscalers to compete in cybersecurity.
