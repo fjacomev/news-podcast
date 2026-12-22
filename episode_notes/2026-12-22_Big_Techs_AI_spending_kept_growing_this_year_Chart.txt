@@ -1,0 +1,19 @@
+Big Tech's AI spending kept growing this year: Chart
+
+2026-12-22
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html
+
+Big Tech started the year with record spending plans — and somehow managed to make them even bigger.
+
+Amazon (AMZN), Alphabet (GOOG), and Meta (META) raised their combined 2026 capital spending estimates by $55 billion over the course of the year as they raced to build out AI infrastructure.
+
+Amazon raised its earlier estimate by $20 billion to $220 billion, citing higher memory costs. Alphabet raised its 2026 capital spending forecast from an initial range of $175 billion to $185 billion to $195 billion to $205 billion, largely because it moved faster to bring computing capacity online "to meet growing demand." Meta's forecast midpoint rose $15 billion to $140 billion, driven in part by higher component prices.
+
+Microsoft (MSFT), for its part, offset $20 billion of that increase in two steps — neither of which reflected a retreat from AI spending. In July, it lowered its estimate from $190 billion to $175 billion after extending the expected useful life of its data centers and office buildings from 15 to 25 years. That shifted more future data center leases into a category that's excluded from capital expenditures. In October, Microsoft lowered its forecast again, to $170 billion, after some third-party data center capacity it had expected by year-end slipped into the first half of 2027.
+
+Big Tech is pouring cash into chips and data centers that could take years to pay off, leaving less room for buybacks and dividends today. With analysts expecting Amazon, Alphabet, Meta, and Microsoft to spend more than $1 trillion on capital projects in 2027, the question for investors is how much profit all that spending will generate and how long they'll have to wait.
+
+Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.
