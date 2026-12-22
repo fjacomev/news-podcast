@@ -1,0 +1,25 @@
+Expertos plantean fortalecer los controles y la regulación de activos virtuales
+
+2026-12-22
+
+Por Desconocido
+
+https://www.asambleanacional.gob.ec/es/noticia/121364-expertos-plantean-fortalecer-los-controles-y-la
+
+La Comisión de Seguridad Integral recibió los aportes de Daniel Mejía Terán, experto en compliance y anticorrupción, y Juan Carlos Solines, experto en tecnología y telecomunicaciones, en el marco del tratamiento del Proyecto de Ley Orgánica de Activos Virtuales. Sus observaciones se centraron en fortalecer la prevención del lavado de activos, garantizar la protección de los usuarios y establecer condiciones jurídicas que impulsen la innovación tecnológica y la inversión productiva.
+
+Mejía recomendó incorporar mecanismos de alerta para detectar operaciones sospechosas, mediante el análisis de montos, frecuencia y patrones de transacción, así como controles para identificar a remitentes y beneficiarios. También propuso que los proveedores de servicios de activos virtuales cuenten con programas de compliance especializados en prevención de lavado de activos, bajo la supervisión de las entidades competentes y la Unidad de Análisis Financiero y Económico (UAFE).
+
+El experto destacó, además, que la tecnología blockchain facilita la trazabilidad de las operaciones y puede aportar evidencia digital para las investigaciones. En cuanto al alcance de la regulación, planteó diferenciar las modalidades de activos virtuales y precisar qué actividades constituyen servicios sujetos a control, sin considerar automáticamente como proveedores a quienes desarrollan software. Advirtió también que los costos y requisitos burocráticos excesivos podrían desincentivar los emprendimientos tecnológicos y propiciar la informalidad financiera.
+
+Solines presentó ocho propuestas para complementar el marco jurídico del proyecto. Entre ellas, planteó establecer una clasificación de los activos virtuales según los derechos y funciones que representan; reconocer los efectos jurídicos de los tokens y precisar las condiciones para acreditar y transferir su titularidad; y garantizar la separación de los activos de los clientes respecto del patrimonio de las plataformas que los custodian, incluso ante una eventual insolvencia.
+
+Asimismo, recomendó establecer reglas específicas para las monedas estables (stablecoins), relacionadas con el respaldo de sus reservas, su custodia y las condiciones de reembolso. Propuso delimitar las actividades sujetas a regulación para evitar que el desarrollo de software de código abierto, la minería, la validación y la autocustodia sean considerados automáticamente servicios regulados.
+
+En materia de innovación, Solines sugirió orientar los mecanismos de prueba hacia proyectos productivos vinculados con el financiamiento de pequeñas y medianas empresas, agroindustria y energía. También planteó implementar una ventanilla o expediente único para facilitar los trámites ante las autoridades, fortalecer la cooperación regional y establecer indicadores públicos para evaluar los resultados de la aplicación de la ley.
+
+Los aportes de los comparecientes serán incorporados al análisis del proyecto de ley.
+
+JC
+
+Más Fotografías:
