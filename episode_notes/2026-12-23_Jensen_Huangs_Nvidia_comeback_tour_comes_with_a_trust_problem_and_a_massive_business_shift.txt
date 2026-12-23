@@ -1,0 +1,29 @@
+Jensen Huang's Nvidia comeback tour comes with a trust problem and a massive business shift
+
+2026-12-23
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/article/jensen-huangs-nvidia-comeback-tour-comes-with-a-trust-problem-and-a-massive-business-shift-133806880.html
+
+Jensen Huang looks like an entirely different person in his first interview since returning as Nvidia's (NVDA) CEO.
+
+Huang sat down with his friends and tech investors Sarah Guo and Gavin Baker on the "No Priors" podcast. Two things jumped out at me from the episode that dropped this morning.
+
+First, I found myself questioning just about everything he said, from the future of Nvidia to tech's role in the job market. It felt like catching a friend in a lie when I was 17. Maybe they explained it. Maybe they apologized. Maybe they promised it would never happen again. Still, something changed in the relationship, and I never looked at them the same way.
+
+That's a problem when you're the face of a company worth trillions of dollars that's now caught in the crosshairs of elected officials. Jensen can make all the promises he wants during his public comeback tour. Investors need to see him back them up. Trust is a lot easier to lose than rebuild.
+
+Second, Nvidia is staring at a massive business-model transformation.
+
+Huang talked about renting out GPUs and building a huge recurring revenue stream. Instead of simply selling the hardware, Nvidia could increasingly make money by charging customers to use its computing power over time.
+
+On paper, that's a beautiful business. More recurring revenue, deeper customer relationships, and potentially a much longer monetization runway.
+
+In reality? This is a wholesale change in how Nvidia operates. It means managing infrastructure, utilization, customer contracts, pricing, and enormous capital commitments. That's running a very different company from the one that previously sold its latest-generation chips.
+
+I am just not sure Nvidia investors truly grasp how disruptive a change in the business model will be. But they are about to find out.
+
+So Nvidia investors have two things to watch in 2027: Whether Jensen can earn back their trust, and whether he can pull off this business-model overhaul.
+
+The jury is out for me.

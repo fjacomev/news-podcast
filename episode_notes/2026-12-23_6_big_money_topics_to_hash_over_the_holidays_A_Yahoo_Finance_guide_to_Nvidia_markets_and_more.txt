@@ -1,0 +1,71 @@
+6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more
+
+2026-12-23
+
+Por Hamza Shaban
+
+https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html
+
+If you're reading this, you survived whatever Thanksgiving AI conversations you were forced into — or maybe it was you doing the talking! But now there is another table to sit around and another helping of financial topics to discuss. We've got another round of Nvidia intrigue, Fed moves, and AI drama to unpack.
+
+Like we did with Thanksgiving, we've put together a little cheat sheet of 6 big topics to help you get through the holiday weekend.
+
+Key context for the stock market and the economy
+
+What a year. The S&P 500 (^GSPC) is up more than 6%. It's not the mega gains we've seen, but you know what? The fact that it's not only in the green but that high is a win you can literally take to the bank. Even if living through the highs and lows feels like the number should be much smaller. (Or bigger — remember soft-inflation summer and dreams of S&P 8,000?)
+
+Investors are still holding out hope for a Santa Claus rally. But the exuberance that defined the earlier part of the year, or even earlier this month, has given way to a mood that's more cautious and guarded.
+
+Plunging consumer confidence gives us clues into why that's happening. The Nvidia scandal that rocked markets and left uncertainty over the future of the AI trade has also weighed down equities. The pessimism about the war in Iran stretching into 2027 is offsetting lower gas prices. And the Federal Reserve's renewed commitment to raise rates at least a few more times means mortgages and loans will get more expensive. Sticky inflation exacerbates the affordability crunch. And the perception of a seeming nationwide halt in hiring, in part because of AI eating into headcount, paints a gloomy picture.
+
+All that said, corporate earnings remain strong, and the same AI and tech companies that previously powered growth don't show signs they'll ease up on spending. We'll see what happens when the rate hikes trickle through the economy and if the unemployment rate becomes another variable that needs tending to. Heading into 2027, investors might be asking how many times can we buy the dip?
+
+Nvidia's problems aren't going away
+
+Of all the execs who might have landed on Santa's naughty list this year, it's safe to say that Nvidia (NVDA) CEO Jensen Huang is one of them. The market's intense reaction, in both directions, to his ouster and his return highlights how pivotal he is to the AI industry and to the stock market. Huang has again apologized to employees for his coal-inspiring decisions and proclaimed that he is "all in" on the company.
+
+But his troubles are far from over. The Nvidia scandal, and specifically the company's inability to prevent chip diversion to China, forced Congress out of its seeming paralysis. Both chambers swiftly passed export control legislation this week and sent it to Trump's desk.
+
+The legislation, however, represents only the earliest stage of heightened scrutiny of what was recently the AI chip darling. New investigations into Huang's conduct and Nvidia's operations are still popping up. And Democrats, gearing up for a takeover of Capitol Hill, have pledged aggressive review of Nvidia and tighter oversight of the AI industry.
+
+And as Mohamed El-Erian, chief economic adviser at Allianz, told Yahoo Finance this week, the Nvidia scandal likely spells the end of its unofficial status as the central bank of AI. Through export restrictions, a host of probes, and financing limitations, Nvidia's problems aren't going away anytime soon.
+
+AI becomes a tiered product
+
+A defining feature of the US economy, from the K-shaped recovery to ultraluxe add-ons, is bifurcation. There are goods and services marketed to those who have abundant resources (or who want to appear as if they have them) and products for everyone else. AI, increasingly, is no different.
+
+The latest offerings from AI companies show the development of a good-better-best market, akin to airline seating tiers or streaming subscriptions. Increasingly capable and "good enough" models are becoming the economy option, widely available and more affordable, while the bleeding-edge models with the biggest usage thresholds come at a steep price. And an even higher tier of ultracapable, unreleased models are restricted to an elite few.
+
+Consumer companies that offer premium and commodity options sell their system as giving consumers more choice. That may be true on one level. But people who can't afford nicer things likely wouldn't describe being priced out as a "choice." Selling premium AI is also a kind of revenue hack, juicing higher sales for higher margin and unlocking a revenue stream that can serve as a stalwart against open-weight models from China and elsewhere.
+
+But applying the premium pricing model to AI has higher stakes. Taking AI seriously as unrivaled access to knowledge and productivity means segmenting consumers is fundamentally different from a beefier Netflix (NFLX) subscription or a nicer seat on a Delta (DAL) flight. Secluding the best models makes sense as a financial play. But it may have a broader impact on society.
+
+The AI backlash goes mainstream
+
+Washington's urgent push to tighten foreign access to AI tech highlights how aspects of the AI backlash have gone mainstream. The midterm election served as a tailwind, drawing attention to anti-data center rhetoric from both sides of the aisle. The passage of chip control legislation showed that momentum is building.
+
+In popular culture, other signs of AI agitation are showing too. Timothée Chalamet made headlines and sparked online conversations after using his goodnight monologue on "Saturday Night Live" this weekend to call for guardrails on AI. And Democratic lawmakers seized on the moment.
+
+It's rare for a tech policy issue to bubble up to social media virality. But AI is so all-encompassing, and the technology's economic and social aspects so influential, that it has generated the unlikely instance of gripping the public — with an A-list actor as an enticing entry point.
+
+The latest regulations concern export controls, rather than the development and deployment of models that have animated the AI safety debate and fears of humanity-scale harms. But the bipartisan efforts could offer a preview of what's to come. A Congress under new management that increasingly sees an AI-friendly president as a lame duck will likely have more to say on the issue.
+
+Can a hawkish Fed do what's required?
+
+Projections from the Fed suggest two more rate hikes are on the way in 2027. Coinciding with the more hawkish stance are forecasts showing that inflation will cool significantly by the end of next year. To achieve price stability, the Fed has to continue tightening, even if that means more pain for consumers through more expensive loans and credit card rates.
+
+But one of the biggest questions for the Fed is whether this latest round of tightening will be enough to block an inflationary mindset from taking hold.
+
+This will be the sixth consecutive holiday season of Americans living with elevated prices. After a long enough stretch, pricing pressures can change our collective expectations, feeding into a dangerous feedback loop: Inflation persists because people and businesses expect it to, which in turn informs their financial decisions and perpetuates the very thing they're worried about.
+
+Central bankers don't believe we have reached that point yet. But the longer inflation stays above the Fed's 2% target, the harder it may be to get pricing pressures under control.
+
+Crypto enters a new era
+
+Crypto prices are a good deal worse than they were during Thanksgiving — more than one-quarter down over the past month. So, for the most part, you'll be spared from having to listen to which meme coins are having a moment.
+
+But there's chatter now that crypto isn't so much in a winter as in a new, sober phase. Depending on how deep you are into digital currency and altcoins, this week's remarks from Coinbase CEO Brian Armstrong were demoralizing or vindicating. (Disclosure: Yahoo Finance has a partnership with Coinbase.)
+
+"Hard truth but important to recognize: most crypto tokens were noise and speculation," he said in a post on X Sunday. "That phase is over. What actually works is Bitcoin, digital dollars, 24/7 tokenized stocks, instant DeFi lending, and AI that manages your money. That's the financial system we're building."
+
+The first part, at least, seems undeniable. And after years of platforming altcoins and encouraging users to invest in all manner of crypto startups, it seems the industry is entering the next stage of maturity. A new financial system based on crypto's most appealing concepts might sound promising. But the acknowledgment from Armstrong and the market means that a lot of people lost a lot of money along the way.

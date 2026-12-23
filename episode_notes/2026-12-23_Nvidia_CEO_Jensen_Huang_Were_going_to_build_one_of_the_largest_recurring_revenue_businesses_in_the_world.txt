@@ -1,0 +1,39 @@
+Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'
+
+2026-12-23
+
+Por Daniel Howley
+
+https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html
+
+Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'
+
+Nvidia (NVDA) CEO Jensen Huang joined the "No Priors" podcast on Tuesday, marking his first interview since revelations about his affairs and chip smuggling rocked the AI behemoth last month.
+
+During the discussion, Huang discussed the company's plans to rent its hardware to certain regional cloud providers to prevent it from being diverted to third-party countries such as China.
+
+"The benefit, of course, from a national security perspective … if we own the asset, we'll know exactly where the asset is physically and digitally for its entire life," Huang said.
+
+But Nvidia also stands to benefit financially from the plan, the CEO said.
+
+"For our shareholders, we can monetize our computing for a much longer time," Huang explained. "My estimate is that, for our shareholders, it's going to turn out fantastic … We're going to build one of the largest recurring revenue businesses in the world, hopefully," he added.
+
+According to Bernstein Research analyst Stacy Rasgon, Nvidia's new model could actually provide "substantially more attractive economics than outright hardware sales."
+
+Rasgon noted that the effort could mean "significantly lower capital expenditures as [Nvidia's] effective acquisition cost for GPU systems (roughly equivalent to their [cost of goods sold]) would be roughly one-quarter of the price paid by a neocloud customer" and "minimal incremental financing costs."
+
+Importantly, Nvidia will also continue to outright sell its chips and platforms to trusted partners across the world.
+
+The AI giant currently generates the vast majority of revenue via sales of its chips, bringing in $115.8 billion in Q3 alone.
+
+Despite Nvidia's strong financial performance, its stock price has collapsed over the past year, dropping more than 25% over the last 12 months, as investors continue to contend with the prospect of further government investigations into the company's handling of chip diversions to China.
+
+Huang also discussed Nvidia's move to hire a chief compliance officer and bring on a new intelligence team that he says will work with the government to address potential smuggling or remote access issues.
+
+The chief executive also touched on succession planning, admitting that the company was unprepared for an event in which he is unable to fulfill his duties, such as when he briefly resigned on Nov. 11 following his affair with an Nvidia executive.
+
+"Recently, I worked with the board, and we created a new idea called the interim chief operating team," Huang explained.
+
+"Basically, it's the team that would, without missing a step, keep the company executing on the quarters, executing on the business, executing on everything that it's executing on without missing a heartbeat."
+
+Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.
