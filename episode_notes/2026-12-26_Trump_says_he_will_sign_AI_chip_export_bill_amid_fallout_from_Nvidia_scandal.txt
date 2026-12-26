@@ -1,0 +1,55 @@
+Trump says he will sign AI chip export bill amid fallout from Nvidia scandal
+
+2026-12-26
+
+Por Jasmine Andersson
+
+https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html
+
+Trump says he will sign AI chip export bill amid fallout from Nvidia scandal
+
+The House voted 331-0 to approve the package, and the president said Thursday he would begrudgingly sign it into law.
+
+President Trump said Thursday that he will sign a bill tightening export controls on advanced AI chips, amid bipartisan concerns over the administration's response to allegations that Nvidia's technology has illegally made its way into China.
+
+"I think it's a bill that can cause lots of problems but I'm going to sign it," Trump told NBC News in a phone interview from Mar-a-Lago. "I'm not going to do a veto."
+
+The House voted 331-0 in favor of the bill Monday, a day after the Senate passed the package unanimously. The president said Thursday that he would sign the legislation as soon as "it gets sent to me."
+
+The bill would require exported chips to carry location verification or similar safeguards, raise penalties for violations and push agencies to work with allies on chipmaking equipment.
+
+Asked Tuesday whether he would sign the bill, Trump said, "We'll see," adding, "I'm looking at it now. I just got it."
+
+In an interview with the Wall Street Journal, Trump said the bill would hurt the U.S. chips industry if it becomes law, saying it could "drive these stocks down very substantially, which isn't good for us because we're making chips."
+
+The Journal said Trump sent a follow-up text message Wednesday that read, "The chip market is crashing! We are doing so well with China now, including tariffs and no attack on Taiwan. We should only be shielding the Blackwell, and future elite chips. Sell them everything else. Be strong, but respectful of China."
+
+The new legislation would mean businesses must track the movement of their chips to crack down on smuggling. It would also force U.S. allies to adopt tougher rules, or face U.S. restrictions on their sales of chipmaking equipment to China.
+
+"This is the most comprehensive package of export controls in the history of Congress," said Rep. Brian Mast, the Republican chairman of the House Committee on Foreign Affairs.
+
+Senate Minority Leader Chuck Schumer, a New York Democrat, said the move was "only the beginning."
+
+"When Democrats take the majority in January, we will go even further to strengthen our export controls, hold those who jeopardize our national security accountable, ensure America's technological dominance is never sacrificed for corporate profits, and put in place durable, strong guardrails to protect against AI risks," he said.
+
+The prospect of tightening export controls on chips was met with a firm rebuttal from China, with the country's Ministry of Commerce calling the legislation "egregious" and threatening retaliation. Over the weekend, China's Foreign Ministry raised concerns about the emergence of a "silicon curtain."
+
+The news was also met with concern in Japan and Europe, with Japan's trade minister warning that the tightening of controls could undermine other nations' right to make decisions on export controls.
+
+Ursula von der Leyen, the president of the European Commission, asked the U.S. to "find common ground" with the EU before the law is enforced, the New York Times reported.
+
+Nvidia's chip sales to China are under scrutiny after CEO Jensen Huang admitted an affair with Alice Huang, a former executive at Singapore-based Megaspeed, a Singapore-based cloud computing company that has faced questions over whether it helped divert chips to China.
+
+Huang faces several congressional investigations over the affair and the suspected diversion of the chips. Nvidia said in October that the allegations about Megaspeed were "thoroughly investigated and debunked." At a Senate hearing Dec. 3, Huang said he "regretfully" believes the chips were smuggled and blamed "complex" supply chains for "leakages" — which he said still exist and Nvidia was actively working to fix.
+
+Megaspeed, which is under investigation by U.S. and Singaporean authorities, said last month it conducts "legitimate and lawful business."
+
+In a Nov. 8 message to staff, Huang wrote, "I owe my family and all of you an apology." He said he had been unfaithful to his wife, took responsibility, and said he supported the board's independent investigation and would cooperate. Nvidia announced on Nov. 12 that Huang had resigned as CEO. Colette Kress, the company's chief financial officer, became interim chief executive while the board searched for a permanent successor.
+
+Less than two weeks later, on Nov. 23, the board reversed course and reinstated him as president, CEO and a board member.
+
+In a holiday letter sent to staff and obtained by ABC News, Huang reflected on his reinstatement and his actions.
+
+"I deeply regret my personal failings and the pain they brought you," he wrote.
+
+Recalling an "incredibly difficult" and "humbling" period, he said his return to Nvidia as CEO was "a privilege I do not take for granted."
