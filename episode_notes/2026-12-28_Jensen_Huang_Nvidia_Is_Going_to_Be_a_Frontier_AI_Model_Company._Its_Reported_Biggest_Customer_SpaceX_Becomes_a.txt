@@ -1,0 +1,71 @@
+Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival
+
+2026-12-28
+
+Por Wiltone Asuncion
+
+https://www.tikr.com/blog/jensen-huang-nvidia-is-going-to-be-a-frontier-ai-model-company-its-reported-biggest-customer-spacex-becomes-a-rival?ref=yahoofinance&tlnk=yf-261227-gqf58j38
+
+Key Takeaways
+
+- Nvidia CEO Jensen Huang says Nvidia will be “a frontier AI model company,” putting it on the same turf as OpenAI, Anthropic, Alphabet’s Google and SpaceX’s xAI.
+
+- SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, about a third of Nvidia’s expected sales next fiscal year.
+
+- Dan Niles warns hyperscalers are building their own chips to avoid Nvidia’s margins, and Marvell expects its custom-chip business to more than double next fiscal year.
+
+- Open models could pull more buyers toward Nvidia’s hardware, which makes the move a smart trade.
+
+Nvidia (NVDA) is moving onto its biggest customers’ turf.
+
+On the No Priors podcast released Dec. 22, founder and CEO Jensen Huang said Nvidia is going to be “a frontier AI model company.” He isn’t promising to beat the leading labs. He expects OpenAI and Anthropic (ANT) to be “incredibly good” at general-purpose models, with Gemini, from Alphabet (GOOG), and xAI’s Grok up there too. Nvidia, he said, has to stay close.
+
+xAI is part of SpaceX (SPCX). On Dec. 23, The New York Times reported that SpaceX is now Nvidia’s largest customer, on track to buy about $250 billion of its chips in 2027.
+
+That’s quite the customer to compete with. It also gives the hyperscalers’ custom-chip partners, like Marvell (MRVL), a fresh pitch.
+
+SpaceX is a lot of business to compete with
+
+Analysts expect Nvidia’s sales to keep climbing, to $727 billion in the year ending January 2028:
+
+Set SpaceX’s reported $250 billion against that, and one customer would be about 34% of the year’s sales. For scale, Nvidia’s largest direct customer made up 14% of revenue in the October quarter. The $250 billion is a reported projection, not a disclosed order. The Times also reported that Nvidia gave SpaceX larger rebates in some recent quarters than all its other customers combined.
+
+Anthropic is in a similar spot. Nvidia said on its February earnings call that it had invested $10 billion in the lab, and it bought about $10 billion more of its stock around Anthropic’s November IPO. Anthropic also runs on Nvidia chips. But Anthropic and Alphabet were already leaning on Google’s TPUs before Huang spoke.
+
+TIKR tracks 65 analysts on Nvidia. How many say “Buy”?
+
+See the full breakdown of Buy, Hold, and Sell ratings on Nvidia, along with Wall Street’s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See Nvidia’s Analyst Ratings
+
+The 70% problem
+
+Satori Fund portfolio manager Dan Niles warned about custom chips before the interview came out. In a Dec. 20 post on X, he wrote that the “hyperscalers are now more emboldened to ramp their own ASICs and avoid the 70% gross margins that Nvidia gets.”
+
+That margin sits well above where it was five years ago:
+
+Gross margin was 74.8% in the October quarter, and Nvidia guides 71% to 72% for the January quarter as memory costs climb. Management calls that the bottom and expects 72% to 73% in fiscal 2028.
+
+A lab whose models now compete with Nvidia’s has one more reason to design its own chips, and Marvell is ready for that work. Its data center revenue grew 75% in its third quarter of fiscal 2027, and management expects that business to more than double in the fourth.
+
+Much of that is networking gear. The custom-chip business is growing more than 20% this fiscal year, and management expects it to more than double in fiscal 2028. Marvell’s next report, expected in early March, is the next read on those programs.
+
+Nvidia doesn’t need the best model
+
+But Nvidia doesn’t have to win the frontier race to come out ahead. Its models are open, and Huang named Mistral, Perplexity and Cognition as partners that adapt them for their own products. Nvidia’s bet is that companies running those models will do it on its GPUs.
+
+Customers outside the hyperscalers are already Nvidia’s faster-growing side. AI clouds, industrial and enterprise customers brought in 44% of data center revenue in the October quarter, up 195% from a year earlier. Hyperscale revenue grew 71%. Niles sees a risk there too: he expects neo-clouds, the specialized AI cloud companies, to lose share in 2027.
+
+And Nvidia can afford the push:
+
+It spent $20.8 billion on R&D in the first nine months of fiscal 2027 alone, already more than all of fiscal 2026.
+
+That makes this a smart trade for Nvidia. A customer reportedly on track to spend $250 billion on its chips next year is unlikely to walk away over a model launch, and open models could pull others toward Nvidia’s hardware. The cost is goodwill with the few buyers big enough to build their own chips, and Alphabet already does.
+
+The first test of the models is Nemotron 4 Super, due in early 2027. The test of the trade is Nvidia’s next report, expected in late February, against its $130 billion revenue guide. The January quarter has an extra week, so hyperscale revenue at or below the October quarter’s $60.1 billion would be an early warning that demand from the big cloud companies is cooling.
+
+So what is Nvidia stock actually worth?
+
+TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR’s valuation model and see what Nvidia could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It’s free to use.
+
+Disclaimer:
+
+Please note that the articles on TIKR are not intended to serve as investment or financial advice from TIKR or our content team, nor are they recommendations to buy or sell any stocks. We create our content based on TIKR Terminal’s investment data and analysts’ estimates. Our analysis might not include recent company news or important updates. TIKR has no position in any of the stocks mentioned. Thank you for reading, and happy investing!
