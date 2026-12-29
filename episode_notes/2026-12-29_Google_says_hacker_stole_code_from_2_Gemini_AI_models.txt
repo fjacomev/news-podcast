@@ -1,0 +1,21 @@
+Google says hacker stole code from 2 Gemini AI models
+
+2026-12-29
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html
+
+A hacker stole code from two of Google's (GOOG) Gemini AI models over Christmas, parent company Alphabet disclosed in a regulatory filing Tuesday.
+
+The attacker exploited a vulnerability involving an employee credential to access a cloud testing environment on Dec. 24 and 25, obtaining copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon.
+
+Google said it blocked the attacker's access and found no evidence that customer, user, or training data had been accessed or that its unreleased AI models had been compromised.
+
+The company said it is working with law enforcement to identify the attacker.
+
+Google said in a blog post that it has seen "a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies." Distillation involves training one AI model on the outputs of another, potentially allowing competitors to replicate its capabilities at a fraction of the cost.
+
+"Countering fast-moving adversaries targeting leading AI companies requires collective defense," the company said.
+
+Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.

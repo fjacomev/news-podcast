@@ -1,0 +1,29 @@
+Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips
+
+2026-12-29
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html
+
+Elon Musk is clarifying his chip relationship with Nvidia (NVDA).
+
+The SpaceX (SPCX) and Tesla (TSLA) founder replied to an X post from Yahoo Finance on Tuesday to push back on a report that his company is getting special treatment from the world's most important AI chipmaker. His comments add a fascinating twist to a key relationship investors should be watching closely heading into 2027.
+
+"As far as I know, we're paying the same price as everyone else. Nvidia is rigorous about consistent pricing," Musk said.
+
+That's a pretty direct response to a New York Times report last week, which stated that SpaceX could spend roughly $250 billion on Nvidia chips next year. The report also said Nvidia was giving Musk's company discounts, faster deliveries, priority access to components and rebates that, in some quarters, exceeded those given to all other Nvidia customers combined.
+
+Musk also confirmed another piece of the relationship that deserves attention. "We are developing the Starmind version of the VR with Nvidia, but that's public knowledge," he added.
+
+In other words, SpaceX isn't simply a customer buying a mountain of chips. There's a technology collaboration happening too.
+
+SpaceX shares have climbed 23% in a month. A spectacular rocket catch helped fuel the excitement, but investors may be underestimating the importance of the company's computing ambitions.
+
+Spending hundreds of billions on AI infrastructure doesn't automatically create a profitable business. SpaceX still needs customers willing to pay for all that computing capacity. Those capital requirements could become a serious investor headache.
+
+Musk's latest comments also make one thing clear: the relationship with Nvidia is attracting scrutiny, and he wants to set the record straight.
+
+Investors have spent plenty of time obsessing over rockets, Starlink, and a potential Tesla tie-up. They should be paying just as much attention to the AI infrastructure powering Musk's next big bet — and the cost of it all.
+
+The rocket business gets the headlines, as one would expect. The chip bill could determine how far this space empire goes.
