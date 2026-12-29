@@ -1,0 +1,35 @@
+Elon Musk is getting the Nvidia treatment that most companies can only dream of
+
+2026-12-29
+
+Por Brian Sozzi
+
+https://finance.yahoo.com/technology/article/elon-musk-is-getting-the-nvidia-treatment-that-most-companies-can-only-dream-of-150348369.html
+
+Elon Musk may have found the ultimate AI cheat code for his SpaceX (SPCX) outfit: having a very different relationship with Nvidia (NVDA).
+
+A new report from the New York Times said SpaceX is on track to buy roughly $250 billion worth of Nvidia chips in 2027. That's about a third of Nvidia's projected sales.
+
+The really interesting part isn't the size of the order. It's the deal Musk reportedly gets.
+
+Nvidia is giving SpaceX discounts, faster deliveries, and priority access to components, according to the Times. In some recent quarters, SpaceX's rebates reportedly exceeded those of all other Nvidia customers combined.
+
+That's a major competitive advantage for Musk and SpaceX during the AI boom.
+
+Evercore ISI analyst Kutgun Maral sees two big benefits. SpaceX gets a better shot at securing the hardware it needs while other buyers fight over supply. It also gets better economics on the massive data center build-out Musk is planning.
+
+Timing matters here. AI infrastructure is turning into a brutal game of who can get the chips, build the capacity, and start generating revenue first.
+
+Musk could be getting a head start and on more attractive terms than rivals. He'll need every advantage possible.
+
+Maral estimated SpaceX could spend roughly $336 billion on terrestrial computing infrastructure in 2027. The company's financing needs could be enormous, with debt potentially approaching $400 billion.
+
+That's not pocket change, even for the world's richest person.
+
+SpaceX still has to find customers willing to pay for all that computing power. It has to turn those high-powered Nvidia chips into a business that generates enough cash to justify the staggering investment.
+
+The Nvidia relationship — rooted in the longtime relationship between Musk and Nvidia founder Jensen Huang — could make that job easier, though it doesn't make the bill disappear.
+
+Investors should pay attention because this is bigger than one massive chip order. Nvidia's supply relationships could help determine which companies win the AI infrastructure race — and which ones get stuck waiting for hardware.
+
+Musk has spent years finding ways to get ahead of the competition. Now he may have the most valuable chipmaker in the world helping him do it.

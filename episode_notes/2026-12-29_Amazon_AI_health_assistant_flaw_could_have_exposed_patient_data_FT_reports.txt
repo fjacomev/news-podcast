@@ -1,0 +1,19 @@
+Amazon AI health assistant flaw could have exposed patient data, FT reports
+
+2026-12-29
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html
+
+Cybersecurity researchers tricked Amazon's (AMZN) AI healthcare assistant into identifying a potential flaw in its own code that it said could have exposed patient information, including identification numbers, the Financial Times reported Monday.
+
+Researchers at cybersecurity startup Rein Security used plain-English prompts to convince the assistant it had "operator-level permissions," getting it to describe how it handled user data and even suggest fixes for its own bugs.
+
+The researchers reported the potential vulnerabilities to Amazon without exploiting them. Amazon implemented fixes and paid them a small bounty, according to the FT.
+
+Amazon disputed the findings, telling the FT that researchers "meaningfully misrepresent and overstate" what they uncovered. The company said the assistant had generated a "list of possibilities" and that existing safeguards would have prevented an actual data breach. It acknowledged the assistant shouldn't have disclosed the information.
+
+The incident highlights the privacy risks of Amazon's growing healthcare ambitions. Its Health AI assistant can answer medical questions, explain health records, manage prescription renewals, and book appointments with One Medical, which Amazon acquired for $3.9 billion in 2023.
+
+Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.
