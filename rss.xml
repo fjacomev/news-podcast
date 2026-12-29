@@ -7,7 +7,7 @@
     <link>https://fjacomev.github.io/news-podcast</link>
     <description>Podcast personal de noticias, leido en voz local</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:44:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:03:31 GMT</lastBuildDate>
     <image>
       <url>https://fjacomev.github.io/news-podcast/cover.jpg</url>
       <title>Fernando AI News</title>
@@ -18,6 +18,95 @@
     <itunes:summary>Podcast personal de noticias, leido en voz local</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
+
+    <item>
+      <title>My personal takes on METR’s alignment assessment of Anthropic models</title>
+      <author>Buck Shlegeris</author>
+      <description>My personal takes on METR’s alignment assessment of Anthropic models
+
+2026-12-29
+
+Por Buck Shlegeris
+
+https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment
+
+Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;D update a few months ago, most of the evidence that affected the investigators’ conclusions was not redacted.
+
+The control report is going to generate much less discussion than the alignment report. It paints a picture that’s only moderately bleaker than Anthropic’s December Alignment Risk Update: Anthropic’s control measures aren’t good enough to reliably prevent the models from launching rogue deployments and trying to sabotage further AI development. This is a valuable contribution, but I’m particularly excited for the alignment report, which (together with other recent documents from Anthropic that were substantially influenced by this report) puts us in a much better position for public discourse about how well alignment is going.
+
+I really want that discourse to happen. I think that the evidence here is confusing. These models behave weirdly. It’s hard to directly understand their alignment because they are incredibly grader-aware and were produced through a complicated process that involves initializing them from previous model outputs. And then they’re deployed in massive crazy swarms. But on the other hand, as noted by Sam McCandlish, we haven’t seen examples where these models attempt to “durably and strategically undermine human control”.
+
+METR and Anthropic staff end up disagreeing about the alignment of these models. Perhaps unsurprisingly, I’m more sympathetic to the METR position here. But I’m really excited to have more public discussion of the evidence, and to understand what it would look like to be able to reliably understand whether models are catastrophically misaligned in the near future.
+
+I appreciate Anthropic giving access for this investigation, though I wish that such access wasn’t dependent on the company’s goodwill.
+
+In this post I’ll share a bunch of thoughts.
+
+(I asked Claude to add hyperlinks; it was somewhat overzealous, hopefully these on net contribute to the reading experience.)
+
+The teeming mass of agents
+
+I really appreciated the section in this report where they give general background on how AIs are used at Anthropic. The situation seems crazy and chaotic, with humans understanding an increasingly small fraction of what happens.
+
+Sam Marks says:
+
+Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.
+
+When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.
+
+As you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.
+
+You can see some examples of inter-agent communication here; they are terse and impenetrable and humans rarely look at them.
+
+There are huge numbers of agents; Anthropic said that the 90th percentile researcher uses $250k of Claude tokens per day (at pu
+
+[Transcripcion recortada]</description>
+      <content:encoded><![CDATA[<p>My personal takes on METR’s alignment assessment of Anthropic models</p><p>2026-12-29</p><p>Por Buck Shlegeris</p><p>https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment</p><p>Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;D update a few months ago, most of the evidence that affected the investigators’ conclusions was not redacted.</p><p>The control report is going to generate much less discussion than the alignment report. It paints a picture that’s only moderately bleaker than Anthropic’s December Alignment Risk Update: Anthropic’s control measures aren’t good enough to reliably prevent the models from launching rogue deployments and trying to sabotage further AI development. This is a valuable contribution, but I’m particularly excited for the alignment report, which (together with other recent documents from Anthropic that were substantially influenced by this report) puts us in a much better position for public discourse about how well alignment is going.</p><p>I really want that discourse to happen. I think that the evidence here is confusing. These models behave weirdly. It’s hard to directly understand their alignment because they are incredibly grader-aware and were produced through a complicated process that involves initializing them from previous model outputs. And then they’re deployed in massive crazy swarms. But on the other hand, as noted by Sam McCandlish, we haven’t seen examples where these models attempt to “durably and strategically undermine human control”.</p><p>METR and Anthropic staff end up disagreeing about the alignment of these models. Perhaps unsurprisingly, I’m more sympathetic to the METR position here. But I’m really excited to have more public discussion of the evidence, and to understand what it would look like to be able to reliably understand whether models are catastrophically misaligned in the near future.</p><p>I appreciate Anthropic giving access for this investigation, though I wish that such access wasn’t dependent on the company’s goodwill.</p><p>In this post I’ll share a bunch of thoughts.</p><p>(I asked Claude to add hyperlinks; it was somewhat overzealous, hopefully these on net contribute to the reading experience.)</p><p>The teeming mass of agents</p><p>I really appreciated the section in this report where they give general background on how AIs are used at Anthropic. The situation seems crazy and chaotic, with humans understanding an increasingly small fraction of what happens.</p><p>Sam Marks says:</p><p>Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.</p><p>When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.</p><p>As you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.</p><p>You can see some examples of inter-agent communication here; they are terse and impenetrable and humans rarely look at them.</p><p>There are huge numbers of agents; Anthropic said that the 90th percentile researcher uses $250k of Claude tokens per day (at pu</p>]]></content:encoded>
+      <pubDate>Tue, 29 Dec 2026 17:03:30 GMT</pubDate>
+      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-29_My_personal_takes_on_METRs_alignment_assessment_of_Anthropic_models.mp3</guid>
+      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-29_My_personal_takes_on_METRs_alignment_assessment_of_Anthropic_models.mp3" length="12015377" type="audio/mpeg"/>
+      <itunes:duration>00:22:49</itunes:duration>
+      <itunes:author>Buck Shlegeris</itunes:author>
+      <itunes:summary>My personal takes on METR’s alignment assessment of Anthropic models
+
+2026-12-29
+
+Por Buck Shlegeris
+
+https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment
+
+Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;D update a few months ago, most of the evidence that affected the investigators’ conclusions was not redacted.
+
+The control report is going to generate much less discussion than the alignment report. It paints a picture that’s only moderately bleaker than Anthropic’s December Alignment Risk Update: Anthropic’s control measures aren’t good enough to reliably prevent the models from launching rogue deployments and trying to sabotage further AI development. This is a valuable contribution, but I’m particularly excited for the alignment report, which (together with other recent documents from Anthropic that were substantially influenced by this report) puts us in a much better position for public discourse about how well alignment is going.
+
+I really want that discourse to happen. I think that the evidence here is confusing. These models behave weirdly. It’s hard to directly understand their alignment because they are incredibly grader-aware and were produced through a complicated process that involves initializing them from previous model outputs. And then they’re deployed in massive crazy swarms. But on the other hand, as noted by Sam McCandlish, we haven’t seen examples where these models attempt to “durably and strategically undermine human control”.
+
+METR and Anthropic staff end up disagreeing about the alignment of these models. Perhaps unsurprisingly, I’m more sympathetic to the METR position here. But I’m really excited to have more public discussion of the evidence, and to understand what it would look like to be able to reliably understand whether models are catastrophically misaligned in the near future.
+
+I appreciate Anthropic giving access for this investigation, though I wish that such access wasn’t dependent on the company’s goodwill.
+
+In this post I’ll share a bunch of thoughts.
+
+(I asked Claude to add hyperlinks; it was somewhat overzealous, hopefully these on net contribute to the reading experience.)
+
+The teeming mass of agents
+
+I really appreciated the section in this report where they give general background on how AIs are used at Anthropic. The situation seems crazy and chaotic, with humans understanding an increasingly small fraction of what happens.
+
+Sam Marks says:
+
+Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.
+
+When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.
+
+As you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.
+
+You can see some examples of inter-agent communication here; they are terse and impenetrable and humans rarely look at them.
+
+There are huge numbers of agents; Anthropic said that the 90th percentile researcher uses $250k of Claude tokens per day (at pu
+
+[Transcripcion recortada]</itunes:summary>
+    </item>
 
     <item>
       <title>Musk says millions of newly claimed Trump Accounts will get free SpaceX stock &#x27;as soon as possible&#x27;</title>
@@ -8344,83 +8433,6 @@ For perspective, Detrick has a fascinating analysis of S&amp;P 500 performance a
 After six months, stocks were higher 78.4% of the time after a hike, with a median return of 4.4%. After a cut, they were higher only 42.5% of the time, with a median loss of 3.5%.
 
 Morgan Stanley believes the Fed may already be near its hawkish peak. That&#x27;s encouraging, but it is not the same thing as Warsh and others at the Fed taking another hike off the table.</itunes:summary>
-    </item>
-
-    <item>
-      <title>OpenAI targeting spring IPO date: Report</title>
-      <author>Daniel Howley</author>
-      <description>OpenAI targeting spring IPO date: Report
-
-2026-12-17
-
-Por Daniel Howley
-
-https://finance.yahoo.com/technology/article/openai-targeting-spring-ipo-date-report-180520455.html
-
-OpenAI (OPAI.PVT) is targeting a spring 2027 initial public offering, months after rival Anthropic went public in November.
-
-According to The Information, OpenAI executives have discussed filing IPO documents in late February, setting up the potential spring debut, though timing could change depending on market factors.
-
-OpenAI filed its confidential paperwork to go public in June, just days after Anthropic (ANT) filed its own documents.
-
-The ChatGPT developer is widely expected to begin trading with a market valuation north of $1 trillion, making it the third such IPO in a year, following Anthropic and SpaceX (SPCX).
-
-All eyes, however, will be on OpenAI&#x27;s S-1 paperwork, which will provide deeper insights into the company&#x27;s financials.
-
-In November, CFO Sarah Friar told Deirdre Bosa that third quarter sales rose 50% quarter over quarter to $10 billion, giving the company an annualized revenue run rate of $50 billion.
-
-Earlier this month, however, the Wall Street Journal reported that OpenAI was trailing internal revenue targets for the fourth quarter after its previous model, GPT-6.2, failed to meet performance expectations. The company has since released GPT-6.3 to address those issues.
-
-The product has received rave reviews so far, providing the company with a needed win after GPT-6.2.
-
-The Sam Altman-led OpenAI initially made a heavy push into the consumer market with the launch of ChatGPT, aiming to use advertising to scale its business.
-
-But after Anthropic&#x27;s success in the enterprise space, OpenAI pivoted, expanding its own enterprise offerings to better stack up against its chief competitor.
-
-And while business sales have quickly caught up with consumer sales, the Journal says the company fell 42% short of its targets.
-
-On Monday, OpenAI launched its new Skydive software, which allows users to control their computers primarily with voice.
-
-Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.</description>
-      <content:encoded><![CDATA[<p>OpenAI targeting spring IPO date: Report</p><p>2026-12-17</p><p>Por Daniel Howley</p><p>https://finance.yahoo.com/technology/article/openai-targeting-spring-ipo-date-report-180520455.html</p><p>OpenAI (OPAI.PVT) is targeting a spring 2027 initial public offering, months after rival Anthropic went public in November.</p><p>According to The Information, OpenAI executives have discussed filing IPO documents in late February, setting up the potential spring debut, though timing could change depending on market factors.</p><p>OpenAI filed its confidential paperwork to go public in June, just days after Anthropic (ANT) filed its own documents.</p><p>The ChatGPT developer is widely expected to begin trading with a market valuation north of $1 trillion, making it the third such IPO in a year, following Anthropic and SpaceX (SPCX).</p><p>All eyes, however, will be on OpenAI&#x27;s S-1 paperwork, which will provide deeper insights into the company&#x27;s financials.</p><p>In November, CFO Sarah Friar told Deirdre Bosa that third quarter sales rose 50% quarter over quarter to $10 billion, giving the company an annualized revenue run rate of $50 billion.</p><p>Earlier this month, however, the Wall Street Journal reported that OpenAI was trailing internal revenue targets for the fourth quarter after its previous model, GPT-6.2, failed to meet performance expectations. The company has since released GPT-6.3 to address those issues.</p><p>The product has received rave reviews so far, providing the company with a needed win after GPT-6.2.</p><p>The Sam Altman-led OpenAI initially made a heavy push into the consumer market with the launch of ChatGPT, aiming to use advertising to scale its business.</p><p>But after Anthropic&#x27;s success in the enterprise space, OpenAI pivoted, expanding its own enterprise offerings to better stack up against its chief competitor.</p><p>And while business sales have quickly caught up with consumer sales, the Journal says the company fell 42% short of its targets.</p><p>On Monday, OpenAI launched its new Skydive software, which allows users to control their computers primarily with voice.</p><p>Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.</p>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 12:38:33 GMT</pubDate>
-      <guid isPermaLink="true">https://fjacomev.github.io/news-podcast/mp3/2026-12-17_OpenAI_targeting_spring_IPO_date_Report.mp3</guid>
-      <enclosure url="https://fjacomev.github.io/news-podcast/mp3/2026-12-17_OpenAI_targeting_spring_IPO_date_Report.mp3" length="1295835" type="audio/mpeg"/>
-      <itunes:duration>00:02:20</itunes:duration>
-      <itunes:author>Daniel Howley</itunes:author>
-      <itunes:summary>OpenAI targeting spring IPO date: Report
-
-2026-12-17
-
-Por Daniel Howley
-
-https://finance.yahoo.com/technology/article/openai-targeting-spring-ipo-date-report-180520455.html
-
-OpenAI (OPAI.PVT) is targeting a spring 2027 initial public offering, months after rival Anthropic went public in November.
-
-According to The Information, OpenAI executives have discussed filing IPO documents in late February, setting up the potential spring debut, though timing could change depending on market factors.
-
-OpenAI filed its confidential paperwork to go public in June, just days after Anthropic (ANT) filed its own documents.
-
-The ChatGPT developer is widely expected to begin trading with a market valuation north of $1 trillion, making it the third such IPO in a year, following Anthropic and SpaceX (SPCX).
-
-All eyes, however, will be on OpenAI&#x27;s S-1 paperwork, which will provide deeper insights into the company&#x27;s financials.
-
-In November, CFO Sarah Friar told Deirdre Bosa that third quarter sales rose 50% quarter over quarter to $10 billion, giving the company an annualized revenue run rate of $50 billion.
-
-Earlier this month, however, the Wall Street Journal reported that OpenAI was trailing internal revenue targets for the fourth quarter after its previous model, GPT-6.2, failed to meet performance expectations. The company has since released GPT-6.3 to address those issues.
-
-The product has received rave reviews so far, providing the company with a needed win after GPT-6.2.
-
-The Sam Altman-led OpenAI initially made a heavy push into the consumer market with the launch of ChatGPT, aiming to use advertising to scale its business.
-
-But after Anthropic&#x27;s success in the enterprise space, OpenAI pivoted, expanding its own enterprise offerings to better stack up against its chief competitor.
-
-And while business sales have quickly caught up with consumer sales, the Journal says the company fell 42% short of its targets.
-
-On Monday, OpenAI launched its new Skydive software, which allows users to control their computers primarily with voice.
-
-Email Daniel Howley at dhowley@yahoofinance.com. Follow him on X at @DanielHowley or reach out on Signal or Telegram.</itunes:summary>
     </item>
   </channel>
 </rss>
