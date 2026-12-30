@@ -1,0 +1,29 @@
+The Q-day threat became real this year. It might get even more real in 2027.
+
+2026-12-30
+
+Por Hamza Shaban
+
+https://finance.yahoo.com/technology/article/the-q-day-threat-became-real-this-year-it-might-get-even-more-real-in-2027-110000565.html
+
+2026 was a big year for Doomsdays. The Marvel movie finally hit theaters. And seemingly every few weeks, an AI executive or frontier lab alumnus would warn about the existential dangers posed by the rapidly advancing technology. Nobody knows when the end of the world will come, but the development of AI seemed to be pulling the date closer, like the famous nuclear doomsday clock.
+
+The same can be said about "Q-day."
+
+Computer scientists project that quantum computers could break the public-key encryption that serves as the backbone of the internet's security as soon as 2030. Known as "Q-day," that future moment, and the preparation for it, has received renewed attention heading into 2027 because more people believe it will arrive sooner than anticipated. Paired with advancements in AI and the flood of outages and hacks, Q-day emerged as a late contender for one of the key themes of the market next year.
+
+The federal government, in a fresh warning that sent shockwaves through Wall Street, urged companies to accelerate their efforts to set up quantum-resistant systems. Suddenly, analysts and investors saw cybersecurity as a growth opportunity.
+
+The quantum threat has become more important because of the rise of AI, which has elevated the urgency and significance around cybersecurity issues.
+
+Dan Ives of Yorkville Ives raised his price targets on six cybersecurity firms earlier this month, including CrowdStrike (CRWD), Palo Alto Networks (PANW), and Check Point (CHKP), in part because AI models are spotting vulnerabilities more quickly than companies can find and patch them.
+
+"The quantum story went from a 2030s planning exercise to a 2027 budget line in the span of four days, and we think investors are still underestimating what that shift means for security spending," wrote Ives in a note earlier this month.
+
+That means more businesses are hardening their computer systems to become quantum-resistant.
+
+Google, a huge player in quantum computing, has said it's working to update its systems to post-quantum cryptography by 2029. And Coinbase, which was hammered by fears that quantum computers would soon undermine bitcoin's encryption, issued an internal "code red" to speed up its security enhancements. (Disclosure: Yahoo Finance has a partnership with Coinbase.)
+
+If this year was about recognizing how serious the quantum threat is, next year will be defined by companies bracing for a new computing paradigm.
+
+Follow Hamza Shaban on X @hshaban.

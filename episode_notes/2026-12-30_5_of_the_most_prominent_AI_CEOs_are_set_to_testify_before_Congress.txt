@@ -1,0 +1,25 @@
+5 of the most prominent AI CEOs are set to testify before Congress
+
+2026-12-30
+
+Por Jake Conley
+
+https://finance.yahoo.com/markets/article/5-of-the-most-prominent-ai-ceos-are-set-to-testify-before-congress-162518843.html
+
+Leaders of some of the world's most powerful artificial intelligence companies will soon testify before the incoming Democrat-led Congress, setting up the next round of the Capitol Hill fight over regulating the burgeoning industry.
+
+Anthropic (ANT) CEO Dario Amodei, OpenAI (OPAI.PVT) CEO Sam Altman, Meta (META) CEO Mark Zuckerberg, SpaceX (SPCX) CEO Elon Musk, and Google (GOOG) CEO Sundar Pichai will all speak to the House Energy and Commerce Committee, the committee said Tuesday.
+
+"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails," Rep. Frank Pallone (D-N.J.), the incoming chair of the committee, said in a statement. "Congress has a responsibility to establish governing rules for AI, and I'm hopeful these companies will be a productive part of that process."
+
+The hearing, scheduled for Feb. 9, comes as Democrats in both chambers of Congress have said they plan to make AI governance and safety a major focus for the 120th Congress.
+
+Lawmakers in both the House and Senate have introduced several AI regulatory proposals in the outgoing Congress, including legislation to establish independent safety oversight of advanced AI models and to hold developers liable for certain harms caused by their systems.
+
+Reps. Jay Obernolte (R-Calif.) and Lori Trahan (D-Mass.), for example, introduced the FRONTIER Act in July, which would embed independent safety inspectors within major AI laboratories and empower the Commerce Department to restrict or suspend AI models that pose imminent risks, among other provisions. Both Obernolte and Trahan are members of the House Energy and Commerce Committee.
+
+Pallone, who has been a leader of the push for AI executives to testify before Congress, will wield considerable power as the chair.
+
+The midterm elections that swept Democrats into power also offered a glimpse of growing public unease over the rapid expansion of AI. Of the 40 ballot measures passed into law across 10 states, 27 that restricted or opposed data center development were approved, while 13 that supported or facilitated development were defeated.
+
+Congress has begun addressing some issues surrounding AI, passing a sweeping semiconductor export bill this month on a unanimous vote in both the House and Senate. That legislation came after fiery hearings in Congress that saw Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick face entirely bipartisan scrutiny over their roles in US advanced technology reaching China.
