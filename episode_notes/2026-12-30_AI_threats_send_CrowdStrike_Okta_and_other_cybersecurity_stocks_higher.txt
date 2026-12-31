@@ -1,0 +1,23 @@
+AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher
+
+2026-12-30
+
+Por Paige Oamek
+
+https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html
+
+Cybersecurity stocks surged Wednesday as a string of hacks deepened fears that artificial intelligence is making cyberattacks harder to stop.
+
+CrowdStrike (CRWD) and Zscaler (ZS) was up over 4% in midday trading. Palo Alto Networks (PANW) and Fortinet (FTNT) gained over 3%, while Okta (OKTA) was up 7%.
+
+Alarm bells are ringing on both sides of the Atlantic. Wyoming Gov. Mark Gordon declared a state of emergency Monday and mobilized the National Guard after a series of cyberattacks hit state systems. Officials said hackers used AI tools to aid the attacks but haven't detailed exactly how. Wyoming is the fourth state to declare an emergency over cyberattacks this month, following similar declarations by Maryland, Missouri, and Kansas.
+
+Meanwhile, in France, the National Assembly's website was knocked offline overnight. The prime minister warned Wednesday that AI now allows attacks "on an industrial scale."
+
+The rally also follows Google's (GOOG) Tuesday night news that a hacker stole code from two of its Gemini 4 AI models. Google said it found no evidence that customer or user data was accessed.
+
+Microsoft (MSFT) AI chief Mustafa Suleyman echoed the concern on Tuesday when he forecast a cyberattack on critical infrastructure, writing that those systems "just can't keep pace" and warning that the next attack will likely be bigger.
+
+As Yahoo Finance's Jared Blikre also noted on Wednesday, Companies are paying more to guard against hackers armed with AI, with Palo Alto Networks now worth more than four software giants combined.
+
+Investors are taking note. "You're seeing these driven attacks, and you're seeing the pace and cadence of these attacks accelerating on a day-by-day basis," Wedbush analyst Steven Wahrhaftig said in an interview with Schwab Network on Tuesday. "That's why it really has driven a lot of the strong returns in cybersecurity stocks in 2026."
