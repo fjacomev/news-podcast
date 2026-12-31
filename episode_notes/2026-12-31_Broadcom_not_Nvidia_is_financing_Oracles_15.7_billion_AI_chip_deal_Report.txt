@@ -1,0 +1,19 @@
+Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report
+
+2026-12-31
+
+Por Rani Molla
+
+https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html
+
+Broadcom (AVGO) is behind Oracle's (ORCL) $15.7 billion financing deal to purchase Jalapeño chips that Broadcom custom-designed with OpenAI, according to The Information. The reporting contradicts a Semafor report earlier this month that Nvidia (NVDA) was behind the financing.
+
+Unveiled in June, the Jalapeño chip was a direct strike at Nvidia's dominance in AI chips, aimed at reducing OpenAI's reliance on Nvidia's expensive GPUs.
+
+Both Broadcom and Oracle disclosed the $15.7 billion financing arrangement in their latest regulatory filings but didn't name each other. The arrangement adds to growing concerns about circular financing in the AI industry, as chipmakers help finance purchases of their own products.
+
+Oracle and Nvidia had been in separate discussions to finance purchases of Nvidia chips, according to The Information, but disagreed over the terms. Oracle wanted Nvidia to lend it money directly, as Broadcom had agreed to do, while Nvidia favored guaranteeing loans from outside investors.
+
+The current status of those negotiations is unclear.
+
+Follow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.
